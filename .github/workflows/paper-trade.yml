@@ -2,11 +2,11 @@ name: Paper trade
 
 on:
   schedule:
-    - cron: "37 21 * * 1-5"   # weekdays ~4:37pm Toronto (winter) / 5:37pm (summer), after the close
+    - cron: "17 13 * * 1-5"   # weekdays 8:17am New York (winter) / 9:17am (summer), before the 9:30 open
   workflow_dispatch:
     inputs:
       mode:
-        description: "live, backtest or reset"
+        description: "live, backtest, backfill (download ~2 years, about 2 hours) or reset"
         default: live
 
 permissions:
@@ -17,22 +17,28 @@ concurrency: paper-trade
 jobs:
   trade:
     runs-on: ubuntu-latest
+    timeout-minutes: 240
+    env:
+      MASSIVE_API_KEY: ${{ secrets.MASSIVE_API_KEY }}
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
+      - run: pip install numpy==2.3.5
       - name: Run bot
         run: |
           case "${{ github.event.inputs.mode || 'live' }}" in
-            backtest) python bot/bot.py --backtest ;;
-            reset)    python bot/bot.py --reset ;;
-            *)        python bot/bot.py ;;
+            backtest) python bot/run.py --backtest ;;
+            backfill) python bot/run.py --backfill && python bot/run.py --backtest ;;
+            reset)    python bot/run.py --reset ;;
+            *)        python bot/run.py ;;
           esac
       - name: Save results
+        if: always()
         run: |
           git config user.name "paper-bot"
           git config user.email "paper-bot@users.noreply.github.com"
-          git add docs/data
-          git diff --cached --quiet || git commit -m "Paper trade $(date -u +%F)"
-          git push
+          git add cache docs/data
+          git diff --cached --quiet || git commit -q -m "Paper trade $(date -u +%F)"
+          git pull -q --rebase && git push -q

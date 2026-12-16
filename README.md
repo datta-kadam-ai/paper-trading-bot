@@ -1,44 +1,59 @@
 # Paper trading bot
 
-Trades a pretend $20 USD against real daily closing prices for US stocks and ETFs, once every weekday after the market closes. No brokerage account is connected and no real orders are placed.
+Scans every stock listed on a US exchange each weekday morning and trades a pretend $20 USD account, long and short, against real prices. No brokerage account is connected and no real orders are placed.
 
-- `bot/bot.py`: the bot (Python standard library only, no installs)
-- `bot/config.json`: starting cash, watchlist, benchmark (SPY), stop-loss, fees, whole or partial shares
+- `bot/run.py`: the morning run, the past test and the data download
+- `bot/scanner.py`: indicators, the long and short setups, order planning and the trading simulation
+- `bot/data.py`: market data from [Massive](https://massive.com) (formerly Polygon.io), cached in `cache/`
+- `bot/config.json`: every setting (risk, stops, filters, longs and/or shorts)
 - `docs/`: the dashboard, served by GitHub Pages; add it to your phone's home screen
-- `docs/data/state.json`: the live paper account (updated by the bot)
-- `docs/data/backtest.json`: the same strategy replayed over the past year
-- `.github/workflows/paper-trade.yml`: runs the bot on a schedule and saves results
+- `docs/data/state.json`: the live paper account; `docs/data/backtest.json`: the past test
+- `.github/workflows/paper-trade.yml`: runs the bot each weekday morning and saves results
 
-## Strategy
+## Each morning
 
-Each trading day, for every stock on the watchlist:
+1. **Settle yesterday.** Apply yesterday's prices to open positions and to yesterday's orders: fills, stop losses, trailing stops, profit targets, time limits.
+2. **Scan.** Every US-listed common stock and ADR (NYSE, Nasdaq, NYSE American, Cboe and others; no OTC). Keep the ones priced `min_price` or more that trade at least `min_dollar_volume` a day, and whose average daily range (ATR) is between `min_atr_pct` and `max_atr_pct` of the price.
+3. **Find setups.**
+   - **Long:** a new 20-day closing high, price above its 20-day average, which is above the 50-day average, and the 50-day average is rising.
+   - **Short:** the mirror image, a new 20-day low in a downtrend.
+   - Ranked by the 20-day move divided by ATR %, so steady trends beat jumpy ones.
+4. **Plan orders**, up to `max_positions` open at once:
+   - **Entry:** a limit order `entry_limit_atr` × ATR beyond the last close, good for one day, so it doesn't chase a big opening jump.
+   - **Stop loss:** `stop_atr` × ATR from the entry. The size is set so hitting the stop loses about `risk_per_trade_pct` of the account. No position is bigger than `max_position_pct` of the account, and longs plus shorts never exceed the account value (no leverage).
+   - **Profit target:** `target_atr` × ATR.
+   - **Trailing stop:** after each close, the stop moves to `trail_atr` × ATR behind the best close so far, and never moves back.
+   - **Time limit:** a trade still open after `max_hold_days` is closed.
 
-- **Buy signal**: price above its 50-day average, 20-day average above the 50-day, and up over the last 20 days. The bot puts its cash into the buy signal with the biggest 20-day gain (one position at a time by default).
-- **Sell**: the uptrend breaks (price or 20-day average under the 50-day), or the price drops `stop_loss_pct` below its high since buying.
-- After selling a stock, the bot won't buy it again for `cooldown_days`.
+Daily prices can't show what happened first within a day. When a day touches both the stop and the target, the simulation assumes the stop came first. If a stock opens past its stop, the simulation sells at the open.
 
-Fills use the closing price plus `slippage_pct`, minus `commission_per_trade`.
+## Setup
 
-## Running it
+1. Create a free account at massive.com and copy your API key.
+2. In this repo: Settings → Secrets and variables → Actions → New repository secret, named `MASSIVE_API_KEY`.
+3. Actions → Paper trade → Run workflow → `backfill`. This downloads about 2 years of daily prices for every stock (about 2 hours on the free plan's 5 requests a minute), then runs the past test.
+4. From then on the bot runs on its own each weekday at 8:17am New York time (9:17am in summer).
 
-On GitHub: the **Paper trade** workflow runs on its own each weekday. To run it now, go to Actions → Paper trade → Run workflow, with mode `live`, `backtest` or `reset`.
-
-Locally:
+## Running it locally
 
 ```bash
-python bot/bot.py              # live: process new trading days
-python bot/bot.py --backtest   # replay the past year
-python bot/bot.py --reset      # start the live account over
-cd docs && python -m http.server 8000   # dashboard at http://localhost:8000
+pip install numpy
+export MASSIVE_API_KEY=...       # your key
+python bot/run.py --backfill     # download history
+python bot/run.py --backtest     # replay the strategy over it
+python bot/run.py                # morning run
+python bot/run.py --reset        # start the live account over
+cd docs && python -m http.server 8000
 ```
 
-## Notes
+## Limits worth knowing
 
-- Prices come from Yahoo Finance's unofficial chart endpoint. It's free but can change or rate-limit without notice.
-- `fractional_shares` is on, as at most US brokers. Set it to `false` to test whole shares only.
-- If you fund a US account from Canadian dollars, converting CAD to USD costs about 1.5–2% at many brokers. That cost isn't in the results.
-- To switch markets, edit `watchlist`, `benchmark` and `currency` in `bot/config.json`, then run `reset` and `backtest`.
+- **Survivorship bias:** the past test only includes companies listed today. Ones that went bankrupt or were bought out are missing, which flatters the results.
+- **Earnings:** the bot doesn't avoid earnings reports, so some stops are hit by overnight gaps, at a worse price than planned.
+- **Shorting real money** needs a margin account (US brokers usually require about $2,000) and shares the broker can borrow. The simulation ignores borrow fees.
+- **Dividends** aren't included in prices.
+- `fractional_shares` and `fractional_shorts` are on so $20 can hold anything. Many brokers don't allow fractional shorts.
 
 ## Adding a real broker later
 
-The strategy (`analyze`, `step`) only decides trades and records them in the account. It doesn't place orders. To trade through a broker, a separate module would take each new trade from a run and send it to the broker's API, starting with the broker's own paper account. Questrade's API doesn't allow placing orders for personal apps, so this would be a broker with an order API.
+The scanner only decides orders and records simulated fills. To trade through a broker, a separate step would send each morning's planned orders to the broker's API: a limit entry, with the stop and target attached. Start with the broker's own paper account.
