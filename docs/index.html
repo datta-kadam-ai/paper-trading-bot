@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Paper trading bot</title>
+<meta name="claude:search" content="A mobile dashboard for a paper trading bot that trades a pretend $20 account against real daily stock prices. Shows account value against a buy-and-hold benchmark, the current holding, each watched stock's trend signal, and a log of every simulated trade. Switches between live paper trading and a one-year backtest.">
+<meta name="theme-color" content="#0d1c24">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Paper bot">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon.svg">
+<link rel="apple-touch-icon" href="icon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--sea:light-dark(#bfe3ee,#123240);--land:light-dark(#fbfbf2,#0d1c24);--ink:light-dark(#13242e,#e9f1f3);--soft:light-dark(#4c5f69,#9db3bb);--brown:light-dark(#a8551b,#d98a4e);--mag:light-dark(#d6127e,#ff4fa8);--line:light-dark(#d9dccd,#22404d);--up:light-dark(#0f7a4a,#4fd08f);--down:light-dark(#c0262d,#ff6b6b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--land);color:var(--ink);font:16px/1.55 Overpass,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(20px,4vw,48px) max(5vw,16px,env(safe-area-inset-right,0px)) clamp(20px,4vw,48px) max(5vw,16px,env(safe-area-inset-left,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+header.band{background:var(--sea);padding-top:max(20px,env(safe-area-inset-top,0px))}
+.top{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
+.top b{font-weight:800;font-size:17px}
+nav{display:flex;gap:4px;background:var(--land);border-radius:999px;padding:4px}
+nav a{min-height:40px;display:flex;align-items:center;padding:0 16px;border-radius:999px;color:var(--ink);text-decoration:none;font-weight:600;font-size:15px}
+nav a[aria-current]{background:var(--ink);color:var(--land)}
+nav a:focus-visible,button:focus-visible{outline:3px solid var(--mag);outline-offset:2px}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:clamp(16px,3vw,40px);margin-top:20px;align-items:end}
+@media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr)}}
+h1{font-weight:800;font-size:clamp(40px,8vw,64px);line-height:1.05;margin:0}
+.sub{color:var(--soft);margin:6px 0 0}
+.kv{display:flex;flex-wrap:wrap;gap:8px 24px;margin-top:16px}
+.kv div{font-size:14px;color:var(--soft)}.kv strong{display:block;font-size:20px;color:var(--ink);font-weight:800}
+.up{color:var(--up)!important}.down{color:var(--down)!important}
+#chart{width:100%;height:clamp(200px,32vw,300px);display:block}
+.key{display:flex;gap:16px;font-size:14px;color:var(--soft);margin-top:4px}
+.key i{display:inline-block;width:18px;height:3px;vertical-align:middle;margin-right:6px}
+h2{font-size:22px;font-weight:800;margin:0 0 12px;line-height:1.2}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:clamp(20px,4vw,48px)}
+@media(max-width:760px){.grid{grid-template-columns:minmax(0,1fr)}}
+.hold{border:2px solid var(--ink);border-radius:14px;padding:18px}
+.hold .sym{font-size:32px;font-weight:800;line-height:1.1}
+.hold dl{display:grid;grid-template-columns:auto auto;gap:4px 16px;margin:12px 0 0}
+.hold dt{color:var(--soft)}.hold dd{margin:0;text-align:right;font-weight:600}
+.sig{display:grid;grid-template-columns:5.5em minmax(0,1fr) 4.2em 4.6em;gap:10px;align-items:center;padding:9px 0;border-bottom:1px solid var(--line);font-size:15px}
+.sig b{font-weight:800}
+.bar{height:10px;background:var(--line);border-radius:5px;position:relative;overflow:hidden}
+.bar span{position:absolute;top:0;bottom:0;border-radius:5px}
+.chip{font-size:13px;font-weight:800;text-align:center;border-radius:999px;padding:3px 0}
+.chip.buy{background:var(--up);color:var(--land)}.chip.sell{background:var(--down);color:var(--land)}.chip.hold{background:var(--line)}
+.num{text-align:right;font-variant-numeric:tabular-nums}
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th{text-align:left;color:var(--soft);font-weight:600;font-size:14px;padding:8px 10px 8px 0;border-bottom:2px solid var(--ink)}
+td{padding:9px 10px 9px 0;border-bottom:1px solid var(--line);vertical-align:top}
+td small{display:block;color:var(--soft);font-size:13px}
+.note{background:var(--sea);border-radius:14px;padding:16px 18px;font-size:15px}
+.note p{margin:0 0 8px}.note p:last-child{margin:0}
+.empty{color:var(--soft)}
+footer{color:var(--soft);font-size:14px}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:6.5em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:6em;margin-inline-start:-6.5em;color:var(--soft)}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<header class="band"><div class="wrap">
+  <div class="top"><b>Paper trading bot</b>
+    <nav aria-label="View"><a href="#live" id="t-live">Live</a><a href="#backtest" id="t-backtest">Past year test</a></nav></div>
+  <div class="hero">
+    <div>
+      <h1 id="value">Loading…</h1>
+      <p class="sub" id="valsub">Pretend money, real prices</p>
+      <div class="kv" id="kv"></div>
+    </div>
+    <div>
+      <svg id="chart" role="img" aria-label="Account value over time against buy-and-hold"></svg>
+      <div class="key"><span><i style="background:var(--mag)"></i>Bot</span><span id="benchkey"><i style="background:var(--brown)"></i>Buy and hold</span></div>
+    </div>
+  </div>
+</div></header>
+
+<section class="band"><div class="wrap grid">
+  <div><h2>Holding now</h2><div id="hold"></div></div>
+  <div><h2>Watchlist signals</h2><div id="sigs"></div>
+    <p class="sub" style="font-size:14px">Bar: price change over 20 trading days. Buy when the price and the 20-day average are both above the 50-day average and the 20-day change is positive.</p></div>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2>Trades</h2>
+  <div class="scroll"><table class="stack"><thead><tr><th>Date</th><th>Trade</th><th class="num">Price</th><th class="num">Profit</th></tr></thead><tbody id="trades"></tbody></table></div>
+</div></section>
+
+<section class="band"><div class="wrap grid">
+  <div class="note" id="rules"></div>
+  <footer id="foot"></footer>
+</div></section>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const money=(n,cur)=>(n<0?'−':'')+'$'+Math.abs(n).toFixed(2);
+const pct=n=>(n>=0?'+':'−')+Math.abs(n).toFixed(1)+'%';
+const cls=n=>n>0?'up':n<0?'down':'';
+const name=s=>String(s).replace(/\.TO$/,'');
+let data={live:null,backtest:null},view='live';
+
+async function load(k,file){
+  if(window.EMBED?.[k]) return window.EMBED[k];
+  try{const r=await fetch('data/'+file+'?t='+Date.now());return r.ok?await r.json():null}catch{return null}
+}
+
+function draw(){
+  const d=data[view],svg=$('chart');if(!d)return;
+  const h=d.history,W=svg.clientWidth,H=svg.clientHeight,p={l:44,r:8,t:10,b:24};
+  if(!W||!h.length){svg.innerHTML='';return}
+  const vals=h.flatMap(x=>[x.equity,x.bench]).filter(v=>v!=null);
+  let lo=Math.min(...vals,d.config.starting_cash),hi=Math.max(...vals,d.config.starting_cash);
+  const pad=(hi-lo)*0.1||1;lo-=pad;hi+=pad;
+  const X=i=>p.l+(h.length<2?(W-p.l-p.r)/2:i*(W-p.l-p.r)/(h.length-1)),Y=v=>p.t+(hi-v)*(H-p.t-p.b)/(hi-lo);
+  const path=k=>h.map((x,i)=>x[k]==null?'':`${i&&h[i-1][k]!=null?'L':'M'}${X(i).toFixed(1)},${Y(x[k]).toFixed(1)}`).join('');
+  const ticks=[lo+pad,(lo+hi)/2,hi-pad];
+  const s0=d.config.starting_cash;
+  const fmtD=s=>new Date(s+'T12:00').toLocaleDateString(undefined,{month:'short',day:'numeric'});
+  svg.innerHTML=
+    ticks.map(v=>`<line x1="${p.l}" x2="${W-p.r}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--line)"/><text x="${p.l-6}" y="${Y(v)+4}" text-anchor="end" font-size="12" fill="var(--soft)">$${v.toFixed(2)}</text>`).join('')+
+    `<line x1="${p.l}" x2="${W-p.r}" y1="${Y(s0)}" y2="${Y(s0)}" stroke="var(--ink)" stroke-dasharray="3 4" opacity=".5"/>`+
+    `<path d="${path('bench')}" fill="none" stroke="var(--brown)" stroke-width="2"/>`+
+    `<path d="${path('equity')}" fill="none" stroke="var(--mag)" stroke-width="3" stroke-linejoin="round"/>`+
+    (h.length<2?`<circle cx="${X(0)}" cy="${Y(h[0].equity)}" r="5" fill="var(--mag)"/>`:'')+
+    `<text x="${p.l}" y="${H-6}" font-size="12" fill="var(--soft)">${esc(fmtD(h[0].date))}</text>`+
+    `<text x="${W-p.r}" y="${H-6}" font-size="12" fill="var(--soft)" text-anchor="end">${esc(fmtD(h.at(-1).date))}</text>`;
+}
+
+function render(){
+  view=location.hash==='#backtest'?'backtest':'live';
+  for(const k of['live','backtest'])$('t-'+k).toggleAttribute('aria-current',k===view);
+  const d=data[view];
+  if(!d){$('value').textContent='No data yet';$('valsub').textContent=view==='live'?'The bot hasn\u2019t run yet. It runs each weekday after the market closes.':'Run the past-year test to fill this in.';['kv','hold','sigs','trades','rules','foot'].forEach(i=>$(i).innerHTML='');$('chart').innerHTML='';return}
+  const c=d.config,s0=c.starting_cash,last=d.history.at(-1)||{equity:d.cash},eq=last.equity,ch=(eq/s0-1)*100;
+  const bch=last.bench!=null?(last.bench/s0-1)*100:null;
+  $('value').textContent=money(eq);
+  $('valsub').innerHTML=`<span class="${cls(ch)}">${esc(pct(ch))}</span> from ${esc(money(s0))} pretend ${esc(c.currency)} since ${esc(d.started??'—')}`;
+  const closed=d.trades.filter(t=>t.side==='sell'),wins=closed.filter(t=>t.pnl>0).length;
+  $('kv').innerHTML=[
+    ['Buy and hold '+name(d.bench_symbol),bch==null?'—':pct(bch),cls(bch)],
+    ['Bot vs buy and hold',bch==null?'—':pct(ch-bch),cls(ch-bch)],
+    ['Cash',money(d.cash),''],
+    ['Winning trades',closed.length?`${wins} of ${closed.length}`:'—','']
+  ].map(([k,v,cl])=>`<div>${esc(k)}<strong class="${cl}">${esc(v)}</strong></div>`).join('');
+  $('benchkey').lastChild.textContent='Buy and hold '+name(d.bench_symbol);
+
+  const pos=Object.entries(d.positions);
+  $('hold').innerHTML=pos.length?pos.map(([s,p])=>{
+    const px=d.signals[s]?.price??p.avg,val=p.qty*px,pl=val-p.cost,stop=p.peak*(1-c.stop_loss_pct/100);
+    return `<div class="hold"><div class="sym">${esc(name(s))}</div><div class="sub">since ${esc(p.since)}</div><dl>
+      <dt>Shares</dt><dd>${esc(p.qty)}</dd><dt>Bought at</dt><dd>${esc(money(p.avg))}</dd>
+      <dt>Last close</dt><dd>${esc(money(px))}</dd><dt>Worth</dt><dd>${esc(money(val))}</dd>
+      <dt>Profit so far</dt><dd class="${cls(pl)}">${esc(money(pl))}</dd><dt>Stop-loss sells under</dt><dd>${esc(money(stop))}</dd></dl></div>`}).join('')
+    :`<p class="empty">All cash. Nothing on the watchlist is in an uptrend the bot trusts right now.</p>`;
+
+  const sg=Object.entries(d.signals).sort((a,b)=>b[1].momentum-a[1].momentum);
+  const mx=Math.max(5,...sg.map(([,a])=>Math.abs(a.momentum)));
+  $('sigs').innerHTML=sg.map(([s,a])=>{
+    const w=Math.abs(a.momentum)/mx*50,l=a.momentum>=0?50:50-w;
+    return `<div class="sig"><b>${esc(name(s))}</b><div class="bar" title="${esc(pct(a.momentum))}"><span style="left:${l}%;width:${w}%;background:var(--${a.momentum>=0?'up':'down'})"></span></div><span class="num ${cls(a.momentum)}">${esc(pct(a.momentum))}</span><span class="chip ${esc(a.signal)}">${esc(a.signal)}</span></div>`}).join('');
+
+  $('trades').innerHTML=d.trades.length?[...d.trades].reverse().map(t=>`<tr><td>${esc(t.date)}</td><td><b>${t.side==='buy'?'Bought':'Sold'} ${esc(t.qty)} ${esc(name(t.symbol))}</b><small>${esc(t.reason)}</small></td><td class="num">${esc(money(t.price))}</td><td class="num ${cls(t.pnl)}">${t.pnl==null?'':esc(money(t.pnl))}</td></tr>`).join('')
+    :`<tr><td colspan="4" class="empty">No trades yet.</td></tr>`;
+
+  $('rules').innerHTML=`<p><b>How the bot trades.</b> Once a day after the close, it checks ${c.watchlist.length} stocks and ETFs. It holds at most ${c.max_positions} at a time, putting the cash into the one with the strongest uptrend.</p>
+    <p>It sells when the uptrend breaks, or when the price falls ${c.stop_loss_pct}% below its high since buying. It won't rebuy the same stock for ${c.cooldown_days??0} days after selling it.</p>
+    <p>Fills at the closing price plus ${c.slippage_pct}% slippage, with ${money(c.commission_per_trade)} commission. ${c.fractional_shares?'Partial shares are allowed. Questrade only sells whole shares, so set fractional_shares to false for a stricter test.':'Whole shares only, as at Questrade.'}</p>`;
+  $('foot').innerHTML=`<p>Simulated money only: no brokerage account is connected and no real orders are placed.</p><p>Prices: Yahoo Finance daily closes. Updated ${esc(d.updated??'—')}.</p>`;
+  draw();
+}
+
+const ro=new ResizeObserver(draw);ro.observe($('chart'));
+addEventListener('hashchange',render);
+Promise.all([load('live','state.json'),load('backtest','backtest.json')]).then(([a,b])=>{
+  data={live:a,backtest:b};
+  if(!location.hash&&!a?.trades?.length&&b) history.replaceState(null,'','#backtest');
+  render();
+});
+}
+</script>
+</body>
+</html>

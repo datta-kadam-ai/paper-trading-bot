@@ -1,1 +1,39 @@
-# paper-trading-bot
+# Paper trading bot
+
+Trades a pretend $20 against real daily closing prices, once every weekday after the market closes. No brokerage account is connected and no real orders are placed.
+
+- `bot/bot.py`: the bot (Python standard library only, no installs)
+- `bot/config.json`: starting cash, watchlist, stop-loss, fees, whole or partial shares
+- `docs/`: the dashboard, served by GitHub Pages; add it to your phone's home screen
+- `docs/data/state.json`: the live paper account (updated by the bot)
+- `docs/data/backtest.json`: the same strategy replayed over the past year
+- `.github/workflows/paper-trade.yml`: runs the bot on a schedule and saves results
+
+## Strategy
+
+Each trading day, for every stock on the watchlist:
+
+- **Buy signal**: price above its 50-day average, 20-day average above the 50-day, and up over the last 20 days. The bot puts its cash into the buy signal with the biggest 20-day gain (one position at a time by default).
+- **Sell**: the uptrend breaks (price or 20-day average under the 50-day), or the price drops `stop_loss_pct` below its high since buying.
+- After selling a stock, the bot won't buy it again for `cooldown_days`.
+
+Fills use the closing price plus `slippage_pct`, minus `commission_per_trade`.
+
+## Running it
+
+On GitHub: the **Paper trade** workflow runs on its own each weekday. To run it now, go to Actions → Paper trade → Run workflow, with mode `live`, `backtest` or `reset`.
+
+Locally:
+
+```bash
+python bot/bot.py              # live: process new trading days
+python bot/bot.py --backtest   # replay the past year
+python bot/bot.py --reset      # start the live account over
+cd docs && python -m http.server 8000   # dashboard at http://localhost:8000
+```
+
+## Notes
+
+- Prices come from Yahoo Finance's unofficial chart endpoint. It's free but can change or rate-limit without notice.
+- `fractional_shares` is on by default so $20 can hold any stock. Questrade only trades whole shares; set it to `false` to test what would really be possible.
+- Questrade's API only lets approved partners place orders, so this bot can't trade a real Questrade account. A later version could read your real Questrade positions (read-only) or send you buy/sell alerts.

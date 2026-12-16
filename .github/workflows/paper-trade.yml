@@ -1,0 +1,38 @@
+name: Paper trade
+
+on:
+  schedule:
+    - cron: "37 21 * * 1-5"   # weekdays ~4:37pm Toronto (winter) / 5:37pm (summer), after the close
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "live, backtest or reset"
+        default: live
+
+permissions:
+  contents: write
+
+concurrency: paper-trade
+
+jobs:
+  trade:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run bot
+        run: |
+          case "${{ github.event.inputs.mode || 'live' }}" in
+            backtest) python bot/bot.py --backtest ;;
+            reset)    python bot/bot.py --reset ;;
+            *)        python bot/bot.py ;;
+          esac
+      - name: Save results
+        run: |
+          git config user.name "paper-bot"
+          git config user.email "paper-bot@users.noreply.github.com"
+          git add docs/data
+          git diff --cached --quiet || git commit -m "Paper trade $(date -u +%F)"
+          git push

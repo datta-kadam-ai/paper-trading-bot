@@ -1,0 +1,129 @@
+{
+ "cash": 0.001213192000001584,
+ "positions": {
+  "T.TO": {
+   "qty": 1.4332,
+   "avg": 13.9539,
+   "cost": 19.9988,
+   "peak": 13.94,
+   "since": "2026-12-16"
+  }
+ },
+ "trades": [
+  {
+   "date": "2026-12-16",
+   "side": "buy",
+   "symbol": "T.TO",
+   "qty": 1.4332,
+   "price": 13.9539,
+   "pnl": null,
+   "reason": "strongest uptrend: +2.3% in 20 days"
+  }
+ ],
+ "history": [
+  {
+   "date": "2026-12-16",
+   "equity": 19.98,
+   "bench": 20.0
+  }
+ ],
+ "last_date": "2026-12-16",
+ "started": "2026-12-16",
+ "bench_symbol": "XEQT.TO",
+ "bench_start": 42.945,
+ "updated": "2026-12-16 22:11 UTC",
+ "config": {
+  "starting_cash": 20.0,
+  "currency": "CAD",
+  "fractional_shares": true,
+  "commission_per_trade": 0.0,
+  "slippage_pct": 0.1,
+  "max_positions": 1,
+  "stop_loss_pct": 8.0,
+  "cooldown_days": 10,
+  "watchlist": [
+   "XEQT.TO",
+   "XIC.TO",
+   "ZEB.TO",
+   "VFV.TO",
+   "RY.TO",
+   "ENB.TO",
+   "CNQ.TO",
+   "SHOP.TO",
+   "T.TO",
+   "BCE.TO"
+  ]
+ },
+ "signals": {
+  "XEQT.TO": {
+   "price": 42.945,
+   "sma20": 43.6423,
+   "sma50": 44.5968,
+   "momentum": -2.42,
+   "signal": "sell"
+  },
+  "XIC.TO": {
+   "price": 54.84,
+   "sma20": 55.519,
+   "sma50": 56.5838,
+   "momentum": -0.78,
+   "signal": "sell"
+  },
+  "ZEB.TO": {
+   "price": 67.36,
+   "sma20": 70.137,
+   "sma50": 72.9842,
+   "momentum": -6.87,
+   "signal": "sell"
+  },
+  "VFV.TO": {
+   "price": 179.25,
+   "sma20": 182.7885,
+   "sma50": 187.7222,
+   "momentum": -3.73,
+   "signal": "sell"
+  },
+  "RY.TO": {
+   "price": 257.11,
+   "sma20": 265.8545,
+   "sma50": 275.9554,
+   "momentum": -5.56,
+   "signal": "sell"
+  },
+  "ENB.TO": {
+   "price": 65.96,
+   "sma20": 67.517,
+   "sma50": 67.515,
+   "momentum": -1.46,
+   "signal": "sell"
+  },
+  "CNQ.TO": {
+   "price": 61.96,
+   "sma20": 65.4505,
+   "sma50": 69.7586,
+   "momentum": -5.06,
+   "signal": "sell"
+  },
+  "SHOP.TO": {
+   "price": 243.73,
+   "sma20": 207.3945,
+   "sma50": 218.4744,
+   "momentum": 22.0,
+   "signal": "sell"
+  },
+  "T.TO": {
+   "price": 13.94,
+   "sma20": 14.788,
+   "sma50": 13.2624,
+   "momentum": 2.27,
+   "signal": "buy"
+  },
+  "BCE.TO": {
+   "price": 29.78,
+   "sma20": 30.7275,
+   "sma50": 29.8048,
+   "momentum": -5.88,
+   "signal": "sell"
+  }
+ }
+}
