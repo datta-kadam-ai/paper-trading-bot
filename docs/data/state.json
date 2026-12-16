@@ -1,40 +1,22 @@
 {
- "cash": 0.001213192000001584,
- "positions": {
-  "T.TO": {
-   "qty": 1.4332,
-   "avg": 13.9539,
-   "cost": 19.9988,
-   "peak": 13.94,
-   "since": "2026-12-16"
-  }
- },
- "trades": [
-  {
-   "date": "2026-12-16",
-   "side": "buy",
-   "symbol": "T.TO",
-   "qty": 1.4332,
-   "price": 13.9539,
-   "pnl": null,
-   "reason": "strongest uptrend: +2.3% in 20 days"
-  }
- ],
+ "cash": 20.0,
+ "positions": {},
+ "trades": [],
  "history": [
   {
    "date": "2026-12-16",
-   "equity": 19.98,
+   "equity": 20.0,
    "bench": 20.0
   }
  ],
  "last_date": "2026-12-16",
  "started": "2026-12-16",
- "bench_symbol": "XEQT.TO",
- "bench_start": 42.945,
- "updated": "2026-12-16 22:17 UTC",
+ "bench_symbol": "SPY",
+ "bench_start": 696.15,
+ "updated": "2026-12-16 22:20 UTC",
  "config": {
   "starting_cash": 20.0,
-  "currency": "CAD",
+  "currency": "USD",
   "fractional_shares": true,
   "commission_per_trade": 0.0,
   "slippage_pct": 0.1,
@@ -42,87 +24,104 @@
   "stop_loss_pct": 8.0,
   "cooldown_days": 10,
   "watchlist": [
-   "XEQT.TO",
-   "XIC.TO",
-   "ZEB.TO",
-   "VFV.TO",
-   "RY.TO",
-   "ENB.TO",
-   "CNQ.TO",
-   "SHOP.TO",
-   "T.TO",
-   "BCE.TO"
-  ]
+   "SPY",
+   "QQQ",
+   "IWM",
+   "XLE",
+   "XLF",
+   "AAPL",
+   "MSFT",
+   "NVDA",
+   "AMZN",
+   "TSLA",
+   "JPM",
+   "F"
+  ],
+  "benchmark": "SPY"
  },
  "signals": {
-  "XEQT.TO": {
-   "price": 42.945,
-   "sma20": 43.6423,
-   "sma50": 44.5968,
-   "momentum": -2.42,
+  "SPY": {
+   "price": 696.15,
+   "sma20": 718.0625,
+   "sma50": 744.0908,
+   "momentum": -4.95,
    "signal": "sell"
   },
-  "XIC.TO": {
-   "price": 54.84,
-   "sma20": 55.519,
-   "sma50": 56.5838,
-   "momentum": -0.78,
+  "QQQ": {
+   "price": 638.94,
+   "sma20": 646.303,
+   "sma50": 681.3334,
+   "momentum": -2.74,
    "signal": "sell"
   },
-  "ZEB.TO": {
-   "price": 67.36,
-   "sma20": 70.137,
-   "sma50": 72.9842,
-   "momentum": -6.87,
+  "IWM": {
+   "price": 258.54,
+   "sma20": 268.1435,
+   "sma50": 273.5616,
+   "momentum": -3.91,
    "signal": "sell"
   },
-  "VFV.TO": {
-   "price": 179.25,
-   "sma20": 182.7885,
-   "sma50": 187.7222,
-   "momentum": -3.73,
+  "XLE": {
+   "price": 57.19,
+   "sma20": 61.064,
+   "sma50": 64.0204,
+   "momentum": -9.74,
    "signal": "sell"
   },
-  "RY.TO": {
-   "price": 257.11,
-   "sma20": 265.8545,
-   "sma50": 275.9554,
-   "momentum": -5.56,
+  "XLF": {
+   "price": 53.17,
+   "sma20": 55.6705,
+   "sma50": 56.1562,
+   "momentum": -6.83,
    "signal": "sell"
   },
-  "ENB.TO": {
-   "price": 65.96,
-   "sma20": 67.517,
-   "sma50": 67.515,
-   "momentum": -1.46,
+  "AAPL": {
+   "price": 326.57,
+   "sma20": 346.6565,
+   "sma50": 345.7044,
+   "momentum": -7.2,
    "signal": "sell"
   },
-  "CNQ.TO": {
-   "price": 61.96,
-   "sma20": 65.4505,
-   "sma50": 69.7586,
-   "momentum": -5.06,
+  "MSFT": {
+   "price": 422.29,
+   "sma20": 468.322,
+   "sma50": 505.0522,
+   "momentum": -16.58,
    "signal": "sell"
   },
-  "SHOP.TO": {
-   "price": 243.73,
-   "sma20": 207.3945,
-   "sma50": 218.4744,
-   "momentum": 22.0,
+  "NVDA": {
+   "price": 123.28,
+   "sma20": 140.289,
+   "sma50": 177.9176,
+   "momentum": -20.7,
    "signal": "sell"
   },
-  "T.TO": {
-   "price": 13.94,
-   "sma20": 14.788,
-   "sma50": 13.2624,
-   "momentum": 2.27,
-   "signal": "buy"
+  "AMZN": {
+   "price": 250.29,
+   "sma20": 255.2055,
+   "sma50": 256.396,
+   "momentum": -2.95,
+   "signal": "sell"
   },
-  "BCE.TO": {
-   "price": 29.78,
-   "sma20": 30.7275,
-   "sma50": 29.8048,
-   "momentum": -5.88,
+  "TSLA": {
+   "price": 363.56,
+   "sma20": 381.1805,
+   "sma50": 381.2752,
+   "momentum": -4.35,
+   "signal": "sell"
+  },
+  "JPM": {
+   "price": 292.01,
+   "sma20": 313.0095,
+   "sma50": 327.5902,
+   "momentum": -11.5,
+   "signal": "sell"
+  },
+  "F": {
+   "price": 11.43,
+   "sma20": 11.7035,
+   "sma50": 11.9488,
+   "momentum": 0.79,
    "signal": "sell"
   }
  }

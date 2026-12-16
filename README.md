@@ -1,9 +1,9 @@
 # Paper trading bot
 
-Trades a pretend $20 against real daily closing prices, once every weekday after the market closes. No brokerage account is connected and no real orders are placed.
+Trades a pretend $20 USD against real daily closing prices for US stocks and ETFs, once every weekday after the market closes. No brokerage account is connected and no real orders are placed.
 
 - `bot/bot.py`: the bot (Python standard library only, no installs)
-- `bot/config.json`: starting cash, watchlist, stop-loss, fees, whole or partial shares
+- `bot/config.json`: starting cash, watchlist, benchmark (SPY), stop-loss, fees, whole or partial shares
 - `docs/`: the dashboard, served by GitHub Pages; add it to your phone's home screen
 - `docs/data/state.json`: the live paper account (updated by the bot)
 - `docs/data/backtest.json`: the same strategy replayed over the past year
@@ -35,5 +35,10 @@ cd docs && python -m http.server 8000   # dashboard at http://localhost:8000
 ## Notes
 
 - Prices come from Yahoo Finance's unofficial chart endpoint. It's free but can change or rate-limit without notice.
-- `fractional_shares` is on by default so $20 can hold any stock. Questrade only trades whole shares; set it to `false` to test what would really be possible.
-- Questrade's API only lets approved partners place orders, so this bot can't trade a real Questrade account. A later version could read your real Questrade positions (read-only) or send you buy/sell alerts.
+- `fractional_shares` is on, as at most US brokers. Set it to `false` to test whole shares only.
+- If you fund a US account from Canadian dollars, converting CAD to USD costs about 1.5–2% at many brokers. That cost isn't in the results.
+- To switch markets, edit `watchlist`, `benchmark` and `currency` in `bot/config.json`, then run `reset` and `backtest`.
+
+## Adding a real broker later
+
+The strategy (`analyze`, `step`) only decides trades and records them in the account. It doesn't place orders. To trade through a broker, a separate module would take each new trade from a run and send it to the broker's API, starting with the broker's own paper account. Questrade's API doesn't allow placing orders for personal apps, so this would be a broker with an order API.

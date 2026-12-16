@@ -105,7 +105,7 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 const money=(n,cur)=>(n<0?'−':'')+'$'+Math.abs(n).toFixed(2);
 const pct=n=>(n>=0?'+':'−')+Math.abs(n).toFixed(1)+'%';
 const cls=n=>n>0?'up':n<0?'down':'';
-const name=s=>String(s).replace(/\.TO$/,'');
+const name=s=>String(s).replace(/\.(TO|NE|V)$/,'');
 let data={live:null,backtest:null},view='live';
 
 async function load(k,file){
@@ -173,7 +173,7 @@ function render(){
 
   $('rules').innerHTML=`<p><b>How the bot trades.</b> Once a day after the close, it checks ${c.watchlist.length} stocks and ETFs. It holds at most ${c.max_positions} at a time, putting the cash into the one with the strongest uptrend.</p>
     <p>It sells when the uptrend breaks, or when the price falls ${c.stop_loss_pct}% below its high since buying. It won't rebuy the same stock for ${c.cooldown_days??0} days after selling it.</p>
-    <p>Fills at the closing price plus ${c.slippage_pct}% slippage, with ${money(c.commission_per_trade)} commission. ${c.fractional_shares?'Partial shares are allowed. Questrade only sells whole shares, so set fractional_shares to false for a stricter test.':'Whole shares only, as at Questrade.'}</p>`;
+    <p>Fills at the closing price plus ${c.slippage_pct}% slippage, with ${money(c.commission_per_trade)} commission. ${c.fractional_shares?'Partial shares are allowed, as at most US brokers.':'Whole shares only.'}</p>`;
   $('foot').innerHTML=`<p>Simulated money only: no brokerage account is connected and no real orders are placed.</p><p>Prices: Yahoo Finance daily closes. Updated ${esc(d.updated??'—')}.</p>`;
   draw();
 }

@@ -82,7 +82,7 @@ def analyze(closes):
 def new_account(cfg):
     return {"cash": cfg["starting_cash"], "positions": {}, "trades": [],
             "history": [], "last_date": None, "started": None,
-            "bench_symbol": cfg["watchlist"][0], "bench_start": None}
+            "bench_symbol": cfg.get("benchmark", cfg["watchlist"][0]), "bench_start": None}
 
 
 def step(acct, day, series, cfg):
@@ -90,7 +90,7 @@ def step(acct, day, series, cfg):
     slip = cfg["slippage_pct"] / 100
     fee = cfg["commission_per_trade"]
     stop = cfg["stop_loss_pct"] / 100
-    sigs = {s: analyze(c) for s, c in series.items()}
+    sigs = {s: analyze(c) for s, c in series.items() if s in cfg["watchlist"]}
 
     # 1) exits
     for sym, pos in list(acct["positions"].items()):
@@ -98,6 +98,7 @@ def step(acct, day, series, cfg):
         if not a:
             continue
         pos["peak"] = max(pos["peak"], a["price"])
+        pos["last"] = a["price"]
         reason = None
         if a["price"] <= pos["peak"] * (1 - stop):
             reason = f"stop loss: {cfg['stop_loss_pct']:.0f}% below its high"
@@ -134,15 +135,17 @@ def step(acct, day, series, cfg):
         cost = qty * px + fee
         acct["cash"] -= cost
         acct["positions"][sym] = {"qty": qty, "avg": round(px, 4), "cost": round(cost, 4),
-                                  "peak": sigs[sym]["price"], "since": day}
+                                  "peak": sigs[sym]["price"], "last": sigs[sym]["price"],
+                                  "since": day}
         acct["trades"].append({"date": day, "side": "buy", "symbol": sym, "qty": qty,
                                "price": round(px, 4), "pnl": None,
                                "reason": f"strongest uptrend: +{sigs[sym]['momentum']:.1f}% in 20 days"})
         slots -= 1
 
     # 3) mark to market
-    value = acct["cash"] + sum(p["qty"] * sigs[s]["price"]
-                               for s, p in acct["positions"].items() if sigs.get(s))
+    # A stock with no bar today (its exchange was closed) keeps its last price.
+    value = acct["cash"] + sum(p["qty"] * (sigs[s]["price"] if sigs.get(s) else p.get("last", p["avg"]))
+                               for s, p in acct["positions"].items())
     b = series.get(acct["bench_symbol"])
     if b and acct["bench_start"] is None:
         acct["bench_start"] = b[-1]
@@ -156,7 +159,8 @@ def step(acct, day, series, cfg):
 
 def load_prices(cfg, rng):
     data = {}
-    for s in cfg["watchlist"]:
+    bench = cfg.get("benchmark")
+    for s in cfg["watchlist"] + ([bench] if bench and bench not in cfg["watchlist"] else []):
         bars = fetch(s, rng)
         if bars:
             data[s] = bars
@@ -213,7 +217,7 @@ def main():
         days = [d for d in all_days if d > acct["last_date"]]
     if not days:
         print("No new trading days since", acct["last_date"])
-        sigs = {s: analyze([c for _, c in b]) for s, b in prices.items()}
+        sigs = {s: analyze([c for _, c in b]) for s, b in prices.items() if s in cfg["watchlist"]}
     else:
         sigs = run(acct, prices, cfg, days)
         print(f"Processed {len(days)} day(s) through {days[-1]}; "
