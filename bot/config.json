@@ -5,6 +5,7 @@
   "allow_longs": true,
   "allow_shorts": false,
   "market_filter": true,
+  "down_market_size_pct": 0,
   "earnings_filter": true,
   "earnings_gap_pct": 4.0,
   "earnings_volume_x": 3.0,

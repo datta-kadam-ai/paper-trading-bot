@@ -85,13 +85,15 @@ def indicators(m, cfg):
             ind["long"] &= ind["since_report"] <= cfg["earnings_window_days"]
             ind["short"] &= ind["since_report"] <= cfg["earnings_window_days"]
 
-        # Market filter: only buy while the benchmark (SPY) is above its 50-day average.
+        # Market filter: while the benchmark (SPY) is below its 50-day average, buy at
+        # down_market_size_pct of the normal size (0 = don't buy at all).
         if cfg.get("market_filter"):
             b = m.idx.get(cfg["benchmark"])
             if b is not None:
                 up = c[:, b] > ind["sma50"][:, b]
                 ind["market_up"] = up
-                ind["long"] &= up[:, None]
+                if not cfg.get("down_market_size_pct", 0):
+                    ind["long"] &= up[:, None]
                 ind["short"] &= ~up[:, None]
     return ind
 
@@ -257,6 +259,10 @@ def plan(acct, m, ind, t, cfg):
     cool = cfg["cooldown_days"]
     recent = {x["symbol"] for x in acct["trades"][-60:] if x["pnl"] is not None
               and (date.fromisoformat(day) - date.fromisoformat(x["date"])).days < cool}
+    size = 1.0
+    if "market_up" in ind and not ind["market_up"][t]:
+        size = cfg.get("down_market_size_pct", 0) / 100
+        slots = min(slots, cfg.get("down_market_max_positions", cfg["max_positions"]) - len(acct["positions"]))
     orders = []
     for score, side, j in candidates(m, ind, t, cfg):
         if slots <= 0 or room <= 0.5:
@@ -268,7 +274,8 @@ def plan(acct, m, ind, t, cfg):
         long = side == "long"
         lim = c + cfg["entry_limit_atr"] * a if long else c - cfg["entry_limit_atr"] * a
         qty = eq * cfg["risk_per_trade_pct"] / 100 / (cfg["stop_atr"] * a)
-        qty = min(qty, eq * cfg["max_position_pct"] / 100 / lim, room / lim)
+        qty = min(qty, eq * cfg["max_position_pct"] / 100 / lim) * (size if long else 1.0)
+        qty = min(qty, room / lim)
         if not long and not cfg["fractional_shorts"]:
             qty = float(int(qty))
         qty = _qty(qty, cfg)
