@@ -34,6 +34,14 @@ Daily prices can't show what happened first within a day. When a day touches bot
 3. Actions → Paper trade → Run workflow → `backfill`. This downloads about 2 years of daily prices for every stock (about 2 hours on the free plan's 5 requests a minute), then runs the past test.
 4. From then on the bot runs on its own each weekday at 8:17am New York time (9:17am in summer).
 
+## Phone notifications
+
+Each weekday morning, after the run, the bot sends a short message: the account value, yesterday's fills and closed trades, and today's orders with their limit, stop and target prices. It uses [ntfy](https://ntfy.sh), a free app for iPhone and Android with no account needed.
+
+1. Install the ntfy app and subscribe to a hard-to-guess topic name. Anyone who knows the name can read the messages.
+2. Add the same name as a repository secret named `NTFY_TOPIC`.
+3. Actions → Paper trade → Run workflow → `notify-test` to check that it arrives.
+
 ## Running it locally
 
 ```bash

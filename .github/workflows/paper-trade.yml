@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: "live, backtest, backfill (download ~2 years, about 2 hours) or reset"
+        description: "live, backtest, backfill (download ~2 years, about 2 hours), reset or notify-test"
         default: live
 
 permissions:
@@ -20,6 +20,7 @@ jobs:
     timeout-minutes: 240
     env:
       MASSIVE_API_KEY: ${{ secrets.MASSIVE_API_KEY || secrets.MASSIVE_API }}
+      NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-python@v6
@@ -28,11 +29,12 @@ jobs:
       - run: pip install numpy==2.3.5
       - name: Run bot
         run: |
-          if [ -z "$MASSIVE_API_KEY" ]; then echo "::error::The MASSIVE_API_KEY repository secret is missing or empty (Settings > Secrets and variables > Actions > Repository secrets)"; exit 1; fi
+          if [ "${{ github.event.inputs.mode }}" != "notify-test" ] && [ -z "$MASSIVE_API_KEY" ]; then echo "::error::The MASSIVE_API_KEY repository secret is missing or empty (Settings > Secrets and variables > Actions > Repository secrets)"; exit 1; fi
           case "${{ github.event.inputs.mode || 'live' }}" in
             backtest) python bot/run.py --backtest ;;
             backfill) python bot/run.py --backfill && python bot/run.py --backtest ;;
             reset)    python bot/run.py --reset ;;
+            notify-test) python bot/run.py --test-notify; exit $? ;;
             *)        python bot/run.py ;;
           esac
       - name: Save results

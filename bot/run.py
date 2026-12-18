@@ -8,11 +8,13 @@
 No real money and no brokerage account are involved.
 """
 import json
+import os
 import sys
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 import data
+import notify
 import scanner
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -52,6 +54,16 @@ def main():
     cfg = json.loads(CONFIG.read_text())
     args = sys.argv[1:]
 
+    if "--test-notify" in args:
+        os.environ.get("NTFY_TOPIC") or sys.exit("NTFY_TOPIC secret is missing or empty")
+        acct = json.loads(STATE.read_text()) if STATE.exists() else {}
+        if acct.get("kind") == "live":
+            notify.send(acct, [])
+        else:
+            notify.send_text("Paper bot test", "Notifications work. Your first morning update "
+                             "arrives after the bot's next weekday run.")
+        return
+
     if "--backfill" in args:
         update_data(cfg, date.today() - timedelta(days=cfg["history_days"]))
         print(f"Cached {len(data.cached_days())} trading days")
@@ -85,6 +97,7 @@ def main():
     m = data.load(last_n_days=WARMUP + 120, universe=u["tickers"])
     ind = scanner.indicators(m, cfg)
     last = len(m.dates) - 1
+    todo = []
     if acct["last_date"] is None:
         scanner.mark(acct, m, last, cfg)
         scanner.plan(acct, m, ind, last, cfg)
@@ -98,6 +111,8 @@ def main():
         print(f"Processed {len(todo)} new day(s) through {m.dates[last]}")
     out = publish(acct, m, ind, last, cfg, "live")
     save(STATE, out)
+    if todo or len(out["history"]) == 1:  # no repeat on a rerun with no new day
+        notify.send(out, [m.dates[t] for t in todo])
     print(f"Equity ${out['history'][-1]['equity']:.2f}; {len(out['positions'])} open, "
           f"{len(out['orders'])} order(s) for the next session; "
           f"scan: {out['scan']['long_setups']} long / {out['scan']['short_setups']} short setups "
