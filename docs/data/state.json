@@ -1,128 +1,77 @@
 {
  "cash": 20.0,
  "positions": {},
+ "orders": [],
+ "last_orders": [],
  "trades": [],
  "history": [
   {
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "equity": 20.0,
    "bench": 20.0
   }
  ],
- "last_date": "2026-12-16",
- "started": "2026-12-16",
- "bench_symbol": "SPY",
- "bench_start": 696.15,
- "updated": "2026-12-16 22:21 UTC",
+ "last_date": "2026-12-17",
+ "started": "2026-12-17",
+ "bench_start": 719.14,
+ "updated": "2026-12-18 13:58 UTC",
+ "data_through": "2026-12-17",
+ "kind": "live",
  "config": {
   "starting_cash": 20.0,
   "currency": "USD",
-  "fractional_shares": true,
-  "commission_per_trade": 0.0,
-  "slippage_pct": 0.1,
-  "max_positions": 1,
-  "stop_loss_pct": 8.0,
+  "benchmark": "SPY",
+  "allow_longs": true,
+  "allow_shorts": false,
+  "market_filter": true,
+  "earnings_filter": true,
+  "earnings_gap_pct": 4.0,
+  "earnings_volume_x": 3.0,
+  "earnings_window_days": 40,
+  "max_positions": 4,
+  "risk_per_trade_pct": 2.0,
+  "max_position_pct": 25.0,
+  "min_price": 5.0,
+  "min_dollar_volume": 20000000,
+  "min_atr_pct": 1.5,
+  "max_atr_pct": 8.0,
+  "entry_limit_atr": 0.25,
+  "stop_atr": 2.0,
+  "target_atr": 4.0,
+  "trail_atr": 2.5,
+  "max_hold_days": 20,
   "cooldown_days": 10,
-  "watchlist": [
-   "SPY",
-   "QQQ",
-   "IWM",
-   "XLE",
-   "XLF",
-   "AAPL",
-   "MSFT",
-   "NVDA",
-   "AMZN",
-   "TSLA",
-   "JPM",
-   "F"
-  ],
-  "benchmark": "SPY"
+  "slippage_pct": 0.05,
+  "commission_per_trade": 0.0,
+  "fractional_shares": true,
+  "fractional_shorts": true,
+  "history_days": 720
  },
- "signals": {
-  "SPY": {
-   "price": 696.15,
-   "sma20": 718.0625,
-   "sma50": 744.0908,
-   "momentum": -4.95,
-   "signal": "sell"
+ "stats": {
+  "return_pct": 0.0,
+  "bench_pct": 0.0,
+  "trades": 0,
+  "wins": 0,
+  "avg_win": null,
+  "avg_loss": null,
+  "profit_factor": null,
+  "max_drawdown_pct": 0.0,
+  "pnl_by_side": {
+   "long": 0.0,
+   "short": 0.0
   },
-  "QQQ": {
-   "price": 638.94,
-   "sma20": 646.303,
-   "sma50": 681.3334,
-   "momentum": -2.74,
-   "signal": "sell"
+  "trades_by_side": {
+   "long": 0,
+   "short": 0
   },
-  "IWM": {
-   "price": 258.54,
-   "sma20": 268.1435,
-   "sma50": 273.5616,
-   "momentum": -3.91,
-   "signal": "sell"
-  },
-  "XLE": {
-   "price": 57.19,
-   "sma20": 61.064,
-   "sma50": 64.0204,
-   "momentum": -9.74,
-   "signal": "sell"
-  },
-  "XLF": {
-   "price": 53.17,
-   "sma20": 55.6705,
-   "sma50": 56.1562,
-   "momentum": -6.83,
-   "signal": "sell"
-  },
-  "AAPL": {
-   "price": 326.57,
-   "sma20": 346.6565,
-   "sma50": 345.7044,
-   "momentum": -7.2,
-   "signal": "sell"
-  },
-  "MSFT": {
-   "price": 422.29,
-   "sma20": 468.322,
-   "sma50": 505.0522,
-   "momentum": -16.58,
-   "signal": "sell"
-  },
-  "NVDA": {
-   "price": 123.28,
-   "sma20": 140.289,
-   "sma50": 177.9176,
-   "momentum": -20.7,
-   "signal": "sell"
-  },
-  "AMZN": {
-   "price": 250.29,
-   "sma20": 255.2055,
-   "sma50": 256.396,
-   "momentum": -2.95,
-   "signal": "sell"
-  },
-  "TSLA": {
-   "price": 363.56,
-   "sma20": 381.1805,
-   "sma50": 381.2752,
-   "momentum": -4.35,
-   "signal": "sell"
-  },
-  "JPM": {
-   "price": 292.01,
-   "sma20": 313.0095,
-   "sma50": 327.5902,
-   "momentum": -11.5,
-   "signal": "sell"
-  },
-  "F": {
-   "price": 11.43,
-   "sma20": 11.7035,
-   "sma50": 11.9488,
-   "momentum": 0.79,
-   "signal": "sell"
-  }
+  "days": 1
+ },
+ "scan": {
+  "date": "2026-12-17",
+  "stocks": 5535,
+  "liquid": 1875,
+  "long_setups": 0,
+  "short_setups": 4,
+  "top": []
  }
 }
