@@ -30,7 +30,7 @@ Daily prices can't show what happened first within a day. When a day touches bot
 ## Setup
 
 1. Create a free account at massive.com and copy your API key.
-2. In this repo: Settings → Secrets and variables → Actions → New repository secret, named `MASSIVE_API_KEY`.
+2. In this repo: Settings → Secrets and variables → Actions → New repository secret, named `MASSIVE_API_KEY` (`MASSIVE_API` also works).
 3. Actions → Paper trade → Run workflow → `backfill`. This downloads about 2 years of daily prices for every stock (about 2 hours on the free plan's 5 requests a minute), then runs the past test.
 4. From then on the bot runs on its own each weekday at 8:17am New York time (9:17am in summer).
 
