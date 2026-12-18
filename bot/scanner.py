@@ -71,6 +71,28 @@ def indicators(m, cfg):
         ind["short"] = (base & (c < ind["sma20"]) & (ind["sma20"] < ind["sma50"])
                         & (ind["sma50"] < ind["sma50_prev"]) & (c < ind["lo20"]) & (ind["ret20"] < 0))
         ind["score"] = np.abs(ind["ret20"]) / ind["atrp"]
+
+        # Earnings filter. The free data plan has no earnings calendar, so earnings days are
+        # spotted from prices: a big opening gap on heavy volume. Companies report about every
+        # 63 trading days, so a stock whose last report was recent shouldn't report again
+        # while the bot holds it.
+        if cfg.get("earnings_filter"):
+            v_prior = _rolling_prior(v, 50, np.mean)
+            event = (np.abs(m.o / pc - 1) >= cfg["earnings_gap_pct"] / 100) & (v >= cfg["earnings_volume_x"] * v_prior)
+            rows = np.arange(len(c))[:, None]
+            last = np.maximum.accumulate(np.where(event, rows, -10**6), axis=0)
+            ind["since_report"] = rows - last
+            ind["long"] &= ind["since_report"] <= cfg["earnings_window_days"]
+            ind["short"] &= ind["since_report"] <= cfg["earnings_window_days"]
+
+        # Market filter: only buy while the benchmark (SPY) is above its 50-day average.
+        if cfg.get("market_filter"):
+            b = m.idx.get(cfg["benchmark"])
+            if b is not None:
+                up = c[:, b] > ind["sma50"][:, b]
+                ind["market_up"] = up
+                ind["long"] &= up[:, None]
+                ind["short"] &= ~up[:, None]
     return ind
 
 
