@@ -1,6 +1,6 @@
 # Paper trading bot
 
-Scans every stock listed on a US exchange each weekday morning and trades a pretend $20 USD account, long and short, against real prices. No brokerage account is connected and no real orders are placed.
+Scans every stock listed on a US exchange each weekday morning and trades a pretend $20 USD account against real prices. It only buys (shorting is off; set `allow_shorts` to turn it back on). No brokerage account is connected and no real orders are placed.
 
 - `bot/run.py`: the morning run, the past test and the data download
 - `bot/scanner.py`: indicators, the long and short setups, order planning and the trading simulation
@@ -16,7 +16,7 @@ Scans every stock listed on a US exchange each weekday morning and trades a pret
 2. **Scan.** Every US-listed common stock and ADR (NYSE, Nasdaq, NYSE American, Cboe and others; no OTC). Keep the ones priced `min_price` or more that trade at least `min_dollar_volume` a day, and whose average daily range (ATR) is between `min_atr_pct` and `max_atr_pct` of the price.
 3. **Find setups.**
    - **Long:** a new 20-day closing high, price above its 20-day average, which is above the 50-day average, and the 50-day average is rising.
-   - **Short:** the mirror image, a new 20-day low in a downtrend.
+   - **Short (off by default):** the mirror image, a new 20-day low in a downtrend.
    - Ranked by the 20-day move divided by ATR %, so steady trends beat jumpy ones.
 4. **Plan orders**, up to `max_positions` open at once:
    - **Entry:** a limit order `entry_limit_atr` × ATR beyond the last close, good for one day, so it doesn't chase a big opening jump.

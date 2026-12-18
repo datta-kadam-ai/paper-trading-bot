@@ -1,49 +1,37 @@
 {
- "cash": 2.516005128826214,
+ "cash": 6.0238800820050615,
  "positions": {
-  "XERS": {
-   "side": "long",
-   "qty": 0.1632,
-   "entry": 17.979,
-   "fee": 0.0,
-   "stop": 18.9668,
-   "target": 20.6562,
-   "atr": 0.6693,
-   "peak": 20.64,
-   "since": "2026-11-30",
-   "days": 13,
-   "last": 20.64,
-   "trailed": true
-  },
-  "HDB": {
-   "side": "long",
-   "qty": 0.1173,
-   "entry": 28.7344,
-   "fee": 0.0,
-   "stop": 27.4622,
-   "target": 31.2788,
-   "atr": 0.6361,
-   "peak": 28.86,
-   "since": "2026-12-01",
-   "days": 12,
-   "last": 28.7
-  },
   "BRBR": {
    "side": "long",
-   "qty": 0.1158,
-   "entry": 17.7289,
+   "qty": 0.1275,
+   "entry": 15.0775,
    "fee": 0.0,
-   "stop": 15.3813,
-   "target": 22.4241,
-   "atr": 1.1738,
+   "stop": 15.5,
+   "target": 18.8375,
+   "atr": 0.94,
    "peak": 17.85,
+   "since": "2026-11-20",
+   "days": 18,
+   "last": 17.47,
+   "trailed": true
+  },
+  "CHTR": {
+   "side": "long",
+   "qty": 0.0139,
+   "entry": 176.6383,
+   "fee": 0.0,
+   "stop": 158.9297,
+   "target": 213.6627,
+   "atr": 9.2561,
+   "peak": 182.07,
    "since": "2026-12-09",
    "days": 6,
-   "last": 17.47
+   "last": 173.14,
+   "trailed": true
   },
   "CRTO": {
    "side": "long",
-   "qty": 0.1064,
+   "qty": 0.1018,
    "entry": 24.7624,
    "fee": 0.0,
    "stop": 23.3462,
@@ -56,7 +44,20 @@
    "trailed": true
   }
  },
- "orders": [],
+ "orders": [
+  {
+   "symbol": "MOD",
+   "side": "long",
+   "qty": 0.0101,
+   "limit": 256.4857,
+   "close": 253.21,
+   "atr": 13.1029,
+   "made": "2026-12-17",
+   "stop": 230.28,
+   "target": 308.8971,
+   "reason": "new 20-day high, +83.6% in 20 days"
+  }
+ ],
  "last_orders": [],
  "trades": [
   {
@@ -81,49 +82,23 @@
   },
   {
    "date": "2025-03-31",
-   "action": "short",
-   "symbol": "VFC",
-   "side": "short",
-   "qty": 0.2585,
-   "price": 15.4889,
-   "pnl": null,
-   "reason": "new 20-day low, -37.1% in 20 days"
-  },
-  {
-   "date": "2025-04-02",
    "action": "buy",
-   "symbol": "EQNR",
+   "symbol": "EGO",
    "side": "long",
-   "qty": 0.1865,
-   "price": 26.8134,
+   "qty": 0.2957,
+   "price": 16.7984,
    "pnl": null,
-   "reason": "new 20-day high, +19.8% in 20 days"
+   "reason": "new 20-day high, +21.8% in 20 days"
   },
   {
-   "date": "2025-04-03",
-   "action": "cover",
-   "symbol": "VFC",
-   "side": "short",
-   "qty": 0.2585,
-   "price": 12.4007,
-   "entry": 15.4889,
-   "since": "2025-03-31",
-   "pnl": 0.7983,
-   "pnl_pct": 19.94,
-   "reason": "profit target"
-  },
-  {
-   "date": "2025-04-03",
-   "action": "sell",
-   "symbol": "EQNR",
+   "date": "2025-03-31",
+   "action": "buy",
+   "symbol": "GFI",
    "side": "long",
-   "qty": 0.1865,
-   "price": 25.3773,
-   "entry": 26.8134,
-   "since": "2025-04-02",
-   "pnl": -0.2678,
-   "pnl_pct": -5.36,
-   "reason": "stop loss (opened below it)"
+   "qty": 0.2263,
+   "price": 22.1028,
+   "pnl": null,
+   "reason": "new 20-day high, +21.9% in 20 days"
   },
   {
    "date": "2025-04-04",
@@ -153,250 +128,194 @@
   },
   {
    "date": "2025-04-04",
-   "action": "buy",
-   "symbol": "NGG",
+   "action": "sell",
+   "symbol": "EGO",
    "side": "long",
-   "qty": 0.0773,
-   "price": 66.6044,
-   "pnl": null,
-   "reason": "new 20-day high, +16.7% in 20 days"
+   "qty": 0.2957,
+   "price": 16.5532,
+   "entry": 16.7984,
+   "since": "2025-03-31",
+   "pnl": -0.0725,
+   "pnl_pct": -1.46,
+   "reason": "trailing stop"
   },
   {
    "date": "2025-04-04",
    "action": "sell",
-   "symbol": "NGG",
+   "symbol": "GFI",
    "side": "long",
-   "qty": 0.0773,
-   "price": 64.1983,
-   "entry": 66.6044,
-   "since": "2025-04-04",
-   "pnl": -0.186,
-   "pnl_pct": -3.61,
-   "reason": "stop loss (same day)"
-  },
-  {
-   "date": "2025-04-04",
-   "action": "short",
-   "symbol": "ARVN",
-   "side": "short",
-   "qty": 0.4292,
-   "price": 6.7763,
-   "pnl": null,
-   "reason": "new 20-day low, -61.8% in 20 days"
-  },
-  {
-   "date": "2025-04-07",
-   "action": "short",
-   "symbol": "NVO",
-   "side": "short",
-   "qty": 0.0807,
-   "price": 61.9477,
-   "pnl": null,
-   "reason": "new 20-day low, -28.2% in 20 days"
-  },
-  {
-   "date": "2025-04-07",
-   "action": "short",
-   "symbol": "GMAB",
-   "side": "short",
-   "qty": 0.2744,
-   "price": 18.2291,
-   "pnl": null,
-   "reason": "new 20-day low, -23.8% in 20 days"
-  },
-  {
-   "date": "2025-04-07",
-   "action": "short",
-   "symbol": "LOGI",
-   "side": "short",
-   "qty": 0.0694,
-   "price": 68.545,
-   "pnl": null,
-   "reason": "new 20-day low, -29.0% in 20 days"
+   "qty": 0.2263,
+   "price": 20.931,
+   "entry": 22.1028,
+   "since": "2025-03-31",
+   "pnl": -0.2652,
+   "pnl_pct": -5.3,
+   "reason": "trailing stop"
   },
   {
    "date": "2025-04-09",
-   "action": "cover",
-   "symbol": "LOGI",
-   "side": "short",
-   "qty": 0.0694,
-   "price": 72.8136,
-   "entry": 68.545,
-   "since": "2025-04-07",
-   "pnl": -0.2962,
-   "pnl_pct": -6.23,
-   "reason": "trailing stop"
+   "action": "buy",
+   "symbol": "AGL",
+   "side": "long",
+   "qty": 0.0184,
+   "price": 133.8169,
+   "pnl": null,
+   "reason": "new 20-day high, +39.2% in 20 days"
+  },
+  {
+   "date": "2025-04-09",
+   "action": "buy",
+   "symbol": "UNH",
+   "side": "long",
+   "qty": 0.0086,
+   "price": 557.4564,
+   "pnl": null,
+   "reason": "new 20-day high, +13.8% in 20 days"
+  },
+  {
+   "date": "2025-04-09",
+   "action": "buy",
+   "symbol": "ALHC",
+   "side": "long",
+   "qty": 0.1926,
+   "price": 18.9495,
+   "pnl": null,
+   "reason": "new 20-day high, +22.9% in 20 days"
   },
   {
    "date": "2025-04-10",
    "action": "buy",
-   "symbol": "UNH",
+   "symbol": "CELH",
    "side": "long",
-   "qty": 0.0082,
-   "price": 580.5251,
+   "qty": 0.0752,
+   "price": 37.3487,
    "pnl": null,
-   "reason": "new 20-day high, +20.2% in 20 days"
+   "reason": "new 20-day high, +35.5% in 20 days"
   },
   {
-   "date": "2025-04-14",
-   "action": "cover",
-   "symbol": "ARVN",
-   "side": "short",
-   "qty": 0.4292,
-   "price": 7.3965,
-   "entry": 6.7763,
-   "since": "2025-04-04",
-   "pnl": -0.2662,
-   "pnl_pct": -9.15,
+   "date": "2025-04-17",
+   "action": "sell",
+   "symbol": "AGL",
+   "side": "long",
+   "qty": 0.0184,
+   "price": 115.8845,
+   "entry": 133.8169,
+   "since": "2025-04-09",
+   "pnl": -0.33,
+   "pnl_pct": -13.4,
    "reason": "trailing stop"
-  },
-  {
-   "date": "2025-04-14",
-   "action": "cover",
-   "symbol": "NVO",
-   "side": "short",
-   "qty": 0.0807,
-   "price": 66.551,
-   "entry": 61.9477,
-   "since": "2025-04-07",
-   "pnl": -0.3715,
-   "pnl_pct": -7.43,
-   "reason": "stop loss"
-  },
-  {
-   "date": "2025-04-15",
-   "action": "cover",
-   "symbol": "GMAB",
-   "side": "short",
-   "qty": 0.2744,
-   "price": 19.6598,
-   "entry": 18.2291,
-   "since": "2025-04-07",
-   "pnl": -0.3926,
-   "pnl_pct": -7.85,
-   "reason": "stop loss (opened above it)"
-  },
-  {
-   "date": "2025-04-15",
-   "action": "buy",
-   "symbol": "HRB",
-   "side": "long",
-   "qty": 0.0765,
-   "price": 60.9505,
-   "pnl": null,
-   "reason": "new 20-day high, +16.5% in 20 days"
-  },
-  {
-   "date": "2025-04-15",
-   "action": "buy",
-   "symbol": "EGO",
-   "side": "long",
-   "qty": 0.1905,
-   "price": 19.6557,
-   "pnl": null,
-   "reason": "new 20-day high, +25.2% in 20 days"
   },
   {
    "date": "2025-04-17",
    "action": "sell",
    "symbol": "UNH",
    "side": "long",
-   "qty": 0.0082,
+   "qty": 0.0086,
    "price": 481.709,
-   "entry": 580.5251,
-   "since": "2025-04-10",
-   "pnl": -0.8103,
-   "pnl_pct": -17.02,
+   "entry": 557.4564,
+   "since": "2025-04-09",
+   "pnl": -0.6514,
+   "pnl_pct": -13.59,
    "reason": "trailing stop (opened below it)"
   },
   {
    "date": "2025-04-17",
-   "action": "buy",
-   "symbol": "HMY",
+   "action": "sell",
+   "symbol": "ALHC",
    "side": "long",
-   "qty": 0.1616,
-   "price": 17.4687,
+   "qty": 0.1926,
+   "price": 17.2739,
+   "entry": 18.9495,
+   "since": "2025-04-09",
+   "pnl": -0.3227,
+   "pnl_pct": -8.84,
+   "reason": "trailing stop"
+  },
+  {
+   "date": "2025-04-21",
+   "action": "buy",
+   "symbol": "HRB",
+   "side": "long",
+   "qty": 0.0705,
+   "price": 63.0415,
    "pnl": null,
-   "reason": "new 20-day high, +42.4% in 20 days"
+   "reason": "new 20-day high, +20.3% in 20 days"
   },
   {
    "date": "2025-04-21",
    "action": "buy",
    "symbol": "TTAN",
    "side": "long",
-   "qty": 0.0237,
+   "qty": 0.0236,
    "price": 119.2096,
    "pnl": null,
    "reason": "new 20-day high, +27.4% in 20 days"
   },
   {
-   "date": "2025-04-28",
-   "action": "sell",
-   "symbol": "HMY",
-   "side": "long",
-   "qty": 0.1616,
-   "price": 15.1224,
-   "entry": 17.4687,
-   "since": "2025-04-17",
-   "pnl": -0.3792,
-   "pnl_pct": -13.43,
-   "reason": "stop loss (opened below it)"
-  },
-  {
-   "date": "2025-04-29",
+   "date": "2025-04-21",
    "action": "buy",
-   "symbol": "STNE",
+   "symbol": "TMDX",
    "side": "long",
-   "qty": 0.2781,
-   "price": 14.2471,
+   "qty": 0.0304,
+   "price": 87.8939,
    "pnl": null,
-   "reason": "new 20-day high, +29.5% in 20 days"
+   "reason": "new 20-day high, +28.2% in 20 days"
   },
   {
-   "date": "2025-05-09",
+   "date": "2025-04-24",
    "action": "sell",
    "symbol": "HRB",
    "side": "long",
-   "qty": 0.0765,
-   "price": 58.0842,
-   "entry": 60.9505,
-   "since": "2025-04-15",
-   "pnl": -0.2193,
-   "pnl_pct": -4.7,
-   "reason": "trailing stop"
+   "qty": 0.0705,
+   "price": 58.7271,
+   "entry": 63.0415,
+   "since": "2025-04-21",
+   "pnl": -0.3042,
+   "pnl_pct": -6.84,
+   "reason": "stop loss"
+  },
+  {
+   "date": "2025-04-25",
+   "action": "buy",
+   "symbol": "LOAR",
+   "side": "long",
+   "qty": 0.0314,
+   "price": 92.5463,
+   "pnl": null,
+   "reason": "new 20-day high, +37.9% in 20 days"
   },
   {
    "date": "2025-05-09",
    "action": "sell",
-   "symbol": "STNE",
+   "symbol": "CELH",
    "side": "long",
-   "qty": 0.2781,
-   "price": 12.9966,
-   "entry": 14.2471,
-   "since": "2025-04-29",
-   "pnl": -0.3478,
-   "pnl_pct": -8.78,
-   "reason": "stop loss"
+   "qty": 0.0752,
+   "price": 36.7516,
+   "entry": 37.3487,
+   "since": "2025-04-10",
+   "pnl": -0.0449,
+   "pnl_pct": -1.6,
+   "reason": "time limit: 20 days"
   },
   {
-   "date": "2025-05-12",
+   "date": "2025-05-09",
    "action": "sell",
-   "symbol": "EGO",
+   "symbol": "TMDX",
    "side": "long",
-   "qty": 0.1905,
-   "price": 17.9315,
-   "entry": 19.6557,
-   "since": "2025-04-15",
-   "pnl": -0.3285,
-   "pnl_pct": -8.77,
-   "reason": "trailing stop"
+   "qty": 0.0304,
+   "price": 114.5427,
+   "entry": 87.8939,
+   "since": "2025-04-21",
+   "pnl": 0.8101,
+   "pnl_pct": 30.32,
+   "reason": "profit target (opened above it)"
   },
   {
    "date": "2025-05-12",
    "action": "buy",
    "symbol": "SEZL",
    "side": "long",
-   "qty": 0.0272,
+   "qty": 0.0298,
    "price": 88.3341,
    "pnl": null,
    "reason": "new 20-day high, +139.2% in 20 days"
@@ -406,31 +325,44 @@
    "action": "buy",
    "symbol": "DAVE",
    "side": "long",
-   "qty": 0.019,
+   "qty": 0.0209,
    "price": 169.5276,
    "pnl": null,
    "reason": "new 20-day high, +102.7% in 20 days"
   },
   {
    "date": "2025-05-13",
+   "action": "sell",
+   "symbol": "LOAR",
+   "side": "long",
+   "qty": 0.0314,
+   "price": 85.1659,
+   "entry": 92.5463,
+   "since": "2025-04-25",
+   "pnl": -0.2317,
+   "pnl_pct": -7.97,
+   "reason": "trailing stop"
+  },
+  {
+   "date": "2025-05-14",
    "action": "buy",
    "symbol": "NRG",
    "side": "long",
-   "qty": 0.0272,
-   "price": 149.7048,
+   "qty": 0.0293,
+   "price": 154.8274,
    "pnl": null,
-   "reason": "new 20-day high, +59.4% in 20 days"
+   "reason": "new 20-day high, +63.4% in 20 days"
   },
   {
    "date": "2025-05-19",
    "action": "sell",
    "symbol": "TTAN",
    "side": "long",
-   "qty": 0.0237,
+   "qty": 0.0236,
    "price": 129.3053,
    "entry": 119.2096,
    "since": "2025-04-21",
-   "pnl": 0.2393,
+   "pnl": 0.2383,
    "pnl_pct": 8.47,
    "reason": "time limit: 20 days"
   },
@@ -439,7 +371,7 @@
    "action": "buy",
    "symbol": "ATI",
    "side": "long",
-   "qty": 0.0569,
+   "qty": 0.062,
    "price": 75.8279,
    "pnl": null,
    "reason": "new 20-day high, +72.9% in 20 days"
@@ -449,11 +381,11 @@
    "action": "sell",
    "symbol": "DAVE",
    "side": "long",
-   "qty": 0.019,
+   "qty": 0.0209,
    "price": 204.9915,
    "entry": 169.5276,
    "since": "2025-05-12",
-   "pnl": 0.6738,
+   "pnl": 0.7412,
    "pnl_pct": 20.92,
    "reason": "profit target"
   },
@@ -462,7 +394,7 @@
    "action": "buy",
    "symbol": "IRTC",
    "side": "long",
-   "qty": 0.0312,
+   "qty": 0.0341,
    "price": 145.4327,
    "pnl": null,
    "reason": "new 20-day high, +37.3% in 20 days"
@@ -472,11 +404,11 @@
    "action": "sell",
    "symbol": "IRTC",
    "side": "long",
-   "qty": 0.0312,
+   "qty": 0.0341,
    "price": 138.127,
    "entry": 145.4327,
    "since": "2025-05-28",
-   "pnl": -0.2279,
+   "pnl": -0.2491,
    "pnl_pct": -5.02,
    "reason": "stop loss (same day)"
   },
@@ -485,11 +417,11 @@
    "action": "sell",
    "symbol": "SEZL",
    "side": "long",
-   "qty": 0.0272,
+   "qty": 0.0298,
    "price": 114.1829,
    "entry": 88.3341,
    "since": "2025-05-12",
-   "pnl": 0.7031,
+   "pnl": 0.7703,
    "pnl_pct": 29.26,
    "reason": "profit target (opened above it)"
   },
@@ -498,7 +430,7 @@
    "action": "buy",
    "symbol": "TTMI",
    "side": "long",
-   "qty": 0.1509,
+   "qty": 0.1646,
    "price": 30.2024,
    "pnl": null,
    "reason": "new 20-day high, +46.7% in 20 days"
@@ -508,7 +440,7 @@
    "action": "buy",
    "symbol": "EYE",
    "side": "long",
-   "qty": 0.2261,
+   "qty": 0.2465,
    "price": 20.0,
    "pnl": null,
    "reason": "new 20-day high, +61.5% in 20 days"
@@ -518,11 +450,11 @@
    "action": "sell",
    "symbol": "TTMI",
    "side": "long",
-   "qty": 0.1509,
+   "qty": 0.1646,
    "price": 33.8227,
    "entry": 30.2024,
    "since": "2025-05-29",
-   "pnl": 0.5463,
+   "pnl": 0.5959,
    "pnl_pct": 11.99,
    "reason": "profit target"
   },
@@ -531,44 +463,44 @@
    "action": "buy",
    "symbol": "TPC",
    "side": "long",
-   "qty": 0.1224,
+   "qty": 0.1335,
    "price": 39.2274,
    "pnl": null,
    "reason": "new 20-day high, +64.6% in 20 days"
   },
   {
-   "date": "2025-06-11",
+   "date": "2025-06-12",
    "action": "sell",
    "symbol": "NRG",
    "side": "long",
-   "qty": 0.0272,
-   "price": 148.9955,
-   "entry": 149.7048,
-   "since": "2025-05-13",
-   "pnl": -0.0193,
-   "pnl_pct": -0.47,
+   "qty": 0.0293,
+   "price": 150.9245,
+   "entry": 154.8274,
+   "since": "2025-05-14",
+   "pnl": -0.1144,
+   "pnl_pct": -2.52,
    "reason": "time limit: 20 days"
   },
   {
-   "date": "2025-06-12",
+   "date": "2025-06-13",
    "action": "buy",
    "symbol": "SBSW",
    "side": "long",
-   "qty": 0.6796,
-   "price": 6.9535,
+   "qty": 0.7287,
+   "price": 6.8534,
    "pnl": null,
-   "reason": "new 20-day high, +51.7% in 20 days"
+   "reason": "new 20-day high, +57.1% in 20 days"
   },
   {
    "date": "2025-06-18",
    "action": "sell",
    "symbol": "ATI",
    "side": "long",
-   "qty": 0.0569,
+   "qty": 0.062,
    "price": 82.1389,
    "entry": 75.8279,
    "since": "2025-05-20",
-   "pnl": 0.3591,
+   "pnl": 0.3913,
    "pnl_pct": 8.32,
    "reason": "time limit: 20 days"
   },
@@ -577,11 +509,11 @@
    "action": "sell",
    "symbol": "EYE",
    "side": "long",
-   "qty": 0.2261,
+   "qty": 0.2465,
    "price": 22.8294,
    "entry": 20.0,
    "since": "2025-05-30",
-   "pnl": 0.6397,
+   "pnl": 0.6974,
    "pnl_pct": 14.15,
    "reason": "profit target"
   },
@@ -590,7 +522,7 @@
    "action": "buy",
    "symbol": "AEVA",
    "side": "long",
-   "qty": 0.101,
+   "qty": 0.1108,
    "price": 27.7339,
    "pnl": null,
    "reason": "new 20-day high, +84.6% in 20 days"
@@ -600,11 +532,11 @@
    "action": "sell",
    "symbol": "AEVA",
    "side": "long",
-   "qty": 0.101,
+   "qty": 0.1108,
    "price": 23.8056,
    "entry": 27.7339,
    "since": "2025-06-20",
-   "pnl": -0.3968,
+   "pnl": -0.4353,
    "pnl_pct": -14.16,
    "reason": "stop loss (same day)"
   },
@@ -613,7 +545,7 @@
    "action": "buy",
    "symbol": "LEU",
    "side": "long",
-   "qty": 0.0151,
+   "qty": 0.0166,
    "price": 193.3389,
    "pnl": null,
    "reason": "new 20-day high, +103.6% in 20 days"
@@ -623,7 +555,7 @@
    "action": "buy",
    "symbol": "ASTS",
    "side": "long",
-   "qty": 0.0602,
+   "qty": 0.0661,
    "price": 43.7669,
    "pnl": null,
    "reason": "new 20-day high, +92.8% in 20 days"
@@ -633,11 +565,11 @@
    "action": "sell",
    "symbol": "TPC",
    "side": "long",
-   "qty": 0.1224,
+   "qty": 0.1335,
    "price": 44.2892,
    "entry": 39.2274,
    "since": "2025-06-06",
-   "pnl": 0.6196,
+   "pnl": 0.6758,
    "pnl_pct": 12.9,
    "reason": "profit target"
   },
@@ -646,7 +578,7 @@
    "action": "buy",
    "symbol": "INSM",
    "side": "long",
-   "qty": 0.0432,
+   "qty": 0.0473,
    "price": 105.3026,
    "pnl": null,
    "reason": "new 20-day high, +56.8% in 20 days"
@@ -656,11 +588,11 @@
    "action": "sell",
    "symbol": "LEU",
    "side": "long",
-   "qty": 0.0151,
+   "qty": 0.0166,
    "price": 163.3783,
    "entry": 193.3389,
    "since": "2025-06-23",
-   "pnl": -0.4524,
+   "pnl": -0.4973,
    "pnl_pct": -15.5,
    "reason": "stop loss (opened below it)"
   },
@@ -669,7 +601,7 @@
    "action": "buy",
    "symbol": "QS",
    "side": "long",
-   "qty": 0.4009,
+   "qty": 0.4396,
    "price": 7.5538,
    "pnl": null,
    "reason": "new 20-day high, +77.1% in 20 days"
@@ -679,11 +611,11 @@
    "action": "sell",
    "symbol": "QS",
    "side": "long",
-   "qty": 0.4009,
+   "qty": 0.4396,
    "price": 6.5597,
    "entry": 7.5538,
    "since": "2025-06-27",
-   "pnl": -0.3985,
+   "pnl": -0.437,
    "pnl_pct": -13.16,
    "reason": "stop loss (same day)"
   },
@@ -692,7 +624,7 @@
    "action": "buy",
    "symbol": "AVAV",
    "side": "long",
-   "qty": 0.0133,
+   "qty": 0.0146,
    "price": 281.7442,
    "pnl": null,
    "reason": "new 20-day high, +61.2% in 20 days"
@@ -702,11 +634,11 @@
    "action": "sell",
    "symbol": "ASTS",
    "side": "long",
-   "qty": 0.0602,
+   "qty": 0.0661,
    "price": 45.1526,
    "entry": 43.7669,
    "since": "2025-06-23",
-   "pnl": 0.0834,
+   "pnl": 0.0916,
    "pnl_pct": 3.17,
    "reason": "trailing stop"
   },
@@ -715,11 +647,11 @@
    "action": "sell",
    "symbol": "AVAV",
    "side": "long",
-   "qty": 0.0133,
+   "qty": 0.0146,
    "price": 253.3499,
    "entry": 281.7442,
    "since": "2025-06-30",
-   "pnl": -0.3776,
+   "pnl": -0.4146,
    "pnl_pct": -10.08,
    "reason": "stop loss"
   },
@@ -728,7 +660,7 @@
    "action": "buy",
    "symbol": "FERG",
    "side": "long",
-   "qty": 0.0207,
+   "qty": 0.0227,
    "price": 221.3756,
    "pnl": null,
    "reason": "new 20-day high, +22.5% in 20 days"
@@ -738,7 +670,7 @@
    "action": "buy",
    "symbol": "EVH",
    "side": "long",
-   "qty": 0.3459,
+   "qty": 0.3793,
    "price": 11.2156,
    "pnl": null,
    "reason": "new 20-day high, +53.6% in 20 days"
@@ -748,57 +680,57 @@
    "action": "sell",
    "symbol": "INSM",
    "side": "long",
-   "qty": 0.0432,
+   "qty": 0.0473,
    "price": 95.915,
    "entry": 105.3026,
    "since": "2025-06-25",
-   "pnl": -0.4055,
+   "pnl": -0.444,
    "pnl_pct": -8.91,
    "reason": "stop loss"
+  },
+  {
+   "date": "2025-07-07",
+   "action": "sell",
+   "symbol": "SBSW",
+   "side": "long",
+   "qty": 0.7287,
+   "price": 7.975,
+   "entry": 6.8534,
+   "since": "2025-06-13",
+   "pnl": 0.8173,
+   "pnl_pct": 16.37,
+   "reason": "profit target"
   },
   {
    "date": "2025-07-07",
    "action": "buy",
    "symbol": "VSAT",
    "side": "long",
-   "qty": 0.201,
+   "qty": 0.2203,
    "price": 16.028,
    "pnl": null,
    "reason": "new 20-day high, +83.1% in 20 days"
   },
   {
-   "date": "2025-07-11",
-   "action": "sell",
-   "symbol": "SBSW",
-   "side": "long",
-   "qty": 0.6796,
-   "price": 8.1159,
-   "entry": 6.9535,
-   "since": "2025-06-12",
-   "pnl": 0.79,
-   "pnl_pct": 16.72,
-   "reason": "profit target (opened above it)"
-  },
-  {
-   "date": "2025-07-14",
+   "date": "2025-07-08",
    "action": "buy",
-   "symbol": "PARR",
+   "symbol": "MLCO",
    "side": "long",
-   "qty": 0.1317,
-   "price": 34.7574,
+   "qty": 0.5978,
+   "price": 8.6931,
    "pnl": null,
-   "reason": "new 20-day high, +48.5% in 20 days"
+   "reason": "new 20-day high, +45.2% in 20 days"
   },
   {
    "date": "2025-07-16",
    "action": "sell",
    "symbol": "FERG",
    "side": "long",
-   "qty": 0.0207,
+   "qty": 0.0227,
    "price": 214.7791,
    "entry": 221.3756,
    "since": "2025-07-02",
-   "pnl": -0.1365,
+   "pnl": -0.1497,
    "pnl_pct": -2.98,
    "reason": "trailing stop"
   },
@@ -807,7 +739,7 @@
    "action": "buy",
    "symbol": "BKSY",
    "side": "long",
-   "qty": 0.0896,
+   "qty": 0.0995,
    "price": 26.4632,
    "pnl": null,
    "reason": "new 20-day high, +126.2% in 20 days"
@@ -817,37 +749,24 @@
    "action": "sell",
    "symbol": "EVH",
    "side": "long",
-   "qty": 0.3459,
+   "qty": 0.3793,
    "price": 10.4553,
    "entry": 11.2156,
    "since": "2025-07-02",
-   "pnl": -0.263,
+   "pnl": -0.2884,
    "pnl_pct": -6.78,
    "reason": "trailing stop"
   },
   {
    "date": "2025-07-18",
    "action": "sell",
-   "symbol": "PARR",
-   "side": "long",
-   "qty": 0.1317,
-   "price": 32.0034,
-   "entry": 34.7574,
-   "since": "2025-07-14",
-   "pnl": -0.3627,
-   "pnl_pct": -7.92,
-   "reason": "stop loss"
-  },
-  {
-   "date": "2025-07-18",
-   "action": "sell",
    "symbol": "BKSY",
    "side": "long",
-   "qty": 0.0896,
+   "qty": 0.0995,
    "price": 22.2489,
    "entry": 26.4632,
    "since": "2025-07-17",
-   "pnl": -0.3776,
+   "pnl": -0.4193,
    "pnl_pct": -15.93,
    "reason": "stop loss (opened below it)"
   },
@@ -856,7 +775,7 @@
    "action": "buy",
    "symbol": "QS",
    "side": "long",
-   "qty": 0.1788,
+   "qty": 0.2005,
    "price": 14.037,
    "pnl": null,
    "reason": "new 20-day high, +234.2% in 20 days"
@@ -866,11 +785,11 @@
    "action": "sell",
    "symbol": "QS",
    "side": "long",
-   "qty": 0.1788,
+   "qty": 0.2005,
    "price": 12.0532,
    "entry": 14.037,
    "since": "2025-07-21",
-   "pnl": -0.3547,
+   "pnl": -0.3978,
    "pnl_pct": -14.13,
    "reason": "stop loss (same day)"
   },
@@ -879,63 +798,30 @@
    "action": "buy",
    "symbol": "AMPX",
    "side": "long",
-   "qty": 0.27,
+   "qty": 0.3028,
    "price": 8.8281,
    "pnl": null,
    "reason": "new 20-day high, +129.7% in 20 days"
-  },
-  {
-   "date": "2025-07-21",
-   "action": "buy",
-   "symbol": "JOBY",
-   "side": "long",
-   "qty": 0.1557,
-   "price": 17.8889,
-   "pnl": null,
-   "reason": "new 20-day high, +101.1% in 20 days"
   },
   {
    "date": "2025-07-22",
    "action": "sell",
    "symbol": "VSAT",
    "side": "long",
-   "qty": 0.201,
+   "qty": 0.2203,
    "price": 14.1547,
    "entry": 16.028,
    "since": "2025-07-07",
-   "pnl": -0.3765,
+   "pnl": -0.4127,
    "pnl_pct": -11.69,
    "reason": "stop loss"
-  },
-  {
-   "date": "2025-07-22",
-   "action": "sell",
-   "symbol": "JOBY",
-   "side": "long",
-   "qty": 0.1557,
-   "price": 15.6095,
-   "entry": 17.8889,
-   "since": "2025-07-21",
-   "pnl": -0.3549,
-   "pnl_pct": -12.74,
-   "reason": "stop loss"
-  },
-  {
-   "date": "2025-07-23",
-   "action": "buy",
-   "symbol": "MLCO",
-   "side": "long",
-   "qty": 0.448,
-   "price": 9.1346,
-   "pnl": null,
-   "reason": "new 20-day high, +37.7% in 20 days"
   },
   {
    "date": "2025-07-23",
    "action": "buy",
    "symbol": "IVZ",
    "side": "long",
-   "qty": 0.1924,
+   "qty": 0.2217,
    "price": 21.4207,
    "pnl": null,
    "reason": "new 20-day high, +42.3% in 20 days"
@@ -945,7 +831,7 @@
    "action": "buy",
    "symbol": "FLNC",
    "side": "long",
-   "qty": 0.2585,
+   "qty": 0.2978,
    "price": 9.96,
    "pnl": null,
    "reason": "new 20-day high, +81.7% in 20 days"
@@ -955,11 +841,11 @@
    "action": "sell",
    "symbol": "AMPX",
    "side": "long",
-   "qty": 0.27,
+   "qty": 0.3028,
    "price": 7.5143,
    "entry": 8.8281,
    "since": "2025-07-21",
-   "pnl": -0.3547,
+   "pnl": -0.3978,
    "pnl_pct": -14.88,
    "reason": "stop loss"
   },
@@ -968,67 +854,57 @@
    "action": "sell",
    "symbol": "FLNC",
    "side": "long",
-   "qty": 0.2585,
+   "qty": 0.2978,
    "price": 8.6797,
    "entry": 9.96,
    "since": "2025-07-23",
-   "pnl": -0.331,
+   "pnl": -0.3813,
    "pnl_pct": -12.85,
    "reason": "stop loss"
-  },
-  {
-   "date": "2025-07-30",
-   "action": "sell",
-   "symbol": "MLCO",
-   "side": "long",
-   "qty": 0.448,
-   "price": 8.5957,
-   "entry": 9.1346,
-   "since": "2025-07-23",
-   "pnl": -0.2414,
-   "pnl_pct": -5.9,
-   "reason": "stop loss (opened below it)"
   },
   {
    "date": "2025-07-30",
    "action": "buy",
    "symbol": "WLDN",
    "side": "long",
-   "qty": 0.047,
+   "qty": 0.054,
    "price": 83.0815,
    "pnl": null,
    "reason": "new 20-day high, +33.5% in 20 days"
   },
   {
    "date": "2025-07-30",
-   "action": "short",
-   "symbol": "CNC",
-   "side": "short",
-   "qty": 0.1115,
-   "price": 25.887,
+   "action": "buy",
+   "symbol": "ONC",
+   "side": "long",
+   "qty": 0.0118,
+   "price": 303.0414,
    "pnl": null,
-   "reason": "new 20-day low, -53.0% in 20 days"
+   "reason": "new 20-day high, +26.3% in 20 days"
   },
   {
    "date": "2025-07-31",
-   "action": "buy",
-   "symbol": "BE",
+   "action": "sell",
+   "symbol": "MLCO",
    "side": "long",
-   "qty": 0.0836,
-   "price": 37.0185,
-   "pnl": null,
-   "reason": "new 20-day high, +70.0% in 20 days"
+   "qty": 0.5978,
+   "price": 8.3481,
+   "entry": 8.6931,
+   "since": "2025-07-08",
+   "pnl": -0.2062,
+   "pnl_pct": -3.97,
+   "reason": "trailing stop"
   },
   {
    "date": "2025-08-01",
    "action": "sell",
    "symbol": "IVZ",
    "side": "long",
-   "qty": 0.1924,
+   "qty": 0.2217,
    "price": 20.0964,
    "entry": 21.4207,
    "since": "2025-07-23",
-   "pnl": -0.2548,
+   "pnl": -0.2936,
    "pnl_pct": -6.18,
    "reason": "trailing stop"
   },
@@ -1037,33 +913,30 @@
    "action": "sell",
    "symbol": "WLDN",
    "side": "long",
-   "qty": 0.047,
+   "qty": 0.054,
    "price": 78.1714,
    "entry": 83.0815,
    "since": "2025-07-30",
-   "pnl": -0.2308,
+   "pnl": -0.2651,
    "pnl_pct": -5.91,
    "reason": "trailing stop"
   },
   {
    "date": "2025-08-01",
-   "action": "sell",
-   "symbol": "BE",
+   "action": "buy",
+   "symbol": "PTC",
    "side": "long",
-   "qty": 0.0836,
-   "price": 32.7236,
-   "entry": 37.0185,
-   "since": "2025-07-31",
-   "pnl": -0.3591,
-   "pnl_pct": -11.6,
-   "reason": "stop loss (opened below it)"
+   "qty": 0.0207,
+   "price": 212.3061,
+   "pnl": null,
+   "reason": "new 20-day high, +23.9% in 20 days"
   },
   {
    "date": "2025-08-04",
    "action": "buy",
    "symbol": "APPF",
    "side": "long",
-   "qty": 0.0115,
+   "qty": 0.0134,
    "price": 321.8308,
    "pnl": null,
    "reason": "new 20-day high, +35.5% in 20 days"
@@ -1073,40 +946,43 @@
    "action": "buy",
    "symbol": "ARGX",
    "side": "long",
-   "qty": 0.0054,
+   "qty": 0.0063,
    "price": 678.674,
    "pnl": null,
    "reason": "new 20-day high, +24.0% in 20 days"
-  },
-  {
-   "date": "2025-08-04",
-   "action": "buy",
-   "symbol": "AUPH",
-   "side": "long",
-   "qty": 0.3199,
-   "price": 10.6053,
-   "pnl": null,
-   "reason": "new 20-day high, +38.2% in 20 days"
   },
   {
    "date": "2025-08-07",
    "action": "sell",
    "symbol": "APPF",
    "side": "long",
-   "qty": 0.0115,
+   "qty": 0.0134,
    "price": 301.5198,
    "entry": 321.8308,
    "since": "2025-08-04",
-   "pnl": -0.2336,
+   "pnl": -0.2722,
    "pnl_pct": -6.31,
    "reason": "stop loss"
+  },
+  {
+   "date": "2025-08-08",
+   "action": "sell",
+   "symbol": "ONC",
+   "side": "long",
+   "qty": 0.0118,
+   "price": 281.1993,
+   "entry": 303.0414,
+   "since": "2025-07-30",
+   "pnl": -0.2577,
+   "pnl_pct": -7.21,
+   "reason": "stop loss (opened below it)"
   },
   {
    "date": "2025-08-08",
    "action": "buy",
    "symbol": "UEC",
    "side": "long",
-   "qty": 0.299,
+   "qty": 0.3375,
    "price": 9.8049,
    "pnl": null,
    "reason": "new 20-day high, +57.1% in 20 days"
@@ -1114,95 +990,82 @@
   {
    "date": "2025-08-11",
    "action": "sell",
+   "symbol": "PTC",
+   "side": "long",
+   "qty": 0.0207,
+   "price": 203.0269,
+   "entry": 212.3061,
+   "since": "2025-08-01",
+   "pnl": -0.1921,
+   "pnl_pct": -4.37,
+   "reason": "trailing stop"
+  },
+  {
+   "date": "2025-08-11",
+   "action": "sell",
    "symbol": "ARGX",
    "side": "long",
-   "qty": 0.0054,
+   "qty": 0.0063,
    "price": 644.6498,
    "entry": 678.674,
    "since": "2025-08-04",
-   "pnl": -0.1837,
+   "pnl": -0.2144,
    "pnl_pct": -5.01,
    "reason": "trailing stop"
+  },
+  {
+   "date": "2025-08-11",
+   "action": "buy",
+   "symbol": "STAA",
+   "side": "long",
+   "qty": 0.1329,
+   "price": 27.3136,
+   "pnl": null,
+   "reason": "new 20-day high, +56.8% in 20 days"
   },
   {
    "date": "2025-08-12",
    "action": "buy",
    "symbol": "ALAB",
    "side": "long",
-   "qty": 0.0119,
+   "qty": 0.0132,
    "price": 181.0005,
    "pnl": null,
    "reason": "new 20-day high, +98.7% in 20 days"
   },
   {
-   "date": "2025-08-15",
-   "action": "sell",
-   "symbol": "AUPH",
-   "side": "long",
-   "qty": 0.3199,
-   "price": 12.4607,
-   "entry": 10.6053,
-   "since": "2025-08-04",
-   "pnl": 0.5935,
-   "pnl_pct": 17.49,
-   "reason": "profit target"
-  },
-  {
-   "date": "2025-08-18",
-   "action": "cover",
-   "symbol": "CNC",
-   "side": "short",
-   "qty": 0.1115,
-   "price": 28.8844,
-   "entry": 25.887,
-   "since": "2025-07-30",
-   "pnl": -0.3342,
-   "pnl_pct": -11.58,
-   "reason": "stop loss (opened above it)"
-  },
-  {
-   "date": "2025-08-18",
+   "date": "2025-08-12",
    "action": "buy",
-   "symbol": "TREE",
+   "symbol": "BBVA",
    "side": "long",
-   "qty": 0.0542,
-   "price": 63.6718,
+   "qty": 0.2191,
+   "price": 18.4292,
    "pnl": null,
-   "reason": "new 20-day high, +67.5% in 20 days"
+   "reason": "new 20-day high, +22.8% in 20 days"
   },
   {
    "date": "2025-08-19",
    "action": "sell",
    "symbol": "UEC",
    "side": "long",
-   "qty": 0.299,
+   "qty": 0.3375,
    "price": 9.4746,
    "entry": 9.8049,
    "since": "2025-08-08",
-   "pnl": -0.0988,
+   "pnl": -0.1115,
    "pnl_pct": -3.37,
    "reason": "trailing stop"
-  },
-  {
-   "date": "2025-08-19",
-   "action": "buy",
-   "symbol": "RIGL",
-   "side": "long",
-   "qty": 0.0652,
-   "price": 39.3797,
-   "pnl": null,
-   "reason": "new 20-day high, +104.5% in 20 days"
   },
   {
    "date": "2025-08-20",
    "action": "sell",
    "symbol": "ALAB",
    "side": "long",
-   "qty": 0.0119,
+   "qty": 0.0132,
    "price": 162.6142,
    "entry": 181.0005,
    "since": "2025-08-12",
-   "pnl": -0.2188,
+   "pnl": -0.2427,
    "pnl_pct": -10.16,
    "reason": "trailing stop"
   },
@@ -1211,7 +1074,7 @@
    "action": "buy",
    "symbol": "ENSG",
    "side": "long",
-   "qty": 0.0214,
+   "qty": 0.0244,
    "price": 167.8693,
    "pnl": null,
    "reason": "new 20-day high, +22.5% in 20 days"
@@ -1219,45 +1082,104 @@
   {
    "date": "2025-08-21",
    "action": "buy",
-   "symbol": "ALNY",
+   "symbol": "RIGL",
    "side": "long",
-   "qty": 0.0078,
-   "price": 459.8498,
+   "qty": 0.0632,
+   "price": 41.3807,
    "pnl": null,
-   "reason": "new 20-day high, +40.7% in 20 days"
+   "reason": "new 20-day high, +96.3% in 20 days"
+  },
+  {
+   "date": "2025-08-27",
+   "action": "sell",
+   "symbol": "BBVA",
+   "side": "long",
+   "qty": 0.2191,
+   "price": 17.981,
+   "entry": 18.4292,
+   "since": "2025-08-12",
+   "pnl": -0.0982,
+   "pnl_pct": -2.43,
+   "reason": "trailing stop (opened below it)"
+  },
+  {
+   "date": "2025-08-28",
+   "action": "buy",
+   "symbol": "VSAT",
+   "side": "long",
+   "qty": 0.1094,
+   "price": 32.8823,
+   "pnl": null,
+   "reason": "new 20-day high, +109.4% in 20 days"
+  },
+  {
+   "date": "2025-09-03",
+   "action": "sell",
+   "symbol": "VSAT",
+   "side": "long",
+   "qty": 0.1094,
+   "price": 29.9401,
+   "entry": 32.8823,
+   "since": "2025-08-28",
+   "pnl": -0.3219,
+   "pnl_pct": -8.95,
+   "reason": "stop loss"
+  },
+  {
+   "date": "2025-09-04",
+   "action": "buy",
+   "symbol": "ANIP",
+   "side": "long",
+   "qty": 0.0409,
+   "price": 95.4477,
+   "pnl": null,
+   "reason": "new 20-day high, +44.1% in 20 days"
   },
   {
    "date": "2025-09-09",
    "action": "sell",
-   "symbol": "RIGL",
+   "symbol": "STAA",
    "side": "long",
-   "qty": 0.0652,
-   "price": 36.2019,
-   "entry": 39.3797,
-   "since": "2025-08-19",
-   "pnl": -0.2072,
-   "pnl_pct": -8.07,
-   "reason": "trailing stop"
+   "qty": 0.1329,
+   "price": 27.6662,
+   "entry": 27.3136,
+   "since": "2025-08-11",
+   "pnl": 0.0469,
+   "pnl_pct": 1.29,
+   "reason": "time limit: 20 days"
   },
   {
    "date": "2025-09-09",
    "action": "sell",
    "symbol": "ENSG",
    "side": "long",
-   "qty": 0.0214,
+   "qty": 0.0244,
    "price": 166.3823,
    "entry": 167.8693,
    "since": "2025-08-20",
-   "pnl": -0.0318,
+   "pnl": -0.0363,
    "pnl_pct": -0.89,
    "reason": "trailing stop"
+  },
+  {
+   "date": "2025-09-09",
+   "action": "sell",
+   "symbol": "RIGL",
+   "side": "long",
+   "qty": 0.0632,
+   "price": 36.2044,
+   "entry": 41.3807,
+   "since": "2025-08-21",
+   "pnl": -0.3271,
+   "pnl_pct": -12.51,
+   "reason": "stop loss"
   },
   {
    "date": "2025-09-10",
    "action": "buy",
    "symbol": "MLYS",
    "side": "long",
-   "qty": 0.0541,
+   "qty": 0.0565,
    "price": 38.5493,
    "pnl": null,
    "reason": "new 20-day high, +191.9% in 20 days"
@@ -1267,21 +1189,31 @@
    "action": "buy",
    "symbol": "NKTR",
    "side": "long",
-   "qty": 0.0509,
+   "qty": 0.0532,
    "price": 48.5242,
    "pnl": null,
    "reason": "new 20-day high, +116.2% in 20 days"
+  },
+  {
+   "date": "2025-09-10",
+   "action": "buy",
+   "symbol": "GMAB",
+   "side": "long",
+   "qty": 0.1384,
+   "price": 27.954,
+   "pnl": null,
+   "reason": "new 20-day high, +32.0% in 20 days"
   },
   {
    "date": "2025-09-11",
    "action": "sell",
    "symbol": "NKTR",
    "side": "long",
-   "qty": 0.0509,
+   "qty": 0.0532,
    "price": 42.685,
    "entry": 48.5242,
    "since": "2025-09-10",
-   "pnl": -0.2972,
+   "pnl": -0.3106,
    "pnl_pct": -12.03,
    "reason": "stop loss"
   },
@@ -1290,57 +1222,21 @@
    "action": "buy",
    "symbol": "SNDK",
    "side": "long",
-   "qty": 0.3061,
+   "qty": 0.3249,
    "price": 10.6597,
    "pnl": null,
    "reason": "new 20-day high, +79.3% in 20 days"
-  },
-  {
-   "date": "2025-09-16",
-   "action": "sell",
-   "symbol": "TREE",
-   "side": "long",
-   "qty": 0.0542,
-   "price": 73.6432,
-   "entry": 63.6718,
-   "since": "2025-08-18",
-   "pnl": 0.5404,
-   "pnl_pct": 15.66,
-   "reason": "time limit: 20 days"
-  },
-  {
-   "date": "2025-09-17",
-   "action": "buy",
-   "symbol": "WDC",
-   "side": "long",
-   "qty": 0.0351,
-   "price": 102.2761,
-   "pnl": null,
-   "reason": "new 20-day high, +35.1% in 20 days"
-  },
-  {
-   "date": "2025-09-18",
-   "action": "sell",
-   "symbol": "ALNY",
-   "side": "long",
-   "qty": 0.0078,
-   "price": 446.2899,
-   "entry": 459.8498,
-   "since": "2025-08-21",
-   "pnl": -0.1058,
-   "pnl_pct": -2.95,
-   "reason": "trailing stop"
   },
   {
    "date": "2025-09-18",
    "action": "sell",
    "symbol": "SNDK",
    "side": "long",
-   "qty": 0.3061,
+   "qty": 0.3249,
    "price": 12.5234,
    "entry": 10.6597,
    "since": "2025-09-12",
-   "pnl": 0.5705,
+   "pnl": 0.6055,
    "pnl_pct": 17.48,
    "reason": "profit target"
   },
@@ -1349,100 +1245,67 @@
    "action": "buy",
    "symbol": "UI",
    "side": "long",
-   "qty": 0.0059,
+   "qty": 0.0062,
    "price": 626.9933,
    "pnl": null,
    "reason": "new 20-day high, +58.9% in 20 days"
   },
   {
-   "date": "2025-09-19",
-   "action": "buy",
-   "symbol": "IONQ",
-   "side": "long",
-   "qty": 0.0407,
-   "price": 66.013,
-   "pnl": null,
-   "reason": "new 20-day high, +81.6% in 20 days"
-  },
-  {
-   "date": "2025-09-26",
+   "date": "2025-09-24",
    "action": "sell",
-   "symbol": "IONQ",
+   "symbol": "ANIP",
    "side": "long",
-   "qty": 0.0407,
-   "price": 65.8787,
-   "entry": 66.013,
-   "since": "2025-09-19",
-   "pnl": -0.0055,
-   "pnl_pct": -0.2,
+   "qty": 0.0409,
+   "price": 92.925,
+   "entry": 95.4477,
+   "since": "2025-09-04",
+   "pnl": -0.1032,
+   "pnl_pct": -2.64,
    "reason": "trailing stop"
   },
   {
-   "date": "2025-09-29",
-   "action": "sell",
-   "symbol": "WDC",
-   "side": "long",
-   "qty": 0.0351,
-   "price": 114.4852,
-   "entry": 102.2761,
-   "since": "2025-09-17",
-   "pnl": 0.4285,
-   "pnl_pct": 11.94,
-   "reason": "profit target"
-  },
-  {
-   "date": "2025-09-29",
+   "date": "2025-09-25",
    "action": "buy",
-   "symbol": "CLPT",
+   "symbol": "QURE",
    "side": "long",
-   "qty": 0.1002,
-   "price": 21.9413,
+   "qty": 0.0445,
+   "price": 48.4128,
    "pnl": null,
-   "reason": "new 20-day high, +105.4% in 20 days"
+   "reason": "new 20-day high, +200.8% in 20 days"
   },
   {
    "date": "2025-09-30",
-   "action": "buy",
-   "symbol": "SNDK",
-   "side": "long",
-   "qty": 0.1642,
-   "price": 14.2696,
-   "pnl": null,
-   "reason": "new 20-day high, +116.3% in 20 days"
-  },
-  {
-   "date": "2025-10-03",
    "action": "sell",
-   "symbol": "CLPT",
+   "symbol": "GMAB",
    "side": "long",
-   "qty": 0.1002,
-   "price": 28.0125,
-   "entry": 21.9413,
-   "since": "2025-09-29",
-   "pnl": 0.6083,
-   "pnl_pct": 27.67,
+   "qty": 0.1384,
+   "price": 30.0114,
+   "entry": 27.954,
+   "since": "2025-09-10",
+   "pnl": 0.2847,
+   "pnl_pct": 7.36,
    "reason": "profit target"
   },
   {
-   "date": "2025-10-06",
+   "date": "2025-10-01",
    "action": "buy",
-   "symbol": "PL",
+   "symbol": "CIEN",
    "side": "long",
-   "qty": 0.2078,
-   "price": 15.515,
+   "qty": 0.028,
+   "price": 144.3071,
    "pnl": null,
-   "reason": "new 20-day high, +134.5% in 20 days"
+   "reason": "new 20-day high, +55.6% in 20 days"
   },
   {
    "date": "2025-10-08",
    "action": "sell",
    "symbol": "MLYS",
    "side": "long",
-   "qty": 0.0541,
+   "qty": 0.0565,
    "price": 37.4663,
    "entry": 38.5493,
    "since": "2025-09-10",
-   "pnl": -0.0586,
+   "pnl": -0.0612,
    "pnl_pct": -2.81,
    "reason": "time limit: 20 days"
   },
@@ -1451,12 +1314,38 @@
    "action": "sell",
    "symbol": "UI",
    "side": "long",
-   "qty": 0.0059,
+   "qty": 0.0062,
    "price": 702.8129,
    "entry": 626.9933,
    "since": "2025-09-19",
-   "pnl": 0.4473,
+   "pnl": 0.4701,
    "pnl_pct": 12.09,
+   "reason": "profit target"
+  },
+  {
+   "date": "2025-10-09",
+   "action": "sell",
+   "symbol": "QURE",
+   "side": "long",
+   "qty": 0.0445,
+   "price": 62.5983,
+   "entry": 48.4128,
+   "since": "2025-09-25",
+   "pnl": 0.6313,
+   "pnl_pct": 29.3,
+   "reason": "profit target"
+  },
+  {
+   "date": "2025-10-09",
+   "action": "sell",
+   "symbol": "CIEN",
+   "side": "long",
+   "qty": 0.028,
+   "price": 161.5227,
+   "entry": 144.3071,
+   "since": "2025-10-01",
+   "pnl": 0.482,
+   "pnl_pct": 11.93,
    "reason": "profit target"
   },
   {
@@ -1464,7 +1353,7 @@
    "action": "buy",
    "symbol": "HIVE",
    "side": "long",
-   "qty": 0.3978,
+   "qty": 0.4096,
    "price": 6.5233,
    "pnl": null,
    "reason": "new 20-day high, +109.6% in 20 days"
@@ -1474,83 +1363,77 @@
    "action": "buy",
    "symbol": "NTLA",
    "side": "long",
-   "qty": 0.0931,
+   "qty": 0.097,
    "price": 25.6328,
    "pnl": null,
    "reason": "new 20-day high, +122.9% in 20 days"
+  },
+  {
+   "date": "2025-10-10",
+   "action": "buy",
+   "symbol": "ASTS",
+   "side": "long",
+   "qty": 0.0258,
+   "price": 88.5311,
+   "pnl": null,
+   "reason": "new 20-day high, +126.2% in 20 days"
+  },
+  {
+   "date": "2025-10-10",
+   "action": "buy",
+   "symbol": "METC",
+   "side": "long",
+   "qty": 0.0632,
+   "price": 47.0235,
+   "pnl": null,
+   "reason": "new 20-day high, +91.5% in 20 days"
   },
   {
    "date": "2025-10-14",
    "action": "sell",
    "symbol": "NTLA",
    "side": "long",
-   "qty": 0.0931,
+   "qty": 0.097,
    "price": 22.0066,
    "entry": 25.6328,
    "since": "2025-10-10",
-   "pnl": -0.3376,
+   "pnl": -0.3517,
    "pnl_pct": -14.15,
    "reason": "stop loss"
   },
   {
    "date": "2025-10-15",
    "action": "sell",
-   "symbol": "SNDK",
+   "symbol": "METC",
    "side": "long",
-   "qty": 0.1642,
-   "price": 18.0358,
-   "entry": 14.2696,
-   "since": "2025-09-30",
-   "pnl": 0.6184,
-   "pnl_pct": 26.39,
-   "reason": "profit target"
+   "qty": 0.0632,
+   "price": 47.5902,
+   "entry": 47.0235,
+   "since": "2025-10-10",
+   "pnl": 0.0358,
+   "pnl_pct": 1.21,
+   "reason": "trailing stop"
   },
   {
    "date": "2025-10-15",
    "action": "buy",
-   "symbol": "METC",
+   "symbol": "MDU",
    "side": "long",
-   "qty": 0.0459,
-   "price": 55.4613,
+   "qty": 0.2316,
+   "price": 19.1796,
    "pnl": null,
-   "reason": "new 20-day high, +111.9% in 20 days"
-  },
-  {
-   "date": "2025-10-15",
-   "action": "sell",
-   "symbol": "METC",
-   "side": "long",
-   "qty": 0.0459,
-   "price": 48.3683,
-   "entry": 55.4613,
-   "since": "2025-10-15",
-   "pnl": -0.3256,
-   "pnl_pct": -12.79,
-   "reason": "stop loss (same day)"
-  },
-  {
-   "date": "2025-10-16",
-   "action": "sell",
-   "symbol": "PL",
-   "side": "long",
-   "qty": 0.2078,
-   "price": 13.9304,
-   "entry": 15.515,
-   "since": "2025-10-06",
-   "pnl": -0.3293,
-   "pnl_pct": -10.21,
-   "reason": "stop loss"
+   "reason": "new 20-day high, +20.5% in 20 days"
   },
   {
    "date": "2025-10-16",
    "action": "sell",
    "symbol": "HIVE",
    "side": "long",
-   "qty": 0.3978,
+   "qty": 0.4096,
    "price": 5.9158,
    "entry": 6.5233,
    "since": "2025-10-09",
-   "pnl": -0.2416,
+   "pnl": -0.2488,
    "pnl_pct": -9.31,
    "reason": "trailing stop"
   },
@@ -1559,74 +1442,44 @@
    "action": "buy",
    "symbol": "OMER",
    "side": "long",
-   "qty": 0.2054,
+   "qty": 0.219,
    "price": 9.1546,
    "pnl": null,
    "reason": "new 20-day high, +156.7% in 20 days"
-  },
-  {
-   "date": "2025-10-16",
-   "action": "buy",
-   "symbol": "CLSK",
-   "side": "long",
-   "qty": 0.0918,
-   "price": 23.0615,
-   "pnl": null,
-   "reason": "new 20-day high, +102.8% in 20 days"
-  },
-  {
-   "date": "2025-10-17",
-   "action": "sell",
-   "symbol": "CLSK",
-   "side": "long",
-   "qty": 0.0918,
-   "price": 18.6007,
-   "entry": 23.0615,
-   "since": "2025-10-16",
-   "pnl": -0.4095,
-   "pnl_pct": -19.34,
-   "reason": "stop loss (opened below it)"
   },
   {
    "date": "2025-10-17",
    "action": "buy",
    "symbol": "HMY",
    "side": "long",
-   "qty": 0.1632,
+   "qty": 0.1777,
    "price": 21.1456,
    "pnl": null,
    "reason": "new 20-day high, +46.5% in 20 days"
   },
   {
-   "date": "2025-10-17",
-   "action": "buy",
-   "symbol": "SA",
+   "date": "2025-10-21",
+   "action": "sell",
+   "symbol": "ASTS",
    "side": "long",
-   "qty": 0.1067,
-   "price": 28.094,
-   "pnl": null,
-   "reason": "new 20-day high, +51.5% in 20 days"
-  },
-  {
-   "date": "2025-10-20",
-   "action": "buy",
-   "symbol": "IRON",
-   "side": "long",
-   "qty": 0.0345,
-   "price": 90.2351,
-   "pnl": null,
-   "reason": "new 20-day high, +48.0% in 20 days"
+   "qty": 0.0258,
+   "price": 78.6816,
+   "entry": 88.5311,
+   "since": "2025-10-10",
+   "pnl": -0.2541,
+   "pnl_pct": -11.13,
+   "reason": "trailing stop"
   },
   {
    "date": "2025-10-21",
    "action": "sell",
    "symbol": "OMER",
    "side": "long",
-   "qty": 0.2054,
+   "qty": 0.219,
    "price": 7.8438,
    "entry": 9.1546,
    "since": "2025-10-16",
-   "pnl": -0.2692,
+   "pnl": -0.2871,
    "pnl_pct": -14.32,
    "reason": "trailing stop"
   },
@@ -1635,25 +1488,12 @@
    "action": "sell",
    "symbol": "HMY",
    "side": "long",
-   "qty": 0.1632,
+   "qty": 0.1777,
    "price": 18.2609,
    "entry": 21.1456,
    "since": "2025-10-17",
-   "pnl": -0.4708,
+   "pnl": -0.5126,
    "pnl_pct": -13.64,
-   "reason": "stop loss (opened below it)"
-  },
-  {
-   "date": "2025-10-21",
-   "action": "sell",
-   "symbol": "SA",
-   "side": "long",
-   "qty": 0.1067,
-   "price": 24.4078,
-   "entry": 28.094,
-   "since": "2025-10-17",
-   "pnl": -0.3933,
-   "pnl_pct": -13.12,
    "reason": "stop loss (opened below it)"
   },
   {
@@ -1661,7 +1501,7 @@
    "action": "buy",
    "symbol": "COKE",
    "side": "long",
-   "qty": 0.0262,
+   "qty": 0.0295,
    "price": 133.5088,
    "pnl": null,
    "reason": "new 20-day high, +15.8% in 20 days"
@@ -1671,7 +1511,7 @@
    "action": "buy",
    "symbol": "IMNM",
    "side": "long",
-   "qty": 0.1195,
+   "qty": 0.1346,
    "price": 16.8784,
    "pnl": null,
    "reason": "new 20-day high, +58.5% in 20 days"
@@ -1681,7 +1521,7 @@
    "action": "buy",
    "symbol": "CRL",
    "side": "long",
-   "qty": 0.0184,
+   "qty": 0.0207,
    "price": 189.834,
    "pnl": null,
    "reason": "new 20-day high, +25.3% in 20 days"
@@ -1691,11 +1531,11 @@
    "action": "sell",
    "symbol": "COKE",
    "side": "long",
-   "qty": 0.0262,
+   "qty": 0.0295,
    "price": 128.4675,
    "entry": 133.5088,
    "since": "2025-10-22",
-   "pnl": -0.1321,
+   "pnl": -0.1487,
    "pnl_pct": -3.78,
    "reason": "stop loss"
   },
@@ -1704,7 +1544,7 @@
    "action": "buy",
    "symbol": "VICR",
    "side": "long",
-   "qty": 0.0232,
+   "qty": 0.0264,
    "price": 94.117,
    "pnl": null,
    "reason": "new 20-day high, +78.3% in 20 days"
@@ -1714,11 +1554,11 @@
    "action": "sell",
    "symbol": "CRL",
    "side": "long",
-   "qty": 0.0184,
+   "qty": 0.0207,
    "price": 182.1574,
    "entry": 189.834,
    "since": "2025-10-22",
-   "pnl": -0.1412,
+   "pnl": -0.1589,
    "pnl_pct": -4.04,
    "reason": "trailing stop"
   },
@@ -1727,21 +1567,44 @@
    "action": "buy",
    "symbol": "BMA",
    "side": "long",
-   "qty": 0.0229,
+   "qty": 0.026,
    "price": 84.2421,
    "pnl": null,
    "reason": "new 20-day high, +111.5% in 20 days"
+  },
+  {
+   "date": "2025-10-31",
+   "action": "sell",
+   "symbol": "MDU",
+   "side": "long",
+   "qty": 0.2316,
+   "price": 19.2069,
+   "entry": 19.1796,
+   "since": "2025-10-15",
+   "pnl": 0.0063,
+   "pnl_pct": 0.14,
+   "reason": "trailing stop"
+  },
+  {
+   "date": "2025-11-03",
+   "action": "buy",
+   "symbol": "GGAL",
+   "side": "long",
+   "qty": 0.0381,
+   "price": 60.1686,
+   "pnl": null,
+   "reason": "new 20-day high, +106.1% in 20 days"
   },
   {
    "date": "2025-11-07",
    "action": "sell",
    "symbol": "VICR",
    "side": "long",
-   "qty": 0.0232,
+   "qty": 0.0264,
    "price": 82.2587,
    "entry": 94.117,
    "since": "2025-10-24",
-   "pnl": -0.2751,
+   "pnl": -0.3131,
    "pnl_pct": -12.6,
    "reason": "stop loss"
   },
@@ -1750,204 +1613,181 @@
    "action": "buy",
    "symbol": "GMED",
    "side": "long",
-   "qty": 0.039,
+   "qty": 0.0436,
    "price": 83.4117,
    "pnl": null,
    "reason": "new 20-day high, +48.3% in 20 days"
   },
   {
-   "date": "2025-11-17",
+   "date": "2025-11-14",
    "action": "sell",
-   "symbol": "IRON",
+   "symbol": "GGAL",
    "side": "long",
-   "qty": 0.0345,
-   "price": 89.6052,
-   "entry": 90.2351,
-   "since": "2025-10-20",
-   "pnl": -0.0217,
-   "pnl_pct": -0.7,
-   "reason": "time limit: 20 days"
+   "qty": 0.0381,
+   "price": 52.074,
+   "entry": 60.1686,
+   "since": "2025-11-03",
+   "pnl": -0.3084,
+   "pnl_pct": -13.45,
+   "reason": "stop loss (opened below it)"
+  },
+  {
+   "date": "2025-11-17",
+   "action": "buy",
+   "symbol": "CELC",
+   "side": "long",
+   "qty": 0.0328,
+   "price": 90.4452,
+   "pnl": null,
+   "reason": "new 20-day high, +78.4% in 20 days"
   },
   {
    "date": "2025-11-18",
    "action": "sell",
    "symbol": "BMA",
    "side": "long",
-   "qty": 0.0229,
+   "qty": 0.026,
    "price": 76.1751,
    "entry": 84.2421,
    "since": "2025-10-30",
-   "pnl": -0.1847,
+   "pnl": -0.2097,
    "pnl_pct": -9.58,
    "reason": "trailing stop"
-  },
-  {
-   "date": "2025-11-18",
-   "action": "buy",
-   "symbol": "HAE",
-   "side": "long",
-   "qty": 0.0432,
-   "price": 74.5573,
-   "pnl": null,
-   "reason": "new 20-day high, +46.6% in 20 days"
   },
   {
    "date": "2025-11-19",
    "action": "sell",
    "symbol": "IMNM",
    "side": "long",
-   "qty": 0.1195,
+   "qty": 0.1346,
    "price": 17.6812,
    "entry": 16.8784,
    "since": "2025-10-22",
-   "pnl": 0.0959,
+   "pnl": 0.1081,
    "pnl_pct": 4.76,
    "reason": "time limit: 20 days"
   },
   {
    "date": "2025-11-19",
-   "action": "short",
-   "symbol": "STM",
-   "side": "short",
-   "qty": 0.1521,
-   "price": 22.3388,
+   "action": "buy",
+   "symbol": "HAE",
+   "side": "long",
+   "qty": 0.0468,
+   "price": 74.3772,
    "pnl": null,
-   "reason": "new 20-day low, -26.9% in 20 days"
+   "reason": "new 20-day high, +45.3% in 20 days"
   },
   {
    "date": "2025-11-20",
    "action": "buy",
    "symbol": "CAH",
    "side": "long",
-   "qty": 0.0162,
+   "qty": 0.0178,
    "price": 208.014,
    "pnl": null,
    "reason": "new 20-day high, +30.1% in 20 days"
-  },
-  {
-   "date": "2025-11-26",
-   "action": "cover",
-   "symbol": "STM",
-   "side": "short",
-   "qty": 0.1521,
-   "price": 22.7474,
-   "entry": 22.3388,
-   "since": "2025-11-19",
-   "pnl": -0.0621,
-   "pnl_pct": -1.83,
-   "reason": "trailing stop"
-  },
-  {
-   "date": "2025-11-28",
-   "action": "buy",
-   "symbol": "HLF",
-   "side": "long",
-   "qty": 0.2216,
-   "price": 13.3467,
-   "pnl": null,
-   "reason": "new 20-day high, +66.3% in 20 days"
   },
   {
    "date": "2025-12-03",
    "action": "sell",
    "symbol": "CAH",
    "side": "long",
-   "qty": 0.0162,
+   "qty": 0.0178,
    "price": 201.4199,
    "entry": 208.014,
    "since": "2025-11-20",
-   "pnl": -0.1068,
+   "pnl": -0.1174,
    "pnl_pct": -3.17,
    "reason": "trailing stop"
-  },
-  {
-   "date": "2025-12-04",
-   "action": "sell",
-   "symbol": "HLF",
-   "side": "long",
-   "qty": 0.2216,
-   "price": 12.0707,
-   "entry": 13.3467,
-   "since": "2025-11-28",
-   "pnl": -0.2828,
-   "pnl_pct": -9.56,
-   "reason": "stop loss"
   },
   {
    "date": "2025-12-04",
    "action": "buy",
    "symbol": "TEVA",
    "side": "long",
-   "qty": 0.1213,
+   "qty": 0.1378,
    "price": 28.014,
    "pnl": null,
    "reason": "new 20-day high, +36.0% in 20 days"
   },
   {
    "date": "2025-12-08",
-   "action": "buy",
-   "symbol": "GCT",
+   "action": "sell",
+   "symbol": "CELC",
    "side": "long",
-   "qty": 0.0781,
-   "price": 40.2201,
-   "pnl": null,
-   "reason": "new 20-day high, +57.3% in 20 days"
+   "qty": 0.0328,
+   "price": 108.4973,
+   "entry": 90.4452,
+   "since": "2025-11-17",
+   "pnl": 0.5921,
+   "pnl_pct": 19.96,
+   "reason": "profit target"
   },
   {
    "date": "2025-12-09",
    "action": "sell",
    "symbol": "GMED",
    "side": "long",
-   "qty": 0.039,
+   "qty": 0.0436,
    "price": 88.3758,
    "entry": 83.4117,
    "since": "2025-11-10",
-   "pnl": 0.1936,
+   "pnl": 0.2164,
    "pnl_pct": 5.95,
    "reason": "time limit: 20 days"
+  },
+  {
+   "date": "2025-12-09",
+   "action": "buy",
+   "symbol": "WVE",
+   "side": "long",
+   "qty": 0.1282,
+   "price": 18.839,
+   "pnl": null,
+   "reason": "new 20-day high, +135.6% in 20 days"
   },
   {
    "date": "2025-12-10",
    "action": "sell",
    "symbol": "HAE",
    "side": "long",
-   "qty": 0.0432,
-   "price": 87.1233,
-   "entry": 74.5573,
-   "since": "2025-11-18",
-   "pnl": 0.5429,
-   "pnl_pct": 16.85,
+   "qty": 0.0468,
+   "price": 86.9417,
+   "entry": 74.3772,
+   "since": "2025-11-19",
+   "pnl": 0.588,
+   "pnl_pct": 16.89,
    "reason": "profit target"
   },
   {
    "date": "2025-12-10",
    "action": "buy",
-   "symbol": "WVE",
+   "symbol": "ARWR",
    "side": "long",
-   "qty": 0.0924,
-   "price": 20.3802,
+   "qty": 0.0305,
+   "price": 68.124,
    "pnl": null,
-   "reason": "new 20-day high, +202.3% in 20 days"
+   "reason": "new 20-day high, +72.7% in 20 days"
   },
   {
    "date": "2025-12-11",
    "action": "sell",
    "symbol": "WVE",
    "side": "long",
-   "qty": 0.0924,
-   "price": 17.4111,
-   "entry": 20.3802,
-   "since": "2025-12-10",
-   "pnl": -0.2743,
-   "pnl_pct": -14.57,
-   "reason": "stop loss"
+   "qty": 0.1282,
+   "price": 18.2049,
+   "entry": 18.839,
+   "since": "2025-12-09",
+   "pnl": -0.0813,
+   "pnl_pct": -3.37,
+   "reason": "trailing stop"
   },
   {
    "date": "2025-12-11",
    "action": "buy",
    "symbol": "ONON",
    "side": "long",
-   "qty": 0.0703,
+   "qty": 0.0835,
    "price": 48.2241,
    "pnl": null,
    "reason": "new 20-day high, +38.5% in 20 days"
@@ -1957,7 +1797,7 @@
    "action": "buy",
    "symbol": "OLMA",
    "side": "long",
-   "qty": 0.0566,
+   "qty": 0.0678,
    "price": 32.1561,
    "pnl": null,
    "reason": "new 20-day high, +291.8% in 20 days"
@@ -1967,11 +1807,11 @@
    "action": "sell",
    "symbol": "OLMA",
    "side": "long",
-   "qty": 0.0566,
+   "qty": 0.0678,
    "price": 29.7748,
    "entry": 32.1561,
    "since": "2025-12-12",
-   "pnl": -0.1348,
+   "pnl": -0.1615,
    "pnl_pct": -7.41,
    "reason": "trailing stop"
   },
@@ -1980,11 +1820,11 @@
    "action": "sell",
    "symbol": "TEVA",
    "side": "long",
-   "qty": 0.1213,
+   "qty": 0.1378,
    "price": 31.1484,
    "entry": 28.014,
    "since": "2025-12-04",
-   "pnl": 0.3802,
+   "pnl": 0.4319,
    "pnl_pct": 11.19,
    "reason": "profit target"
   },
@@ -1993,7 +1833,7 @@
    "action": "buy",
    "symbol": "ANF",
    "side": "long",
-   "qty": 0.0278,
+   "qty": 0.0328,
    "price": 122.348,
    "pnl": null,
    "reason": "new 20-day high, +78.5% in 20 days"
@@ -2003,7 +1843,7 @@
    "action": "buy",
    "symbol": "HYMC",
    "side": "long",
-   "qty": 0.0721,
+   "qty": 0.0849,
    "price": 25.0114,
    "pnl": null,
    "reason": "new 20-day high, +155.4% in 20 days"
@@ -2013,11 +1853,11 @@
    "action": "sell",
    "symbol": "HYMC",
    "side": "long",
-   "qty": 0.0721,
+   "qty": 0.0849,
    "price": 22.3401,
    "entry": 25.0114,
    "since": "2025-12-23",
-   "pnl": -0.1926,
+   "pnl": -0.2268,
    "pnl_pct": -10.68,
    "reason": "trailing stop"
   },
@@ -2026,7 +1866,7 @@
    "action": "buy",
    "symbol": "CAPR",
    "side": "long",
-   "qty": 0.089,
+   "qty": 0.1053,
    "price": 29.975,
    "pnl": null,
    "reason": "new 20-day high, +461.5% in 20 days"
@@ -2036,11 +1876,11 @@
    "action": "sell",
    "symbol": "CAPR",
    "side": "long",
-   "qty": 0.089,
+   "qty": 0.1053,
    "price": 26.8897,
    "entry": 29.975,
    "since": "2025-12-30",
-   "pnl": -0.2746,
+   "pnl": -0.3249,
    "pnl_pct": -10.29,
    "reason": "stop loss"
   },
@@ -2049,44 +1889,34 @@
    "action": "buy",
    "symbol": "UBS",
    "side": "long",
-   "qty": 0.0688,
+   "qty": 0.0808,
    "price": 47.6138,
    "pnl": null,
    "reason": "new 20-day high, +24.0% in 20 days"
   },
   {
-   "date": "2026-01-07",
+   "date": "2026-01-09",
    "action": "sell",
-   "symbol": "GCT",
+   "symbol": "ARWR",
    "side": "long",
-   "qty": 0.0781,
-   "price": 42.2988,
-   "entry": 40.2201,
-   "since": "2025-12-08",
-   "pnl": 0.1623,
-   "pnl_pct": 5.17,
+   "qty": 0.0305,
+   "price": 64.5277,
+   "entry": 68.124,
+   "since": "2025-12-10",
+   "pnl": -0.1097,
+   "pnl_pct": -5.28,
    "reason": "time limit: 20 days"
-  },
-  {
-   "date": "2026-01-08",
-   "action": "buy",
-   "symbol": "ESLT",
-   "side": "long",
-   "qty": 0.005,
-   "price": 660.7802,
-   "pnl": null,
-   "reason": "new 20-day high, +35.6% in 20 days"
   },
   {
    "date": "2026-01-12",
    "action": "sell",
    "symbol": "ONON",
    "side": "long",
-   "qty": 0.0703,
+   "qty": 0.0835,
    "price": 48.8855,
    "entry": 48.2241,
    "since": "2025-12-11",
-   "pnl": 0.0465,
+   "pnl": 0.0552,
    "pnl_pct": 1.37,
    "reason": "time limit: 20 days"
   },
@@ -2095,20 +1925,30 @@
    "action": "sell",
    "symbol": "ANF",
    "side": "long",
-   "qty": 0.0278,
+   "qty": 0.0328,
    "price": 102.9485,
    "entry": 122.348,
    "since": "2025-12-22",
-   "pnl": -0.5393,
+   "pnl": -0.6363,
    "pnl_pct": -15.86,
    "reason": "trailing stop (opened below it)"
   },
   {
    "date": "2026-01-13",
    "action": "buy",
+   "symbol": "ESLT",
+   "side": "long",
+   "qty": 0.0051,
+   "price": 705.9328,
+   "pnl": null,
+   "reason": "new 20-day high, +40.4% in 20 days"
+  },
+  {
+   "date": "2026-01-13",
+   "action": "buy",
    "symbol": "KRMN",
    "side": "long",
-   "qty": 0.0236,
+   "qty": 0.0266,
    "price": 107.7038,
    "pnl": null,
    "reason": "new 20-day high, +55.0% in 20 days"
@@ -2118,122 +1958,53 @@
    "action": "buy",
    "symbol": "TTC",
    "side": "long",
-   "qty": 0.0369,
+   "qty": 0.0417,
    "price": 89.3547,
    "pnl": null,
    "reason": "new 20-day high, +20.4% in 20 days"
-  },
-  {
-   "date": "2026-01-16",
-   "action": "sell",
-   "symbol": "ESLT",
-   "side": "long",
-   "qty": 0.005,
-   "price": 728.355,
-   "entry": 660.7802,
-   "since": "2026-01-08",
-   "pnl": 0.3379,
-   "pnl_pct": 10.23,
-   "reason": "profit target"
-  },
-  {
-   "date": "2026-01-21",
-   "action": "buy",
-   "symbol": "IBRX",
-   "side": "long",
-   "qty": 0.2686,
-   "price": 6.2731,
-   "pnl": null,
-   "reason": "new 20-day high, +210.0% in 20 days"
-  },
-  {
-   "date": "2026-01-22",
-   "action": "sell",
-   "symbol": "IBRX",
-   "side": "long",
-   "qty": 0.2686,
-   "price": 8.2222,
-   "entry": 6.2731,
-   "since": "2026-01-21",
-   "pnl": 0.5235,
-   "pnl_pct": 31.07,
-   "reason": "profit target"
-  },
-  {
-   "date": "2026-01-23",
-   "action": "buy",
-   "symbol": "SNDK",
-   "side": "long",
-   "qty": 0.0294,
-   "price": 62.9615,
-   "pnl": null,
-   "reason": "new 20-day high, +108.9% in 20 days"
   },
   {
    "date": "2026-01-30",
    "action": "sell",
    "symbol": "UBS",
    "side": "long",
-   "qty": 0.0688,
+   "qty": 0.0808,
    "price": 47.29,
    "entry": 47.6138,
    "since": "2026-01-06",
-   "pnl": -0.0223,
+   "pnl": -0.0262,
    "pnl_pct": -0.68,
    "reason": "trailing stop"
-  },
-  {
-   "date": "2026-01-30",
-   "action": "sell",
-   "symbol": "SNDK",
-   "side": "long",
-   "qty": 0.0294,
-   "price": 81.8769,
-   "entry": 62.9615,
-   "since": "2026-01-23",
-   "pnl": 0.5561,
-   "pnl_pct": 30.04,
-   "reason": "profit target"
   },
   {
    "date": "2026-02-02",
    "action": "sell",
    "symbol": "KRMN",
    "side": "long",
-   "qty": 0.0236,
+   "qty": 0.0266,
    "price": 101.2167,
    "entry": 107.7038,
    "since": "2026-01-13",
-   "pnl": -0.1531,
+   "pnl": -0.1726,
    "pnl_pct": -6.02,
    "reason": "trailing stop"
   },
   {
    "date": "2026-02-02",
    "action": "buy",
-   "symbol": "SKM",
+   "symbol": "SNDK",
    "side": "long",
-   "qty": 0.1261,
-   "price": 27.3036,
+   "qty": 0.0268,
+   "price": 73.4552,
    "pnl": null,
-   "reason": "new 20-day high, +37.3% in 20 days"
-  },
-  {
-   "date": "2026-02-02",
-   "action": "buy",
-   "symbol": "LMT",
-   "side": "long",
-   "qty": 0.0056,
-   "price": 620.31,
-   "pnl": null,
-   "reason": "new 20-day high, +31.1% in 20 days"
+   "reason": "new 20-day high, +142.8% in 20 days"
   },
   {
    "date": "2026-02-03",
    "action": "buy",
    "symbol": "ELVN",
    "side": "long",
-   "qty": 0.0899,
+   "qty": 0.0937,
    "price": 28.4142,
    "pnl": null,
    "reason": "new 20-day high, +81.3% in 20 days"
@@ -2241,83 +2012,165 @@
   {
    "date": "2026-02-04",
    "action": "sell",
+   "symbol": "ESLT",
+   "side": "long",
+   "qty": 0.0051,
+   "price": 684.8001,
+   "entry": 705.9328,
+   "since": "2026-01-13",
+   "pnl": -0.1078,
+   "pnl_pct": -2.99,
+   "reason": "trailing stop"
+  },
+  {
+   "date": "2026-02-04",
+   "action": "sell",
    "symbol": "TTC",
    "side": "long",
-   "qty": 0.0369,
+   "qty": 0.0417,
    "price": 96.4876,
    "entry": 89.3547,
    "since": "2026-01-13",
-   "pnl": 0.2632,
+   "pnl": 0.2974,
    "pnl_pct": 7.98,
    "reason": "profit target"
+  },
+  {
+   "date": "2026-02-04",
+   "action": "sell",
+   "symbol": "SNDK",
+   "side": "long",
+   "qty": 0.0268,
+   "price": 73.0295,
+   "entry": 73.4552,
+   "since": "2026-02-02",
+   "pnl": -0.0114,
+   "pnl_pct": -0.58,
+   "reason": "trailing stop"
   },
   {
    "date": "2026-02-05",
    "action": "buy",
    "symbol": "ERAS",
    "side": "long",
-   "qty": 0.1645,
+   "qty": 0.1674,
    "price": 11.1856,
    "pnl": null,
    "reason": "new 20-day high, +209.6% in 20 days"
   },
   {
-   "date": "2026-02-06",
+   "date": "2026-02-05",
+   "action": "buy",
+   "symbol": "SKM",
+   "side": "long",
+   "qty": 0.1242,
+   "price": 29.0745,
+   "pnl": null,
+   "reason": "new 20-day high, +44.2% in 20 days"
+  },
+  {
+   "date": "2026-02-05",
+   "action": "buy",
+   "symbol": "CL",
+   "side": "long",
+   "qty": 0.0391,
+   "price": 94.9029,
+   "pnl": null,
+   "reason": "new 20-day high, +22.2% in 20 days"
+  },
+  {
+   "date": "2026-02-13",
    "action": "sell",
    "symbol": "SKM",
    "side": "long",
-   "qty": 0.1261,
-   "price": 27.3863,
-   "entry": 27.3036,
-   "since": "2026-02-02",
-   "pnl": 0.0104,
-   "pnl_pct": 0.3,
-   "reason": "trailing stop (opened below it)"
+   "qty": 0.1242,
+   "price": 33.1699,
+   "entry": 29.0745,
+   "since": "2026-02-05",
+   "pnl": 0.5086,
+   "pnl_pct": 14.09,
+   "reason": "profit target"
   },
   {
-   "date": "2026-02-09",
+   "date": "2026-02-17",
    "action": "buy",
-   "symbol": "MOD",
+   "symbol": "IPGP",
    "side": "long",
-   "qty": 0.0122,
-   "price": 218.5692,
+   "qty": 0.0174,
+   "price": 150.085,
    "pnl": null,
-   "reason": "new 20-day high, +79.8% in 20 days"
+   "reason": "new 20-day high, +92.3% in 20 days"
+  },
+  {
+   "date": "2026-02-17",
+   "action": "sell",
+   "symbol": "IPGP",
+   "side": "long",
+   "qty": 0.0174,
+   "price": 132.269,
+   "entry": 150.085,
+   "since": "2026-02-17",
+   "pnl": -0.31,
+   "pnl_pct": -11.87,
+   "reason": "stop loss (same day)"
   },
   {
    "date": "2026-02-18",
    "action": "sell",
    "symbol": "ELVN",
    "side": "long",
-   "qty": 0.0899,
+   "qty": 0.0937,
    "price": 25.3773,
    "entry": 28.4142,
    "since": "2026-02-03",
-   "pnl": -0.273,
+   "pnl": -0.2846,
    "pnl_pct": -10.69,
    "reason": "trailing stop"
   },
   {
-   "date": "2026-02-19",
+   "date": "2026-02-18",
    "action": "buy",
    "symbol": "GSK",
    "side": "long",
-   "qty": 0.0592,
-   "price": 60.9605,
+   "qty": 0.0618,
+   "price": 61.2586,
    "pnl": null,
-   "reason": "new 20-day high, +28.4% in 20 days"
+   "reason": "new 20-day high, +26.2% in 20 days"
+  },
+  {
+   "date": "2026-02-19",
+   "action": "buy",
+   "symbol": "CLMT",
+   "side": "long",
+   "qty": 0.1263,
+   "price": 29.7249,
+   "pnl": null,
+   "reason": "new 20-day high, +43.3% in 20 days"
   },
   {
    "date": "2026-02-26",
    "action": "sell",
    "symbol": "GSK",
    "side": "long",
-   "qty": 0.0592,
-   "price": 58.1214,
-   "entry": 60.9605,
+   "qty": 0.0618,
+   "price": 58.3652,
+   "entry": 61.2586,
+   "since": "2026-02-18",
+   "pnl": -0.1788,
+   "pnl_pct": -4.72,
+   "reason": "stop loss"
+  },
+  {
+   "date": "2026-02-27",
+   "action": "sell",
+   "symbol": "CLMT",
+   "side": "long",
+   "qty": 0.1263,
+   "price": 27.3202,
+   "entry": 29.7249,
    "since": "2026-02-19",
-   "pnl": -0.1681,
-   "pnl_pct": -4.66,
+   "pnl": -0.3037,
+   "pnl_pct": -8.09,
    "reason": "stop loss"
   },
   {
@@ -2325,232 +2178,193 @@
    "action": "buy",
    "symbol": "DVA",
    "side": "long",
-   "qty": 0.0238,
+   "qty": 0.0247,
    "price": 152.106,
    "pnl": null,
    "reason": "new 20-day high, +44.1% in 20 days"
   },
   {
-   "date": "2026-03-03",
-   "action": "sell",
-   "symbol": "LMT",
+   "date": "2026-03-02",
+   "action": "buy",
+   "symbol": "ACHC",
    "side": "long",
-   "qty": 0.0056,
-   "price": 667.4861,
-   "entry": 620.31,
-   "since": "2026-02-02",
-   "pnl": 0.2642,
-   "pnl_pct": 7.61,
-   "reason": "time limit: 20 days"
+   "qty": 0.1119,
+   "price": 23.2716,
+   "pnl": null,
+   "reason": "new 20-day high, +79.6% in 20 days"
   },
   {
    "date": "2026-03-04",
    "action": "sell",
    "symbol": "ERAS",
    "side": "long",
-   "qty": 0.1645,
+   "qty": 0.1674,
    "price": 14.7278,
    "entry": 11.1856,
    "since": "2026-02-05",
-   "pnl": 0.5827,
+   "pnl": 0.593,
    "pnl_pct": 31.67,
    "reason": "profit target"
   },
   {
-   "date": "2026-03-04",
+   "date": "2026-03-05",
    "action": "sell",
-   "symbol": "MOD",
+   "symbol": "CL",
    "side": "long",
-   "qty": 0.0122,
-   "price": 208.3788,
-   "entry": 218.5692,
-   "since": "2026-02-09",
-   "pnl": -0.1243,
-   "pnl_pct": -4.66,
+   "qty": 0.0391,
+   "price": 94.2379,
+   "entry": 94.9029,
+   "since": "2026-02-05",
+   "pnl": -0.026,
+   "pnl_pct": -0.7,
    "reason": "trailing stop"
   },
   {
-   "date": "2026-03-04",
+   "date": "2026-03-05",
    "action": "buy",
    "symbol": "KGS",
    "side": "long",
-   "qty": 0.0631,
-   "price": 56.7984,
+   "qty": 0.0643,
+   "price": 58.059,
    "pnl": null,
-   "reason": "new 20-day high, +38.8% in 20 days"
+   "reason": "new 20-day high, +38.7% in 20 days"
   },
   {
-   "date": "2026-03-05",
-   "action": "buy",
-   "symbol": "ACHC",
-   "side": "long",
-   "qty": 0.1049,
-   "price": 23.5918,
-   "pnl": null,
-   "reason": "new 20-day high, +76.0% in 20 days"
-  },
-  {
-   "date": "2026-03-05",
+   "date": "2026-03-06",
    "action": "buy",
    "symbol": "ROIV",
    "side": "long",
-   "qty": 0.1251,
-   "price": 29.6398,
+   "qty": 0.1244,
+   "price": 29.2146,
    "pnl": null,
-   "reason": "new 20-day high, +34.4% in 20 days"
+   "reason": "new 20-day high, +37.3% in 20 days"
   },
   {
-   "date": "2026-03-18",
+   "date": "2026-03-13",
    "action": "sell",
-   "symbol": "ROIV",
+   "symbol": "KGS",
    "side": "long",
-   "qty": 0.1251,
-   "price": 27.7511,
-   "entry": 29.6398,
+   "qty": 0.0643,
+   "price": 53.8946,
+   "entry": 58.059,
    "since": "2026-03-05",
-   "pnl": -0.2363,
-   "pnl_pct": -6.37,
+   "pnl": -0.2678,
+   "pnl_pct": -7.17,
    "reason": "stop loss"
+  },
+  {
+   "date": "2026-03-16",
+   "action": "buy",
+   "symbol": "E",
+   "side": "long",
+   "qty": 0.0702,
+   "price": 51.2456,
+   "pnl": null,
+   "reason": "new 20-day high, +19.8% in 20 days"
   },
   {
    "date": "2026-03-19",
-   "action": "buy",
-   "symbol": "CRCL",
+   "action": "sell",
+   "symbol": "ROIV",
    "side": "long",
-   "qty": 0.0151,
-   "price": 126.3882,
+   "qty": 0.1244,
+   "price": 27.2865,
+   "entry": 29.2146,
+   "since": "2026-03-06",
+   "pnl": -0.2398,
+   "pnl_pct": -6.6,
+   "reason": "trailing stop"
+  },
+  {
+   "date": "2026-03-19",
+   "action": "sell",
+   "symbol": "E",
+   "side": "long",
+   "qty": 0.0702,
+   "price": 55.186,
+   "entry": 51.2456,
+   "since": "2026-03-16",
+   "pnl": 0.2766,
+   "pnl_pct": 7.69,
+   "reason": "profit target"
+  },
+  {
+   "date": "2026-03-20",
+   "action": "buy",
+   "symbol": "AGRO",
+   "side": "long",
+   "qty": 0.1849,
+   "price": 14.3772,
    "pnl": null,
-   "reason": "new 20-day high, +110.4% in 20 days"
+   "reason": "new 20-day high, +64.2% in 20 days"
+  },
+  {
+   "date": "2026-03-20",
+   "action": "buy",
+   "symbol": "EQNR",
+   "side": "long",
+   "qty": 0.0891,
+   "price": 40.8304,
+   "pnl": null,
+   "reason": "new 20-day high, +40.4% in 20 days"
   },
   {
    "date": "2026-03-24",
    "action": "sell",
    "symbol": "ACHC",
    "side": "long",
-   "qty": 0.1049,
-   "price": 22.0602,
-   "entry": 23.5918,
-   "since": "2026-03-05",
-   "pnl": -0.1607,
-   "pnl_pct": -6.49,
+   "qty": 0.1119,
+   "price": 22.2512,
+   "entry": 23.2716,
+   "since": "2026-03-02",
+   "pnl": -0.1142,
+   "pnl_pct": -4.38,
    "reason": "trailing stop"
-  },
-  {
-   "date": "2026-03-24",
-   "action": "sell",
-   "symbol": "CRCL",
-   "side": "long",
-   "qty": 0.0151,
-   "price": 107.4459,
-   "entry": 126.3882,
-   "since": "2026-03-19",
-   "pnl": -0.286,
-   "pnl_pct": -14.99,
-   "reason": "stop loss"
   },
   {
    "date": "2026-03-25",
    "action": "buy",
    "symbol": "ZD",
    "side": "long",
-   "qty": 0.0707,
+   "qty": 0.0718,
    "price": 44.3352,
    "pnl": null,
    "reason": "new 20-day high, +65.3% in 20 days"
-  },
-  {
-   "date": "2026-03-25",
-   "action": "buy",
-   "symbol": "YOU",
-   "side": "long",
-   "qty": 0.0616,
-   "price": 54.1341,
-   "pnl": null,
-   "reason": "new 20-day high, +59.9% in 20 days"
   },
   {
    "date": "2026-03-27",
    "action": "sell",
    "symbol": "DVA",
    "side": "long",
-   "qty": 0.0238,
+   "qty": 0.0247,
    "price": 154.3528,
    "entry": 152.106,
    "since": "2026-02-27",
-   "pnl": 0.0535,
+   "pnl": 0.0555,
    "pnl_pct": 1.48,
    "reason": "time limit: 20 days"
-  },
-  {
-   "date": "2026-03-27",
-   "action": "sell",
-   "symbol": "YOU",
-   "side": "long",
-   "qty": 0.0616,
-   "price": 49.4929,
-   "entry": 54.1341,
-   "since": "2026-03-25",
-   "pnl": -0.2859,
-   "pnl_pct": -8.57,
-   "reason": "stop loss"
   },
   {
    "date": "2026-03-30",
    "action": "buy",
    "symbol": "APA",
    "side": "long",
-   "qty": 0.0767,
+   "qty": 0.0805,
    "price": 44.811,
    "pnl": null,
    "reason": "new 20-day high, +46.2% in 20 days"
-  },
-  {
-   "date": "2026-03-30",
-   "action": "buy",
-   "symbol": "VG",
-   "side": "long",
-   "qty": 0.1018,
-   "price": 17.3087,
-   "pnl": null,
-   "reason": "new 20-day high, +80.9% in 20 days"
   },
   {
    "date": "2026-03-31",
    "action": "sell",
    "symbol": "APA",
    "side": "long",
-   "qty": 0.0767,
+   "qty": 0.0805,
    "price": 41.6016,
    "entry": 44.811,
    "since": "2026-03-30",
-   "pnl": -0.2462,
+   "pnl": -0.2584,
    "pnl_pct": -7.16,
-   "reason": "stop loss"
-  },
-  {
-   "date": "2026-04-01",
-   "action": "sell",
-   "symbol": "KGS",
-   "side": "long",
-   "qty": 0.0631,
-   "price": 57.8711,
-   "entry": 56.7984,
-   "since": "2026-03-04",
-   "pnl": 0.0677,
-   "pnl_pct": 1.89,
-   "reason": "time limit: 20 days"
-  },
-  {
-   "date": "2026-04-01",
-   "action": "sell",
-   "symbol": "VG",
-   "side": "long",
-   "qty": 0.1018,
-   "price": 14.6014,
-   "entry": 17.3087,
-   "since": "2026-03-30",
-   "pnl": -0.2756,
-   "pnl_pct": -15.64,
    "reason": "stop loss"
   },
   {
@@ -2558,145 +2372,148 @@
    "action": "buy",
    "symbol": "TNGX",
    "side": "long",
-   "qty": 0.1109,
+   "qty": 0.1199,
    "price": 21.0105,
    "pnl": null,
    "reason": "new 20-day high, +81.9% in 20 days"
   },
   {
-   "date": "2026-04-02",
+   "date": "2026-04-08",
+   "action": "sell",
+   "symbol": "EQNR",
+   "side": "long",
+   "qty": 0.0891,
+   "price": 37.3313,
+   "entry": 40.8304,
+   "since": "2026-03-20",
+   "pnl": -0.3118,
+   "pnl_pct": -8.57,
+   "reason": "trailing stop (opened below it)"
+  },
+  {
+   "date": "2026-04-09",
    "action": "buy",
    "symbol": "CAR",
    "side": "long",
-   "qty": 0.0115,
-   "price": 170.085,
+   "qty": 0.0067,
+   "price": 261.0304,
    "pnl": null,
-   "reason": "new 20-day high, +77.6% in 20 days"
+   "reason": "new 20-day high, +172.8% in 20 days"
   },
   {
-   "date": "2026-04-02",
-   "action": "buy",
-   "symbol": "WLY",
-   "side": "long",
-   "qty": 0.085,
-   "price": 38.9295,
-   "pnl": null,
-   "reason": "new 20-day high, +27.1% in 20 days"
-  },
-  {
-   "date": "2026-04-07",
+   "date": "2026-04-13",
    "action": "sell",
    "symbol": "CAR",
    "side": "long",
-   "qty": 0.0115,
-   "price": 216.9015,
-   "entry": 170.085,
-   "since": "2026-04-02",
-   "pnl": 0.5384,
-   "pnl_pct": 27.53,
-   "reason": "profit target (opened above it)"
+   "qty": 0.0067,
+   "price": 343.4698,
+   "entry": 261.0304,
+   "since": "2026-04-09",
+   "pnl": 0.5523,
+   "pnl_pct": 31.58,
+   "reason": "profit target"
   },
   {
-   "date": "2026-04-08",
+   "date": "2026-04-14",
    "action": "buy",
-   "symbol": "ORKA",
+   "symbol": "MRX",
    "side": "long",
-   "qty": 0.0387,
-   "price": 61.5094,
+   "qty": 0.0677,
+   "price": 52.7764,
    "pnl": null,
-   "reason": "new 20-day high, +80.1% in 20 days"
+   "reason": "new 20-day high, +49.7% in 20 days"
+  },
+  {
+   "date": "2026-04-15",
+   "action": "sell",
+   "symbol": "AGRO",
+   "side": "long",
+   "qty": 0.1849,
+   "price": 13.2704,
+   "entry": 14.3772,
+   "since": "2026-03-20",
+   "pnl": -0.2047,
+   "pnl_pct": -7.7,
+   "reason": "trailing stop"
   },
   {
    "date": "2026-04-16",
    "action": "sell",
    "symbol": "TNGX",
    "side": "long",
-   "qty": 0.1109,
+   "qty": 0.1199,
    "price": 25.814,
    "entry": 21.0105,
    "since": "2026-04-01",
-   "pnl": 0.5327,
+   "pnl": 0.5759,
    "pnl_pct": 22.86,
    "reason": "profit target"
+  },
+  {
+   "date": "2026-04-16",
+   "action": "buy",
+   "symbol": "RVMD",
+   "side": "long",
+   "qty": 0.0216,
+   "price": 152.6263,
+   "pnl": null,
+   "reason": "new 20-day high, +53.9% in 20 days"
   },
   {
    "date": "2026-04-17",
    "action": "buy",
    "symbol": "IRDM",
    "side": "long",
-   "qty": 0.0684,
+   "qty": 0.0685,
    "price": 42.8914,
    "pnl": null,
    "reason": "new 20-day high, +70.1% in 20 days"
-  },
-  {
-   "date": "2026-04-21",
-   "action": "sell",
-   "symbol": "WLY",
-   "side": "long",
-   "qty": 0.085,
-   "price": 42.7065,
-   "entry": 38.9295,
-   "since": "2026-04-02",
-   "pnl": 0.321,
-   "pnl_pct": 9.7,
-   "reason": "profit target"
-  },
-  {
-   "date": "2026-04-22",
-   "action": "buy",
-   "symbol": "MXL",
-   "side": "long",
-   "qty": 0.0798,
-   "price": 34.017,
-   "pnl": null,
-   "reason": "new 20-day high, +96.6% in 20 days"
   },
   {
    "date": "2026-04-23",
    "action": "sell",
    "symbol": "ZD",
    "side": "long",
-   "qty": 0.0707,
+   "qty": 0.0718,
    "price": 46.9465,
    "entry": 44.3352,
    "since": "2026-03-25",
-   "pnl": 0.1846,
+   "pnl": 0.1875,
    "pnl_pct": 5.89,
    "reason": "time limit: 20 days"
   },
   {
    "date": "2026-04-23",
    "action": "sell",
+   "symbol": "RVMD",
+   "side": "long",
+   "qty": 0.0216,
+   "price": 138.617,
+   "entry": 152.6263,
+   "since": "2026-04-16",
+   "pnl": -0.3026,
+   "pnl_pct": -9.18,
+   "reason": "stop loss"
+  },
+  {
+   "date": "2026-04-23",
+   "action": "sell",
    "symbol": "IRDM",
    "side": "long",
-   "qty": 0.0684,
+   "qty": 0.0685,
    "price": 38.0929,
    "entry": 42.8914,
    "since": "2026-04-17",
-   "pnl": -0.3282,
+   "pnl": -0.3287,
    "pnl_pct": -11.19,
    "reason": "stop loss (opened below it)"
-  },
-  {
-   "date": "2026-04-24",
-   "action": "sell",
-   "symbol": "MXL",
-   "side": "long",
-   "qty": 0.0798,
-   "price": 53.973,
-   "entry": 34.017,
-   "since": "2026-04-22",
-   "pnl": 1.5925,
-   "pnl_pct": 58.66,
-   "reason": "profit target (opened above it)"
   },
   {
    "date": "2026-04-24",
    "action": "buy",
    "symbol": "MRVL",
    "side": "long",
-   "qty": 0.021,
+   "qty": 0.0205,
    "price": 167.4105,
    "pnl": null,
    "reason": "new 20-day high, +68.2% in 20 days"
@@ -2706,7 +2523,7 @@
    "action": "buy",
    "symbol": "ON",
    "side": "long",
-   "qty": 0.0377,
+   "qty": 0.0367,
    "price": 98.7173,
    "pnl": null,
    "reason": "new 20-day high, +55.0% in 20 days"
@@ -2714,58 +2531,45 @@
   {
    "date": "2026-04-27",
    "action": "sell",
-   "symbol": "ORKA",
-   "side": "long",
-   "qty": 0.0387,
-   "price": 89.975,
-   "entry": 61.5094,
-   "since": "2026-04-08",
-   "pnl": 1.1016,
-   "pnl_pct": 46.28,
-   "reason": "profit target (opened above it)"
-  },
-  {
-   "date": "2026-04-27",
-   "action": "sell",
    "symbol": "MRVL",
    "side": "long",
-   "qty": 0.021,
+   "qty": 0.0205,
    "price": 153.1999,
    "entry": 167.4105,
    "since": "2026-04-24",
-   "pnl": -0.2984,
+   "pnl": -0.2913,
    "pnl_pct": -8.49,
    "reason": "stop loss"
   },
   {
    "date": "2026-04-27",
    "action": "buy",
-   "symbol": "AMD",
+   "symbol": "MXL",
    "side": "long",
-   "qty": 0.0116,
-   "price": 346.4932,
+   "qty": 0.0344,
+   "price": 60.9655,
    "pnl": null,
-   "reason": "new 20-day high, +70.7% in 20 days"
+   "reason": "new 20-day high, +251.5% in 20 days"
   },
   {
-   "date": "2026-04-28",
+   "date": "2026-04-27",
    "action": "sell",
-   "symbol": "AMD",
+   "symbol": "MXL",
    "side": "long",
-   "qty": 0.0116,
-   "price": 311.7041,
-   "entry": 346.4932,
+   "qty": 0.0344,
+   "price": 52.5358,
+   "entry": 60.9655,
    "since": "2026-04-27",
-   "pnl": -0.4036,
-   "pnl_pct": -10.04,
-   "reason": "stop loss (opened below it)"
+   "pnl": -0.29,
+   "pnl_pct": -13.83,
+   "reason": "stop loss (same day)"
   },
   {
    "date": "2026-04-28",
    "action": "buy",
    "symbol": "INTC",
    "side": "long",
-   "qty": 0.0359,
+   "qty": 0.0297,
    "price": 81.3206,
    "pnl": null,
    "reason": "new 20-day high, +97.1% in 20 days"
@@ -2775,31 +2579,21 @@
    "action": "buy",
    "symbol": "STM",
    "side": "long",
-   "qty": 0.0826,
+   "qty": 0.0683,
    "price": 50.2101,
    "pnl": null,
    "reason": "new 20-day high, +55.4% in 20 days"
-  },
-  {
-   "date": "2026-04-29",
-   "action": "buy",
-   "symbol": "OGN",
-   "side": "long",
-   "qty": 0.1588,
-   "price": 13.3467,
-   "pnl": null,
-   "reason": "new 20-day high, +133.7% in 20 days"
   },
   {
    "date": "2026-05-01",
    "action": "sell",
    "symbol": "INTC",
    "side": "long",
-   "qty": 0.0359,
+   "qty": 0.0297,
    "price": 100.0158,
    "entry": 81.3206,
    "since": "2026-04-28",
-   "pnl": 0.6712,
+   "pnl": 0.5552,
    "pnl_pct": 22.99,
    "reason": "profit target"
   },
@@ -2808,7 +2602,7 @@
    "action": "buy",
    "symbol": "BAND",
    "side": "long",
-   "qty": 0.0615,
+   "qty": 0.0517,
    "price": 43.5318,
    "pnl": null,
    "reason": "new 20-day high, +148.5% in 20 days"
@@ -2818,34 +2612,57 @@
    "action": "sell",
    "symbol": "STM",
    "side": "long",
-   "qty": 0.0826,
+   "qty": 0.0683,
    "price": 57.447,
    "entry": 50.2101,
    "since": "2026-04-28",
-   "pnl": 0.5978,
+   "pnl": 0.4943,
    "pnl_pct": 14.41,
    "reason": "profit target"
   },
   {
    "date": "2026-05-06",
+   "action": "sell",
+   "symbol": "MRX",
+   "side": "long",
+   "qty": 0.0677,
+   "price": 48.4288,
+   "entry": 52.7764,
+   "since": "2026-04-14",
+   "pnl": -0.2943,
+   "pnl_pct": -8.24,
+   "reason": "stop loss"
+  },
+  {
+   "date": "2026-05-06",
+   "action": "buy",
+   "symbol": "OGN",
+   "side": "long",
+   "qty": 0.2327,
+   "price": 13.3467,
+   "pnl": null,
+   "reason": "new 20-day high, +118.1% in 20 days"
+  },
+  {
+   "date": "2026-05-07",
    "action": "buy",
    "symbol": "STRL",
    "side": "long",
-   "qty": 0.0042,
-   "price": 815.1774,
+   "qty": 0.0031,
+   "price": 871.4355,
    "pnl": null,
-   "reason": "new 20-day high, +110.9% in 20 days"
+   "reason": "new 20-day high, +109.3% in 20 days"
   },
   {
    "date": "2026-05-13",
    "action": "sell",
    "symbol": "ON",
    "side": "long",
-   "qty": 0.0377,
+   "qty": 0.0367,
    "price": 112.8688,
    "entry": 98.7173,
    "since": "2026-04-24",
-   "pnl": 0.5335,
+   "pnl": 0.5194,
    "pnl_pct": 14.34,
    "reason": "profit target"
   },
@@ -2854,7 +2671,7 @@
    "action": "buy",
    "symbol": "AMBQ",
    "side": "long",
-   "qty": 0.042,
+   "qty": 0.0343,
    "price": 71.1055,
    "pnl": null,
    "reason": "new 20-day high, +125.6% in 20 days"
@@ -2864,11 +2681,11 @@
    "action": "sell",
    "symbol": "BAND",
    "side": "long",
-   "qty": 0.0615,
+   "qty": 0.0517,
    "price": 55.127,
    "entry": 43.5318,
    "since": "2026-05-04",
-   "pnl": 0.7131,
+   "pnl": 0.5995,
    "pnl_pct": 26.64,
    "reason": "profit target"
   },
@@ -2877,20 +2694,20 @@
    "action": "sell",
    "symbol": "STRL",
    "side": "long",
-   "qty": 0.0042,
-   "price": 780.6205,
-   "entry": 815.1774,
-   "since": "2026-05-06",
-   "pnl": -0.1451,
-   "pnl_pct": -4.24,
-   "reason": "trailing stop"
+   "qty": 0.0031,
+   "price": 776.175,
+   "entry": 871.4355,
+   "since": "2026-05-07",
+   "pnl": -0.2953,
+   "pnl_pct": -10.93,
+   "reason": "stop loss"
   },
   {
    "date": "2026-05-18",
    "action": "buy",
    "symbol": "COCO",
    "side": "long",
-   "qty": 0.0502,
+   "qty": 0.0411,
    "price": 78.5893,
    "pnl": null,
    "reason": "new 20-day high, +62.3% in 20 days"
@@ -2900,90 +2717,67 @@
    "action": "buy",
    "symbol": "VPG",
    "side": "long",
-   "qty": 0.0253,
+   "qty": 0.0207,
    "price": 104.4522,
    "pnl": null,
    "reason": "new 20-day high, +97.9% in 20 days"
-  },
-  {
-   "date": "2026-05-28",
-   "action": "sell",
-   "symbol": "OGN",
-   "side": "long",
-   "qty": 0.1588,
-   "price": 13.3433,
-   "entry": 13.3467,
-   "since": "2026-04-29",
-   "pnl": -0.0005,
-   "pnl_pct": -0.03,
-   "reason": "time limit: 20 days"
-  },
-  {
-   "date": "2026-05-29",
-   "action": "buy",
-   "symbol": "XMTR",
-   "side": "long",
-   "qty": 0.0383,
-   "price": 95.2676,
-   "pnl": null,
-   "reason": "new 20-day high, +110.5% in 20 days"
   },
   {
    "date": "2026-06-02",
    "action": "sell",
    "symbol": "VPG",
    "side": "long",
-   "qty": 0.0253,
+   "qty": 0.0207,
    "price": 134.4845,
    "entry": 104.4522,
    "since": "2026-05-19",
-   "pnl": 0.7598,
+   "pnl": 0.6217,
    "pnl_pct": 28.75,
    "reason": "profit target"
-  },
-  {
-   "date": "2026-06-02",
-   "action": "sell",
-   "symbol": "XMTR",
-   "side": "long",
-   "qty": 0.0383,
-   "price": 84.8286,
-   "entry": 95.2676,
-   "since": "2026-05-29",
-   "pnl": -0.3998,
-   "pnl_pct": -10.96,
-   "reason": "stop loss"
   },
   {
    "date": "2026-06-03",
    "action": "buy",
    "symbol": "FTNT",
    "side": "long",
-   "qty": 0.0326,
+   "qty": 0.0272,
    "price": 145.4527,
    "pnl": null,
    "reason": "new 20-day high, +66.8% in 20 days"
   },
   {
-   "date": "2026-06-03",
-   "action": "buy",
-   "symbol": "NSIT",
+   "date": "2026-06-04",
+   "action": "sell",
+   "symbol": "OGN",
    "side": "long",
-   "qty": 0.0388,
-   "price": 117.5788,
+   "qty": 0.2327,
+   "price": 13.3933,
+   "entry": 13.3467,
+   "since": "2026-05-06",
+   "pnl": 0.0108,
+   "pnl_pct": 0.35,
+   "reason": "time limit: 20 days"
+  },
+  {
+   "date": "2026-06-05",
+   "action": "buy",
+   "symbol": "CSCO",
+   "side": "long",
+   "qty": 0.0316,
+   "price": 128.7243,
    "pnl": null,
-   "reason": "new 20-day high, +69.8% in 20 days"
+   "reason": "new 20-day high, +41.9% in 20 days"
   },
   {
    "date": "2026-06-09",
    "action": "sell",
    "symbol": "AMBQ",
    "side": "long",
-   "qty": 0.042,
+   "qty": 0.0343,
    "price": 73.6302,
    "entry": 71.1055,
    "since": "2026-05-14",
-   "pnl": 0.106,
+   "pnl": 0.0866,
    "pnl_pct": 3.55,
    "reason": "trailing stop"
   },
@@ -2992,25 +2786,25 @@
    "action": "sell",
    "symbol": "FTNT",
    "side": "long",
-   "qty": 0.0326,
+   "qty": 0.0272,
    "price": 135.4382,
    "entry": 145.4527,
    "since": "2026-06-03",
-   "pnl": -0.3265,
+   "pnl": -0.2724,
    "pnl_pct": -6.89,
    "reason": "trailing stop"
   },
   {
    "date": "2026-06-09",
    "action": "sell",
-   "symbol": "NSIT",
+   "symbol": "CSCO",
    "side": "long",
-   "qty": 0.0388,
-   "price": 107.4185,
-   "entry": 117.5788,
-   "since": "2026-06-03",
-   "pnl": -0.3942,
-   "pnl_pct": -8.64,
+   "qty": 0.0316,
+   "price": 120.203,
+   "entry": 128.7243,
+   "since": "2026-06-05",
+   "pnl": -0.2693,
+   "pnl_pct": -6.62,
    "reason": "stop loss"
   },
   {
@@ -3018,7 +2812,7 @@
    "action": "buy",
    "symbol": "CORT",
    "side": "long",
-   "qty": 0.0591,
+   "qty": 0.0496,
    "price": 76.6483,
    "pnl": null,
    "reason": "new 20-day high, +51.3% in 20 days"
@@ -3028,7 +2822,7 @@
    "action": "buy",
    "symbol": "ARCB",
    "side": "long",
-   "qty": 0.0264,
+   "qty": 0.0222,
    "price": 160.07,
    "pnl": null,
    "reason": "new 20-day high, +46.4% in 20 days"
@@ -3038,7 +2832,7 @@
    "action": "buy",
    "symbol": "HAE",
    "side": "long",
-   "qty": 0.0579,
+   "qty": 0.0486,
    "price": 78.7394,
    "pnl": null,
    "reason": "new 20-day high, +50.7% in 20 days"
@@ -3048,11 +2842,11 @@
    "action": "sell",
    "symbol": "COCO",
    "side": "long",
-   "qty": 0.0502,
+   "qty": 0.0411,
    "price": 83.8281,
    "entry": 78.5893,
    "since": "2026-05-18",
-   "pnl": 0.263,
+   "pnl": 0.2153,
    "pnl_pct": 6.67,
    "reason": "time limit: 20 days"
   },
@@ -3061,11 +2855,11 @@
    "action": "sell",
    "symbol": "ARCB",
    "side": "long",
-   "qty": 0.0264,
+   "qty": 0.0222,
    "price": 156.8797,
    "entry": 160.07,
    "since": "2026-06-10",
-   "pnl": -0.0842,
+   "pnl": -0.0708,
    "pnl_pct": -1.99,
    "reason": "trailing stop"
   },
@@ -3074,7 +2868,7 @@
    "action": "buy",
    "symbol": "BIRK",
    "side": "long",
-   "qty": 0.0936,
+   "qty": 0.0785,
    "price": 48.5343,
    "pnl": null,
    "reason": "new 20-day high, +52.5% in 20 days"
@@ -3084,11 +2878,11 @@
    "action": "sell",
    "symbol": "HAE",
    "side": "long",
-   "qty": 0.0579,
+   "qty": 0.0486,
    "price": 72.3124,
    "entry": 78.7394,
    "since": "2026-06-10",
-   "pnl": -0.3721,
+   "pnl": -0.3124,
    "pnl_pct": -8.16,
    "reason": "stop loss"
   },
@@ -3097,7 +2891,7 @@
    "action": "buy",
    "symbol": "QURE",
    "side": "long",
-   "qty": 0.0514,
+   "qty": 0.0431,
    "price": 48.8994,
    "pnl": null,
    "reason": "new 20-day high, +95.1% in 20 days"
@@ -3107,11 +2901,11 @@
    "action": "sell",
    "symbol": "BIRK",
    "side": "long",
-   "qty": 0.0936,
+   "qty": 0.0785,
    "price": 44.4203,
    "entry": 48.5343,
    "since": "2026-06-17",
-   "pnl": -0.3851,
+   "pnl": -0.323,
    "pnl_pct": -8.48,
    "reason": "stop loss"
   },
@@ -3120,7 +2914,7 @@
    "action": "buy",
    "symbol": "BFLY",
    "side": "long",
-   "qty": 0.2877,
+   "qty": 0.2412,
    "price": 8.6243,
    "pnl": null,
    "reason": "new 20-day high, +102.7% in 20 days"
@@ -3130,11 +2924,11 @@
    "action": "sell",
    "symbol": "BFLY",
    "side": "long",
-   "qty": 0.2877,
+   "qty": 0.2412,
    "price": 7.3438,
    "entry": 8.6243,
    "since": "2026-06-22",
-   "pnl": -0.3684,
+   "pnl": -0.3089,
    "pnl_pct": -14.85,
    "reason": "stop loss (same day)"
   },
@@ -3143,7 +2937,7 @@
    "action": "buy",
    "symbol": "ALNT",
    "side": "long",
-   "qty": 0.0324,
+   "qty": 0.0272,
    "price": 94.2671,
    "pnl": null,
    "reason": "new 20-day high, +57.2% in 20 days"
@@ -3153,7 +2947,7 @@
    "action": "buy",
    "symbol": "CRS",
    "side": "long",
-   "qty": 0.0074,
+   "qty": 0.0062,
    "price": 570.285,
    "pnl": null,
    "reason": "new 20-day high, +34.1% in 20 days"
@@ -3163,11 +2957,11 @@
    "action": "sell",
    "symbol": "CORT",
    "side": "long",
-   "qty": 0.0591,
+   "qty": 0.0496,
    "price": 88.4557,
    "entry": 76.6483,
    "since": "2026-06-10",
-   "pnl": 0.6978,
+   "pnl": 0.5856,
    "pnl_pct": 15.4,
    "reason": "profit target"
   },
@@ -3176,7 +2970,7 @@
    "action": "buy",
    "symbol": "ENVA",
    "side": "long",
-   "qty": 0.0198,
+   "qty": 0.0166,
    "price": 237.1185,
    "pnl": null,
    "reason": "new 20-day high, +45.9% in 20 days"
@@ -3186,11 +2980,11 @@
    "action": "sell",
    "symbol": "QURE",
    "side": "long",
-   "qty": 0.0514,
+   "qty": 0.0431,
    "price": 41.605,
    "entry": 48.8994,
    "since": "2026-06-18",
-   "pnl": -0.3749,
+   "pnl": -0.3144,
    "pnl_pct": -14.92,
    "reason": "stop loss"
   },
@@ -3199,11 +2993,11 @@
    "action": "sell",
    "symbol": "ALNT",
    "side": "long",
-   "qty": 0.0324,
+   "qty": 0.0272,
    "price": 89.2407,
    "entry": 94.2671,
    "since": "2026-06-23",
-   "pnl": -0.1629,
+   "pnl": -0.1367,
    "pnl_pct": -5.33,
    "reason": "trailing stop"
   },
@@ -3212,7 +3006,7 @@
    "action": "buy",
    "symbol": "MBX",
    "side": "long",
-   "qty": 0.048,
+   "qty": 0.0402,
    "price": 58.049,
    "pnl": null,
    "reason": "new 20-day high, +92.3% in 20 days"
@@ -3222,7 +3016,7 @@
    "action": "buy",
    "symbol": "COMP",
    "side": "long",
-   "qty": 0.2866,
+   "qty": 0.2403,
    "price": 12.6163,
    "pnl": null,
    "reason": "new 20-day high, +65.8% in 20 days"
@@ -3232,11 +3026,11 @@
    "action": "sell",
    "symbol": "ENVA",
    "side": "long",
-   "qty": 0.0198,
+   "qty": 0.0166,
    "price": 221.7364,
    "entry": 237.1185,
    "since": "2026-06-30",
-   "pnl": -0.3046,
+   "pnl": -0.2553,
    "pnl_pct": -6.49,
    "reason": "trailing stop"
   },
@@ -3245,11 +3039,11 @@
    "action": "sell",
    "symbol": "COMP",
    "side": "long",
-   "qty": 0.2866,
+   "qty": 0.2403,
    "price": 11.4053,
    "entry": 12.6163,
    "since": "2026-07-06",
-   "pnl": -0.3471,
+   "pnl": -0.291,
    "pnl_pct": -9.6,
    "reason": "trailing stop"
   },
@@ -3258,7 +3052,7 @@
    "action": "buy",
    "symbol": "GSHD",
    "side": "long",
-   "qty": 0.0612,
+   "qty": 0.0513,
    "price": 56.8784,
    "pnl": null,
    "reason": "new 20-day high, +55.8% in 20 days"
@@ -3268,11 +3062,11 @@
    "action": "sell",
    "symbol": "GSHD",
    "side": "long",
-   "qty": 0.0612,
+   "qty": 0.0513,
    "price": 51.1022,
    "entry": 56.8784,
    "since": "2026-07-09",
-   "pnl": -0.3535,
+   "pnl": -0.2963,
    "pnl_pct": -10.16,
    "reason": "stop loss (same day)"
   },
@@ -3281,7 +3075,7 @@
    "action": "buy",
    "symbol": "XENE",
    "side": "long",
-   "qty": 0.0623,
+   "qty": 0.0522,
    "price": 70.5052,
    "pnl": null,
    "reason": "new 20-day high, +36.6% in 20 days"
@@ -3291,11 +3085,11 @@
    "action": "sell",
    "symbol": "CRS",
    "side": "long",
-   "qty": 0.0074,
+   "qty": 0.0062,
    "price": 569.3682,
    "entry": 570.285,
    "since": "2026-06-23",
-   "pnl": -0.0068,
+   "pnl": -0.0057,
    "pnl_pct": -0.16,
    "reason": "trailing stop"
   },
@@ -3304,7 +3098,7 @@
    "action": "buy",
    "symbol": "RGNX",
    "side": "long",
-   "qty": 0.1407,
+   "qty": 0.118,
    "price": 15.5778,
    "pnl": null,
    "reason": "new 20-day high, +146.8% in 20 days"
@@ -3314,11 +3108,11 @@
    "action": "sell",
    "symbol": "XENE",
    "side": "long",
-   "qty": 0.0623,
+   "qty": 0.0522,
    "price": 65.5446,
    "entry": 70.5052,
    "since": "2026-07-09",
-   "pnl": -0.309,
+   "pnl": -0.2589,
    "pnl_pct": -7.04,
    "reason": "stop loss"
   },
@@ -3327,11 +3121,11 @@
    "action": "sell",
    "symbol": "RGNX",
    "side": "long",
-   "qty": 0.1407,
+   "qty": 0.118,
    "price": 13.0863,
    "entry": 15.5778,
    "since": "2026-07-10",
-   "pnl": -0.3506,
+   "pnl": -0.294,
    "pnl_pct": -15.99,
    "reason": "stop loss"
   },
@@ -3340,7 +3134,7 @@
    "action": "buy",
    "symbol": "HSBC",
    "side": "long",
-   "qty": 0.042,
+   "qty": 0.0352,
    "price": 98.4192,
    "pnl": null,
    "reason": "new 20-day high, +15.0% in 20 days"
@@ -3350,11 +3144,11 @@
    "action": "sell",
    "symbol": "MBX",
    "side": "long",
-   "qty": 0.048,
+   "qty": 0.0402,
    "price": 52.7936,
    "entry": 58.049,
    "since": "2026-07-06",
-   "pnl": -0.2523,
+   "pnl": -0.2113,
    "pnl_pct": -9.05,
    "reason": "trailing stop (opened below it)"
   },
@@ -3363,7 +3157,7 @@
    "action": "buy",
    "symbol": "RPD",
    "side": "long",
-   "qty": 0.2082,
+   "qty": 0.1746,
    "price": 11.3257,
    "pnl": null,
    "reason": "new 20-day high, +67.2% in 20 days"
@@ -3373,7 +3167,7 @@
    "action": "buy",
    "symbol": "PAY",
    "side": "long",
-   "qty": 0.1307,
+   "qty": 0.1096,
    "price": 28.3141,
    "pnl": null,
    "reason": "new 20-day high, +39.9% in 20 days"
@@ -3383,7 +3177,7 @@
    "action": "buy",
    "symbol": "TXG",
    "side": "long",
-   "qty": 0.0589,
+   "qty": 0.0494,
    "price": 45.8329,
    "pnl": null,
    "reason": "new 20-day high, +58.8% in 20 days"
@@ -3393,11 +3187,11 @@
    "action": "sell",
    "symbol": "RPD",
    "side": "long",
-   "qty": 0.2082,
+   "qty": 0.1746,
    "price": 11.001,
    "entry": 11.3257,
    "since": "2026-07-14",
-   "pnl": -0.0676,
+   "pnl": -0.0567,
    "pnl_pct": -2.87,
    "reason": "trailing stop"
   },
@@ -3406,7 +3200,7 @@
    "action": "buy",
    "symbol": "PBF",
    "side": "long",
-   "qty": 0.0535,
+   "qty": 0.0449,
    "price": 66.8452,
    "pnl": null,
    "reason": "new 20-day high, +68.1% in 20 days"
@@ -3416,11 +3210,11 @@
    "action": "sell",
    "symbol": "PBF",
    "side": "long",
-   "qty": 0.0535,
+   "qty": 0.0449,
    "price": 60.72,
    "entry": 66.8452,
    "since": "2026-07-22",
-   "pnl": -0.3277,
+   "pnl": -0.275,
    "pnl_pct": -9.16,
    "reason": "stop loss"
   },
@@ -3429,7 +3223,7 @@
    "action": "buy",
    "symbol": "OII",
    "side": "long",
-   "qty": 0.0739,
+   "qty": 0.062,
    "price": 51.6358,
    "pnl": null,
    "reason": "new 20-day high, +33.9% in 20 days"
@@ -3439,11 +3233,11 @@
    "action": "sell",
    "symbol": "PAY",
    "side": "long",
-   "qty": 0.1307,
+   "qty": 0.1096,
    "price": 33.3019,
    "entry": 28.3141,
    "since": "2026-07-14",
-   "pnl": 0.6519,
+   "pnl": 0.5467,
    "pnl_pct": 17.62,
    "reason": "profit target"
   },
@@ -3452,11 +3246,11 @@
    "action": "sell",
    "symbol": "OII",
    "side": "long",
-   "qty": 0.0739,
+   "qty": 0.062,
    "price": 47.3057,
    "entry": 51.6358,
    "since": "2026-07-27",
-   "pnl": -0.32,
+   "pnl": -0.2685,
    "pnl_pct": -8.39,
    "reason": "stop loss"
   },
@@ -3465,7 +3259,7 @@
    "action": "buy",
    "symbol": "LPLA",
    "side": "long",
-   "qty": 0.0118,
+   "qty": 0.0099,
    "price": 342.181,
    "pnl": null,
    "reason": "new 20-day high, +27.2% in 20 days"
@@ -3475,11 +3269,11 @@
    "action": "sell",
    "symbol": "HSBC",
    "side": "long",
-   "qty": 0.042,
+   "qty": 0.0352,
    "price": 106.3268,
    "entry": 98.4192,
    "since": "2026-07-13",
-   "pnl": 0.3321,
+   "pnl": 0.2783,
    "pnl_pct": 8.03,
    "reason": "profit target (opened above it)"
   },
@@ -3488,7 +3282,7 @@
    "action": "buy",
    "symbol": "HURN",
    "side": "long",
-   "qty": 0.0188,
+   "qty": 0.0157,
    "price": 166.083,
    "pnl": null,
    "reason": "new 20-day high, +89.0% in 20 days"
@@ -3498,7 +3292,7 @@
    "action": "buy",
    "symbol": "PARR",
    "side": "long",
-   "qty": 0.0428,
+   "qty": 0.0358,
    "price": 85.8529,
    "pnl": null,
    "reason": "new 20-day high, +46.1% in 20 days"
@@ -3508,11 +3302,11 @@
    "action": "sell",
    "symbol": "HURN",
    "side": "long",
-   "qty": 0.0188,
+   "qty": 0.0157,
    "price": 148.8857,
    "entry": 166.083,
    "since": "2026-07-30",
-   "pnl": -0.3233,
+   "pnl": -0.27,
    "pnl_pct": -10.35,
    "reason": "stop loss"
   },
@@ -3521,11 +3315,11 @@
    "action": "sell",
    "symbol": "PARR",
    "side": "long",
-   "qty": 0.0428,
+   "qty": 0.0358,
    "price": 78.1416,
    "entry": 85.8529,
    "since": "2026-07-31",
-   "pnl": -0.33,
+   "pnl": -0.2761,
    "pnl_pct": -8.98,
    "reason": "stop loss"
   },
@@ -3534,7 +3328,7 @@
    "action": "buy",
    "symbol": "EFOR",
    "side": "long",
-   "qty": 0.0869,
+   "qty": 0.0729,
    "price": 28.5843,
    "pnl": null,
    "reason": "new 20-day high, +71.9% in 20 days"
@@ -3544,7 +3338,7 @@
    "action": "buy",
    "symbol": "AGEN",
    "side": "long",
-   "qty": 0.2525,
+   "qty": 0.2118,
    "price": 8.3542,
    "pnl": null,
    "reason": "new 20-day high, +137.1% in 20 days"
@@ -3554,11 +3348,11 @@
    "action": "sell",
    "symbol": "AGEN",
    "side": "long",
-   "qty": 0.2525,
+   "qty": 0.2118,
    "price": 7.0771,
    "entry": 8.3542,
    "since": "2026-08-05",
-   "pnl": -0.3225,
+   "pnl": -0.2705,
    "pnl_pct": -15.29,
    "reason": "stop loss"
   },
@@ -3567,11 +3361,11 @@
    "action": "sell",
    "symbol": "TXG",
    "side": "long",
-   "qty": 0.0589,
+   "qty": 0.0494,
    "price": 56.9228,
    "entry": 45.8329,
    "since": "2026-07-15",
-   "pnl": 0.6532,
+   "pnl": 0.5478,
    "pnl_pct": 24.2,
    "reason": "profit target"
   },
@@ -3580,7 +3374,7 @@
    "action": "buy",
    "symbol": "HALO",
    "side": "long",
-   "qty": 0.039,
+   "qty": 0.0327,
    "price": 102.7213,
    "pnl": null,
    "reason": "new 20-day high, +35.3% in 20 days"
@@ -3590,7 +3384,7 @@
    "action": "buy",
    "symbol": "CAKE",
    "side": "long",
-   "qty": 0.0371,
+   "qty": 0.0311,
    "price": 110.6653,
    "pnl": null,
    "reason": "new 20-day high, +35.7% in 20 days"
@@ -3600,11 +3394,11 @@
    "action": "sell",
    "symbol": "LPLA",
    "side": "long",
-   "qty": 0.0118,
+   "qty": 0.0099,
    "price": 378.1282,
    "entry": 342.181,
    "since": "2026-07-29",
-   "pnl": 0.4242,
+   "pnl": 0.3559,
    "pnl_pct": 10.51,
    "reason": "profit target"
   },
@@ -3613,7 +3407,7 @@
    "action": "buy",
    "symbol": "QMCO",
    "side": "long",
-   "qty": 0.0865,
+   "qty": 0.0726,
    "price": 24.6923,
    "pnl": null,
    "reason": "new 20-day high, +157.1% in 20 days"
@@ -3623,11 +3417,11 @@
    "action": "sell",
    "symbol": "CAKE",
    "side": "long",
-   "qty": 0.0371,
+   "qty": 0.0311,
    "price": 107.7781,
    "entry": 110.6653,
    "since": "2026-08-11",
-   "pnl": -0.1071,
+   "pnl": -0.0898,
    "pnl_pct": -2.61,
    "reason": "trailing stop"
   },
@@ -3636,7 +3430,7 @@
    "action": "buy",
    "symbol": "AMLX",
    "side": "long",
-   "qty": 0.0691,
+   "qty": 0.058,
    "price": 35.7227,
    "pnl": null,
    "reason": "new 20-day high, +89.8% in 20 days"
@@ -3646,11 +3440,11 @@
    "action": "sell",
    "symbol": "QMCO",
    "side": "long",
-   "qty": 0.0865,
+   "qty": 0.0726,
    "price": 21.2554,
    "entry": 24.6923,
    "since": "2026-08-14",
-   "pnl": -0.2973,
+   "pnl": -0.2495,
    "pnl_pct": -13.92,
    "reason": "trailing stop"
   },
@@ -3659,7 +3453,7 @@
    "action": "buy",
    "symbol": "TEAM",
    "side": "long",
-   "qty": 0.0161,
+   "qty": 0.0135,
    "price": 174.3071,
    "pnl": null,
    "reason": "new 20-day high, +118.2% in 20 days"
@@ -3669,11 +3463,11 @@
    "action": "sell",
    "symbol": "AMLX",
    "side": "long",
-   "qty": 0.0691,
+   "qty": 0.058,
    "price": 33.6953,
    "entry": 35.7227,
    "since": "2026-08-19",
-   "pnl": -0.1401,
+   "pnl": -0.1176,
    "pnl_pct": -5.68,
    "reason": "trailing stop"
   },
@@ -3682,11 +3476,11 @@
    "action": "sell",
    "symbol": "EFOR",
    "side": "long",
-   "qty": 0.0869,
+   "qty": 0.0729,
    "price": 30.2649,
    "entry": 28.5843,
    "since": "2026-08-04",
-   "pnl": 0.146,
+   "pnl": 0.1225,
    "pnl_pct": 5.88,
    "reason": "time limit: 20 days"
   },
@@ -3695,7 +3489,7 @@
    "action": "buy",
    "symbol": "ASST",
    "side": "long",
-   "qty": 0.0938,
+   "qty": 0.0786,
    "price": 23.4717,
    "pnl": null,
    "reason": "new 20-day high, +105.3% in 20 days"
@@ -3705,7 +3499,7 @@
    "action": "buy",
    "symbol": "ARX",
    "side": "long",
-   "qty": 0.2064,
+   "qty": 0.1731,
    "price": 19.7899,
    "pnl": null,
    "reason": "new 20-day high, +62.5% in 20 days"
@@ -3715,34 +3509,34 @@
    "action": "sell",
    "symbol": "HALO",
    "side": "long",
-   "qty": 0.039,
+   "qty": 0.0327,
    "price": 108.2558,
    "entry": 102.7213,
    "since": "2026-08-10",
-   "pnl": 0.2158,
+   "pnl": 0.181,
    "pnl_pct": 5.39,
    "reason": "time limit: 20 days"
   },
   {
    "date": "2026-09-09",
-   "action": "short",
-   "symbol": "ONON",
-   "side": "short",
-   "qty": 0.1532,
-   "price": 27.057,
+   "action": "buy",
+   "symbol": "MPC",
+   "side": "long",
+   "qty": 0.0086,
+   "price": 400.5937,
    "pnl": null,
-   "reason": "new 20-day low, -29.7% in 20 days"
+   "reason": "new 20-day high, +24.2% in 20 days"
   },
   {
    "date": "2026-09-21",
    "action": "sell",
    "symbol": "TEAM",
    "side": "long",
-   "qty": 0.0161,
+   "qty": 0.0135,
    "price": 195.5722,
    "entry": 174.3071,
    "since": "2026-08-21",
-   "pnl": 0.3424,
+   "pnl": 0.2871,
    "pnl_pct": 12.2,
    "reason": "time limit: 20 days"
   },
@@ -3751,33 +3545,33 @@
    "action": "sell",
    "symbol": "ASST",
    "side": "long",
-   "qty": 0.0938,
+   "qty": 0.0786,
    "price": 31.6242,
    "entry": 23.4717,
    "since": "2026-09-01",
-   "pnl": 0.7647,
+   "pnl": 0.6408,
    "pnl_pct": 34.73,
    "reason": "profit target (opened above it)"
   },
   {
    "date": "2026-09-22",
-   "action": "cover",
-   "symbol": "ONON",
-   "side": "short",
-   "qty": 0.1532,
-   "price": 30.4152,
-   "entry": 27.057,
+   "action": "sell",
+   "symbol": "MPC",
+   "side": "long",
+   "qty": 0.0086,
+   "price": 391.4842,
+   "entry": 400.5937,
    "since": "2026-09-09",
-   "pnl": -0.5145,
-   "pnl_pct": -12.41,
-   "reason": "stop loss (opened above it)"
+   "pnl": -0.0783,
+   "pnl_pct": -2.27,
+   "reason": "trailing stop (opened below it)"
   },
   {
    "date": "2026-09-22",
    "action": "buy",
    "symbol": "SECZ",
    "side": "long",
-   "qty": 0.1711,
+   "qty": 0.144,
    "price": 12.9665,
    "pnl": null,
    "reason": "new 20-day high, +120.2% in 20 days"
@@ -3787,7 +3581,7 @@
    "action": "buy",
    "symbol": "META",
    "side": "long",
-   "qty": 0.0057,
+   "qty": 0.0048,
    "price": 731.7657,
    "pnl": null,
    "reason": "new 20-day high, +34.8% in 20 days"
@@ -3797,7 +3591,7 @@
    "action": "buy",
    "symbol": "SDGR",
    "side": "long",
-   "qty": 0.092,
+   "qty": 0.0791,
    "price": 30.065,
    "pnl": null,
    "reason": "new 20-day high, +63.6% in 20 days"
@@ -3807,66 +3601,43 @@
    "action": "sell",
    "symbol": "SECZ",
    "side": "long",
-   "qty": 0.1711,
+   "qty": 0.144,
    "price": 16.9952,
    "entry": 12.9665,
    "since": "2026-09-22",
-   "pnl": 0.6893,
+   "pnl": 0.5801,
    "pnl_pct": 31.07,
    "reason": "profit target"
   },
   {
    "date": "2026-09-29",
-   "action": "short",
-   "symbol": "EIX",
-   "side": "short",
-   "qty": 0.0848,
-   "price": 51.4743,
+   "action": "buy",
+   "symbol": "VICR",
+   "side": "long",
+   "qty": 0.0078,
+   "price": 290.0063,
    "pnl": null,
-   "reason": "new 20-day low, -26.6% in 20 days"
+   "reason": "new 20-day high, +51.9% in 20 days"
   },
   {
    "date": "2026-10-01",
    "action": "sell",
    "symbol": "ARX",
    "side": "long",
-   "qty": 0.2064,
+   "qty": 0.1731,
    "price": 19.7201,
    "entry": 19.7899,
    "since": "2026-09-02",
-   "pnl": -0.0144,
+   "pnl": -0.0121,
    "pnl_pct": -0.35,
    "reason": "time limit: 20 days"
-  },
-  {
-   "date": "2026-10-02",
-   "action": "cover",
-   "symbol": "EIX",
-   "side": "short",
-   "qty": 0.0848,
-   "price": 54.6294,
-   "entry": 51.4743,
-   "since": "2026-09-29",
-   "pnl": -0.2676,
-   "pnl_pct": -6.13,
-   "reason": "stop loss"
-  },
-  {
-   "date": "2026-10-02",
-   "action": "buy",
-   "symbol": "VICR",
-   "side": "long",
-   "qty": 0.0085,
-   "price": 310.4952,
-   "pnl": null,
-   "reason": "new 20-day high, +69.9% in 20 days"
   },
   {
    "date": "2026-10-05",
    "action": "buy",
    "symbol": "COHU",
    "side": "long",
-   "qty": 0.0512,
+   "qty": 0.0451,
    "price": 73.1466,
    "pnl": null,
    "reason": "new 20-day high, +59.8% in 20 days"
@@ -3876,11 +3647,11 @@
    "action": "sell",
    "symbol": "SDGR",
    "side": "long",
-   "qty": 0.092,
+   "qty": 0.0791,
    "price": 27.7961,
    "entry": 30.065,
    "since": "2026-09-23",
-   "pnl": -0.2087,
+   "pnl": -0.1795,
    "pnl_pct": -7.55,
    "reason": "trailing stop (opened below it)"
   },
@@ -3889,20 +3660,20 @@
    "action": "sell",
    "symbol": "VICR",
    "side": "long",
-   "qty": 0.0085,
-   "price": 269.7341,
-   "entry": 310.4952,
-   "since": "2026-10-02",
-   "pnl": -0.3465,
-   "pnl_pct": -13.13,
-   "reason": "stop loss"
+   "qty": 0.0078,
+   "price": 261.1549,
+   "entry": 290.0063,
+   "since": "2026-09-29",
+   "pnl": -0.225,
+   "pnl_pct": -9.95,
+   "reason": "trailing stop"
   },
   {
    "date": "2026-10-08",
    "action": "buy",
    "symbol": "P",
    "side": "long",
-   "qty": 0.0231,
+   "qty": 0.0203,
    "price": 151.9009,
    "pnl": null,
    "reason": "new 20-day high, +57.3% in 20 days"
@@ -3912,7 +3683,7 @@
    "action": "buy",
    "symbol": "PTC",
    "side": "long",
-   "qty": 0.0208,
+   "qty": 0.0182,
    "price": 193.9669,
    "pnl": null,
    "reason": "new 20-day high, +50.5% in 20 days"
@@ -3922,11 +3693,11 @@
    "action": "sell",
    "symbol": "COHU",
    "side": "long",
-   "qty": 0.0512,
+   "qty": 0.0451,
    "price": 66.3868,
    "entry": 73.1466,
    "since": "2026-10-05",
-   "pnl": -0.3461,
+   "pnl": -0.3049,
    "pnl_pct": -9.24,
    "reason": "stop loss (opened below it)"
   },
@@ -3935,7 +3706,7 @@
    "action": "buy",
    "symbol": "XP",
    "side": "long",
-   "qty": 0.1086,
+   "qty": 0.0952,
    "price": 31.6858,
    "pnl": null,
    "reason": "new 20-day high, +66.4% in 20 days"
@@ -3945,11 +3716,11 @@
    "action": "sell",
    "symbol": "P",
    "side": "long",
-   "qty": 0.0231,
+   "qty": 0.0203,
    "price": 134.6676,
    "entry": 151.9009,
    "since": "2026-10-08",
-   "pnl": -0.3981,
+   "pnl": -0.3498,
    "pnl_pct": -11.35,
    "reason": "trailing stop (opened below it)"
   },
@@ -3958,11 +3729,11 @@
    "action": "sell",
    "symbol": "META",
    "side": "long",
-   "qty": 0.0057,
+   "qty": 0.0048,
    "price": 708.8872,
    "entry": 731.7657,
    "since": "2026-09-22",
-   "pnl": -0.1304,
+   "pnl": -0.1098,
    "pnl_pct": -3.13,
    "reason": "trailing stop"
   },
@@ -3971,7 +3742,7 @@
    "action": "buy",
    "symbol": "SG",
    "side": "long",
-   "qty": 0.3666,
+   "qty": 0.3215,
    "price": 10.5853,
    "pnl": null,
    "reason": "new 20-day high, +55.0% in 20 days"
@@ -3981,11 +3752,11 @@
    "action": "sell",
    "symbol": "SG",
    "side": "long",
-   "qty": 0.3666,
+   "qty": 0.3215,
    "price": 9.7218,
    "entry": 10.5853,
    "since": "2026-10-16",
-   "pnl": -0.3165,
+   "pnl": -0.2776,
    "pnl_pct": -8.16,
    "reason": "stop loss"
   },
@@ -3994,7 +3765,7 @@
    "action": "buy",
    "symbol": "CBRL",
    "side": "long",
-   "qty": 0.0548,
+   "qty": 0.0481,
    "price": 69.0345,
    "pnl": null,
    "reason": "new 20-day high, +53.1% in 20 days"
@@ -4004,7 +3775,7 @@
    "action": "buy",
    "symbol": "VFC",
    "side": "long",
-   "qty": 0.2209,
+   "qty": 0.1938,
    "price": 17.1286,
    "pnl": null,
    "reason": "new 20-day high, +31.3% in 20 days"
@@ -4014,11 +3785,11 @@
    "action": "sell",
    "symbol": "XP",
    "side": "long",
-   "qty": 0.1086,
+   "qty": 0.0952,
    "price": 14.5377,
    "entry": 31.6858,
    "since": "2026-10-13",
-   "pnl": -1.8623,
+   "pnl": -1.6325,
    "pnl_pct": -54.12,
    "reason": "stop loss (opened below it)"
   },
@@ -4027,7 +3798,7 @@
    "action": "buy",
    "symbol": "BOX",
    "side": "long",
-   "qty": 0.0459,
+   "qty": 0.0405,
    "price": 42.8314,
    "pnl": null,
    "reason": "new 20-day high, +37.9% in 20 days"
@@ -4037,11 +3808,11 @@
    "action": "sell",
    "symbol": "VFC",
    "side": "long",
-   "qty": 0.2209,
+   "qty": 0.1938,
    "price": 19.6748,
    "entry": 17.1286,
    "since": "2026-10-20",
-   "pnl": 0.5624,
+   "pnl": 0.4934,
    "pnl_pct": 14.86,
    "reason": "profit target"
   },
@@ -4050,7 +3821,7 @@
    "action": "buy",
    "symbol": "REGN",
    "side": "long",
-   "qty": 0.0036,
+   "qty": 0.0031,
    "price": 981.0953,
    "pnl": null,
    "reason": "new 20-day high, +31.8% in 20 days"
@@ -4060,11 +3831,11 @@
    "action": "sell",
    "symbol": "REGN",
    "side": "long",
-   "qty": 0.0036,
+   "qty": 0.0031,
    "price": 922.6737,
    "entry": 981.0953,
    "since": "2026-11-04",
-   "pnl": -0.2103,
+   "pnl": -0.1811,
    "pnl_pct": -5.95,
    "reason": "stop loss"
   },
@@ -4073,11 +3844,11 @@
    "action": "sell",
    "symbol": "PTC",
    "side": "long",
-   "qty": 0.0208,
+   "qty": 0.0182,
    "price": 194.9725,
    "entry": 193.9669,
    "since": "2026-10-09",
-   "pnl": 0.0209,
+   "pnl": 0.0183,
    "pnl_pct": 0.52,
    "reason": "time limit: 20 days"
   },
@@ -4086,11 +3857,11 @@
    "action": "sell",
    "symbol": "CBRL",
    "side": "long",
-   "qty": 0.0548,
+   "qty": 0.0481,
    "price": 65.6655,
    "entry": 69.0345,
    "since": "2026-10-19",
-   "pnl": -0.1846,
+   "pnl": -0.1621,
    "pnl_pct": -4.88,
    "reason": "trailing stop"
   },
@@ -4099,7 +3870,7 @@
    "action": "buy",
    "symbol": "UPBD",
    "side": "long",
-   "qty": 0.1211,
+   "qty": 0.1063,
    "price": 24.5122,
    "pnl": null,
    "reason": "new 20-day high, +58.6% in 20 days"
@@ -4109,11 +3880,11 @@
    "action": "sell",
    "symbol": "BOX",
    "side": "long",
-   "qty": 0.0459,
+   "qty": 0.0405,
    "price": 41.3553,
    "entry": 42.8314,
    "since": "2026-10-27",
-   "pnl": -0.0678,
+   "pnl": -0.0598,
    "pnl_pct": -3.45,
    "reason": "trailing stop"
   },
@@ -4122,7 +3893,7 @@
    "action": "buy",
    "symbol": "FISV",
    "side": "long",
-   "qty": 0.054,
+   "qty": 0.0474,
    "price": 63.1315,
    "pnl": null,
    "reason": "new 20-day high, +37.8% in 20 days"
@@ -4132,7 +3903,7 @@
    "action": "buy",
    "symbol": "VNT",
    "side": "long",
-   "qty": 0.0805,
+   "qty": 0.0706,
    "price": 41.7008,
    "pnl": null,
    "reason": "new 20-day high, +31.0% in 20 days"
@@ -4142,7 +3913,7 @@
    "action": "buy",
    "symbol": "SGRY",
    "side": "long",
-   "qty": 0.1304,
+   "qty": 0.1144,
    "price": 26.7201,
    "pnl": null,
    "reason": "new 20-day high, +85.7% in 20 days"
@@ -4152,80 +3923,57 @@
    "action": "sell",
    "symbol": "FISV",
    "side": "long",
-   "qty": 0.054,
+   "qty": 0.0474,
    "price": 58.4182,
    "entry": 63.1315,
    "since": "2026-11-09",
-   "pnl": -0.2545,
+   "pnl": -0.2234,
    "pnl_pct": -7.47,
    "reason": "stop loss"
   },
   {
    "date": "2026-11-20",
-   "action": "short",
-   "symbol": "XP",
-   "side": "short",
-   "qty": 0.1841,
-   "price": 13.4879,
+   "action": "buy",
+   "symbol": "BRBR",
+   "side": "long",
+   "qty": 0.1275,
+   "price": 15.0775,
    "pnl": null,
-   "reason": "new 20-day low, -53.4% in 20 days"
-  },
-  {
-   "date": "2026-11-27",
-   "action": "cover",
-   "symbol": "XP",
-   "side": "short",
-   "qty": 0.1841,
-   "price": 17.2986,
-   "entry": 13.4879,
-   "since": "2026-11-20",
-   "pnl": -0.7016,
-   "pnl_pct": -28.25,
-   "reason": "stop loss (opened above it)"
+   "reason": "new 20-day high, +55.3% in 20 days"
   },
   {
    "date": "2026-11-30",
    "action": "sell",
    "symbol": "UPBD",
    "side": "long",
-   "qty": 0.1211,
+   "qty": 0.1063,
    "price": 29.098,
    "entry": 24.5122,
    "since": "2026-11-06",
-   "pnl": 0.5553,
+   "pnl": 0.4875,
    "pnl_pct": 18.71,
    "reason": "profit target"
   },
   {
-   "date": "2026-11-30",
+   "date": "2026-12-01",
    "action": "buy",
    "symbol": "XERS",
    "side": "long",
-   "qty": 0.1632,
-   "price": 17.979,
+   "qty": 0.1743,
+   "price": 18.004,
    "pnl": null,
-   "reason": "new 20-day high, +66.8% in 20 days"
-  },
-  {
-   "date": "2026-12-01",
-   "action": "buy",
-   "symbol": "HDB",
-   "side": "long",
-   "qty": 0.1173,
-   "price": 28.7344,
-   "pnl": null,
-   "reason": "new 20-day high, +29.6% in 20 days"
+   "reason": "new 20-day high, +67.7% in 20 days"
   },
   {
    "date": "2026-12-08",
    "action": "sell",
    "symbol": "VNT",
    "side": "long",
-   "qty": 0.0805,
+   "qty": 0.0706,
    "price": 45.5572,
    "entry": 41.7008,
    "since": "2026-11-09",
-   "pnl": 0.3104,
+   "pnl": 0.2723,
    "pnl_pct": 9.25,
    "reason": "time limit: 20 days"
   },
@@ -4234,33 +3982,46 @@
    "action": "sell",
    "symbol": "SGRY",
    "side": "long",
-   "qty": 0.1304,
+   "qty": 0.1144,
    "price": 25.7871,
    "entry": 26.7201,
    "since": "2026-11-10",
-   "pnl": -0.1217,
+   "pnl": -0.1067,
    "pnl_pct": -3.49,
    "reason": "time limit: 20 days"
   },
   {
    "date": "2026-12-09",
    "action": "buy",
-   "symbol": "BRBR",
+   "symbol": "CHTR",
    "side": "long",
-   "qty": 0.1158,
-   "price": 17.7289,
+   "qty": 0.0139,
+   "price": 176.6383,
    "pnl": null,
-   "reason": "new 20-day high, +83.7% in 20 days"
+   "reason": "new 20-day high, +47.2% in 20 days"
   },
   {
    "date": "2026-12-10",
    "action": "buy",
    "symbol": "CRTO",
    "side": "long",
-   "qty": 0.1064,
+   "qty": 0.1018,
    "price": 24.7624,
    "pnl": null,
    "reason": "new 20-day high, +46.0% in 20 days"
+  },
+  {
+   "date": "2026-12-17",
+   "action": "sell",
+   "symbol": "XERS",
+   "side": "long",
+   "qty": 0.1743,
+   "price": 20.5993,
+   "entry": 18.004,
+   "since": "2026-12-01",
+   "pnl": 0.4524,
+   "pnl_pct": 14.42,
+   "reason": "profit target"
   }
  ],
  "history": [
@@ -4271,2174 +4032,2174 @@
   },
   {
    "date": "2025-03-31",
-   "equity": 20.1738,
+   "equity": 20.1854,
    "bench": 20.1343
   },
   {
    "date": "2025-04-01",
-   "equity": 20.1885,
+   "equity": 20.7323,
    "bench": 20.1911
   },
   {
    "date": "2025-04-02",
-   "equity": 20.1286,
+   "equity": 20.8432,
    "bench": 20.3189
   },
   {
    "date": "2025-04-03",
-   "equity": 20.6499,
+   "equity": 20.5069,
    "bench": 19.3176
   },
   {
    "date": "2025-04-04",
-   "equity": 20.0193,
+   "equity": 19.2443,
    "bench": 18.1867
   },
   {
    "date": "2025-04-07",
-   "equity": 20.001,
+   "equity": 19.2443,
    "bench": 18.1543
   },
   {
    "date": "2025-04-08",
-   "equity": 20.4809,
+   "equity": 19.2443,
    "bench": 17.8699
   },
   {
    "date": "2025-04-09",
-   "equity": 19.2316,
+   "equity": 19.267,
    "bench": 19.7466
   },
   {
    "date": "2025-04-10",
-   "equity": 19.9307,
+   "equity": 19.7282,
    "bench": 18.8813
   },
   {
    "date": "2025-04-11",
-   "equity": 19.3271,
+   "equity": 19.904,
    "bench": 19.2182
   },
   {
    "date": "2025-04-14",
-   "equity": 18.7468,
+   "equity": 19.6468,
    "bench": 19.4047
   },
   {
    "date": "2025-04-15",
-   "equity": 18.6054,
+   "equity": 19.623,
    "bench": 19.3503
   },
   {
    "date": "2025-04-16",
-   "equity": 18.873,
+   "equity": 19.5859,
    "bench": 18.9202
   },
   {
    "date": "2025-04-17",
-   "equity": 17.9901,
+   "equity": 17.932,
    "bench": 18.9472
   },
   {
    "date": "2025-04-21",
-   "equity": 17.7294,
+   "equity": 17.5643,
    "bench": 18.4962
   },
   {
    "date": "2025-04-22",
-   "equity": 17.6447,
+   "equity": 17.8968,
    "bench": 18.9774
   },
   {
    "date": "2025-04-23",
-   "equity": 17.364,
+   "equity": 17.8508,
    "bench": 19.2715
   },
   {
    "date": "2025-04-24",
-   "equity": 17.5008,
+   "equity": 17.976,
    "bench": 19.6771
   },
   {
    "date": "2025-04-25",
-   "equity": 17.3933,
+   "equity": 18.0424,
    "bench": 19.8193
   },
   {
    "date": "2025-04-28",
-   "equity": 17.3018,
+   "equity": 17.6981,
    "bench": 19.8269
   },
   {
    "date": "2025-04-29",
-   "equity": 17.1677,
+   "equity": 17.7583,
    "bench": 19.9518
   },
   {
    "date": "2025-04-30",
-   "equity": 17.0733,
+   "equity": 17.5604,
    "bench": 19.9597
   },
   {
    "date": "2025-05-01",
-   "equity": 17.1219,
+   "equity": 17.5205,
    "bench": 20.1011
   },
   {
    "date": "2025-05-02",
-   "equity": 17.1053,
+   "equity": 17.5156,
    "bench": 20.3995
   },
   {
    "date": "2025-05-05",
-   "equity": 17.0505,
+   "equity": 17.6062,
    "bench": 20.2825
   },
   {
    "date": "2025-05-06",
-   "equity": 17.1608,
+   "equity": 17.6658,
    "bench": 20.113
   },
   {
    "date": "2025-05-07",
-   "equity": 17.1646,
+   "equity": 17.8382,
    "bench": 20.1976
   },
   {
    "date": "2025-05-08",
-   "equity": 16.9955,
+   "equity": 17.6962,
    "bench": 20.3383
   },
   {
    "date": "2025-05-09",
-   "equity": 16.9649,
+   "equity": 18.6242,
    "bench": 20.3124
   },
   {
    "date": "2025-05-12",
-   "equity": 16.5738,
+   "equity": 18.6776,
    "bench": 20.9837
   },
   {
    "date": "2025-05-13",
-   "equity": 17.0885,
+   "equity": 18.5811,
    "bench": 21.1223
   },
   {
    "date": "2025-05-14",
-   "equity": 17.1136,
+   "equity": 18.6592,
    "bench": 21.1493
   },
   {
    "date": "2025-05-15",
-   "equity": 17.1177,
+   "equity": 18.6645,
    "bench": 21.2526
   },
   {
    "date": "2025-05-16",
-   "equity": 17.4622,
+   "equity": 19.03,
    "bench": 21.3872
   },
   {
    "date": "2025-05-19",
-   "equity": 17.6067,
+   "equity": 19.187,
    "bench": 21.4106
   },
   {
    "date": "2025-05-20",
-   "equity": 17.8419,
+   "equity": 19.4464,
    "bench": 21.3386
   },
   {
    "date": "2025-05-21",
-   "equity": 17.626,
+   "equity": 19.2121,
    "bench": 20.979
   },
   {
    "date": "2025-05-22",
-   "equity": 17.7872,
+   "equity": 19.3892,
    "bench": 20.9873
   },
   {
    "date": "2025-05-23",
-   "equity": 17.9541,
+   "equity": 19.5705,
    "bench": 20.844
   },
   {
    "date": "2025-05-27",
-   "equity": 18.4304,
+   "equity": 20.0922,
    "bench": 21.2774
   },
   {
    "date": "2025-05-28",
-   "equity": 18.233,
+   "equity": 19.8767,
    "bench": 21.1543
   },
   {
    "date": "2025-05-29",
-   "equity": 18.2079,
+   "equity": 19.8504,
    "bench": 21.2378
   },
   {
    "date": "2025-05-30",
-   "equity": 18.194,
+   "equity": 19.8347,
    "bench": 21.2141
   },
   {
    "date": "2025-06-02",
-   "equity": 18.6377,
+   "equity": 20.3175,
    "bench": 21.3335
   },
   {
    "date": "2025-06-03",
-   "equity": 19.1867,
+   "equity": 20.9153,
    "bench": 21.4552
   },
   {
    "date": "2025-06-04",
-   "equity": 19.0361,
+   "equity": 20.7525,
    "bench": 21.4494
   },
   {
    "date": "2025-06-05",
-   "equity": 19.2104,
+   "equity": 20.943,
    "bench": 21.3458
   },
   {
    "date": "2025-06-06",
-   "equity": 19.4838,
+   "equity": 21.2411,
    "bench": 21.565
   },
   {
    "date": "2025-06-09",
-   "equity": 19.4844,
+   "equity": 21.242,
    "bench": 21.5844
   },
   {
    "date": "2025-06-10",
-   "equity": 19.1858,
+   "equity": 20.9188,
    "bench": 21.7068
   },
   {
    "date": "2025-06-11",
-   "equity": 19.5372,
+   "equity": 21.3041,
    "bench": 21.6449
   },
   {
    "date": "2025-06-12",
-   "equity": 19.7938,
+   "equity": 21.4704,
    "bench": 21.7309
   },
   {
    "date": "2025-06-13",
-   "equity": 19.6318,
+   "equity": 21.5346,
    "bench": 21.488
   },
   {
    "date": "2025-06-16",
-   "equity": 19.9356,
+   "equity": 21.8654,
    "bench": 21.6924
   },
   {
    "date": "2025-06-17",
-   "equity": 19.7038,
+   "equity": 21.6146,
    "bench": 21.507
   },
   {
    "date": "2025-06-18",
-   "equity": 19.784,
+   "equity": 21.7001,
    "bench": 21.5038
   },
   {
    "date": "2025-06-20",
-   "equity": 19.3984,
+   "equity": 21.2779,
    "bench": 21.3901
   },
   {
    "date": "2025-06-23",
-   "equity": 19.9808,
+   "equity": 21.9138,
    "bench": 21.6013
   },
   {
    "date": "2025-06-24",
-   "equity": 20.1739,
+   "equity": 22.1277,
    "bench": 21.84
   },
   {
    "date": "2025-06-25",
-   "equity": 19.8537,
+   "equity": 21.7745,
    "bench": 21.8522
   },
   {
    "date": "2025-06-26",
-   "equity": 19.8635,
+   "equity": 21.7756,
    "bench": 22.0232
   },
   {
    "date": "2025-06-27",
-   "equity": 18.9249,
+   "equity": 20.7554,
    "bench": 22.1326
   },
   {
    "date": "2025-06-30",
-   "equity": 19.0016,
+   "equity": 20.8358,
    "bench": 22.2384
   },
   {
    "date": "2025-07-01",
-   "equity": 18.3967,
+   "equity": 20.1711,
    "bench": 22.2312
   },
   {
    "date": "2025-07-02",
-   "equity": 18.833,
+   "equity": 20.6438,
    "bench": 22.332
   },
   {
    "date": "2025-07-03",
-   "equity": 18.7591,
+   "equity": 20.5637,
    "bench": 22.508
   },
   {
    "date": "2025-07-07",
-   "equity": 18.9293,
+   "equity": 20.7772,
    "bench": 22.3403
   },
   {
    "date": "2025-07-08",
-   "equity": 18.6537,
+   "equity": 20.8818,
    "bench": 22.328
   },
   {
    "date": "2025-07-09",
-   "equity": 18.45,
+   "equity": 20.6451,
    "bench": 22.4619
   },
   {
    "date": "2025-07-10",
-   "equity": 18.713,
+   "equity": 20.6025,
    "bench": 22.5253
   },
   {
    "date": "2025-07-11",
-   "equity": 18.66,
+   "equity": 20.3476,
    "bench": 22.4461
   },
   {
    "date": "2025-07-14",
-   "equity": 18.6259,
+   "equity": 20.4641,
    "bench": 22.4889
   },
   {
    "date": "2025-07-15",
-   "equity": 18.6425,
+   "equity": 20.4763,
    "bench": 22.3928
   },
   {
    "date": "2025-07-16",
-   "equity": 18.4303,
+   "equity": 20.4527,
    "bench": 22.4677
   },
   {
    "date": "2025-07-17",
-   "equity": 18.5555,
+   "equity": 20.7173,
    "bench": 22.6052
   },
   {
    "date": "2025-07-18",
-   "equity": 17.6894,
+   "equity": 19.837,
    "bench": 22.5886
   },
   {
    "date": "2025-07-21",
-   "equity": 16.8675,
+   "equity": 19.1151,
    "bench": 22.6315
   },
   {
    "date": "2025-07-22",
-   "equity": 16.4929,
+   "equity": 19.0029,
    "bench": 22.6347
   },
   {
    "date": "2025-07-23",
-   "equity": 16.2228,
+   "equity": 18.6723,
    "bench": 22.8273
   },
   {
    "date": "2025-07-24",
-   "equity": 16.2212,
+   "equity": 18.6593,
    "bench": 22.8348
   },
   {
    "date": "2025-07-25",
-   "equity": 16.3468,
+   "equity": 18.8179,
    "bench": 22.9313
   },
   {
    "date": "2025-07-28",
-   "equity": 16.1841,
+   "equity": 18.6256,
    "bench": 22.9255
   },
   {
    "date": "2025-07-29",
-   "equity": 15.8289,
+   "equity": 18.2024,
    "bench": 22.8651
   },
   {
    "date": "2025-07-30",
-   "equity": 15.7386,
+   "equity": 18.0339,
    "bench": 22.8363
   },
   {
    "date": "2025-07-31",
-   "equity": 15.774,
+   "equity": 17.9498,
    "bench": 22.7506
   },
   {
    "date": "2025-08-01",
-   "equity": 14.8909,
+   "equity": 17.3332,
    "bench": 22.3777
   },
   {
    "date": "2025-08-04",
-   "equity": 15.1839,
+   "equity": 17.5503,
    "bench": 22.7178
   },
   {
    "date": "2025-08-05",
-   "equity": 15.1294,
+   "equity": 17.353,
    "bench": 22.6027
   },
   {
    "date": "2025-08-06",
-   "equity": 15.1517,
+   "equity": 17.2404,
    "bench": 22.7758
   },
   {
    "date": "2025-08-07",
-   "equity": 14.9595,
+   "equity": 16.8894,
    "bench": 22.7567
   },
   {
    "date": "2025-08-08",
-   "equity": 14.9588,
+   "equity": 16.7329,
    "bench": 22.9342
   },
   {
    "date": "2025-08-11",
-   "equity": 14.7766,
+   "equity": 16.4079,
    "bench": 22.8888
   },
   {
    "date": "2025-08-12",
-   "equity": 14.9611,
+   "equity": 16.7725,
    "bench": 23.1325
   },
   {
    "date": "2025-08-13",
-   "equity": 15.0681,
+   "equity": 16.9383,
    "bench": 23.2117
   },
   {
    "date": "2025-08-14",
-   "equity": 15.0862,
+   "equity": 17.033,
    "bench": 23.2138
   },
   {
    "date": "2025-08-15",
-   "equity": 15.1138,
+   "equity": 17.1428,
    "bench": 23.1595
   },
   {
    "date": "2025-08-18",
-   "equity": 15.0627,
+   "equity": 17.0188,
    "bench": 23.1544
   },
   {
    "date": "2025-08-19",
-   "equity": 14.4024,
+   "equity": 16.4015,
    "bench": 23.0288
   },
   {
    "date": "2025-08-20",
-   "equity": 14.5041,
+   "equity": 16.3104,
    "bench": 22.9676
   },
   {
    "date": "2025-08-21",
-   "equity": 14.6492,
+   "equity": 16.3476,
    "bench": 22.8755
   },
   {
    "date": "2025-08-22",
-   "equity": 14.9261,
+   "equity": 16.4382,
    "bench": 23.2268
   },
   {
    "date": "2025-08-25",
-   "equity": 14.7581,
+   "equity": 16.1767,
    "bench": 23.1246
   },
   {
    "date": "2025-08-26",
-   "equity": 14.8519,
+   "equity": 16.2056,
    "bench": 23.2214
   },
   {
    "date": "2025-08-27",
-   "equity": 14.7084,
+   "equity": 16.0233,
    "bench": 23.2743
   },
   {
    "date": "2025-08-28",
-   "equity": 14.6586,
+   "equity": 15.9536,
    "bench": 23.3567
   },
   {
    "date": "2025-08-29",
-   "equity": 14.5949,
+   "equity": 15.8774,
    "bench": 23.2174
   },
   {
    "date": "2025-09-02",
-   "equity": 14.5834,
+   "equity": 15.7782,
    "bench": 23.0454
   },
   {
    "date": "2025-09-03",
-   "equity": 14.677,
+   "equity": 15.6555,
    "bench": 23.1703
   },
   {
    "date": "2025-09-04",
-   "equity": 14.9381,
+   "equity": 15.805,
    "bench": 23.3639
   },
   {
    "date": "2025-09-05",
-   "equity": 15.0566,
+   "equity": 15.9003,
    "bench": 23.2963
   },
   {
    "date": "2025-09-08",
-   "equity": 15.1705,
+   "equity": 15.8344,
    "bench": 23.3535
   },
   {
    "date": "2025-09-09",
-   "equity": 14.8344,
+   "equity": 15.4809,
    "bench": 23.4075
   },
   {
    "date": "2025-09-10",
-   "equity": 14.6719,
+   "equity": 15.3913,
    "bench": 23.4751
   },
   {
    "date": "2025-09-11",
-   "equity": 14.3135,
+   "equity": 15.1936,
    "bench": 23.6702
   },
   {
    "date": "2025-09-12",
-   "equity": 14.3246,
+   "equity": 15.0738,
    "bench": 23.6623
   },
   {
    "date": "2025-09-15",
-   "equity": 14.495,
+   "equity": 15.2528,
    "bench": 23.7883
   },
   {
    "date": "2025-09-16",
-   "equity": 14.6119,
+   "equity": 15.3635,
    "bench": 23.7555
   },
   {
    "date": "2025-09-17",
-   "equity": 14.5763,
+   "equity": 15.3426,
    "bench": 23.726
   },
   {
    "date": "2025-09-18",
-   "equity": 15.0592,
+   "equity": 15.8222,
    "bench": 23.8369
   },
   {
    "date": "2025-09-19",
-   "equity": 15.3087,
+   "equity": 15.847,
    "bench": 23.8887
   },
   {
    "date": "2025-09-22",
-   "equity": 15.5856,
+   "equity": 15.8687,
    "bench": 24.0017
   },
   {
    "date": "2025-09-23",
-   "equity": 15.6588,
+   "equity": 15.8823,
    "bench": 23.8711
   },
   {
    "date": "2025-09-24",
-   "equity": 15.552,
+   "equity": 15.8463,
    "bench": 23.7951
   },
   {
    "date": "2025-09-25",
-   "equity": 15.2971,
+   "equity": 15.9635,
    "bench": 23.6853
   },
   {
    "date": "2025-09-26",
-   "equity": 15.2572,
+   "equity": 16.1909,
    "bench": 23.821
   },
   {
    "date": "2025-09-29",
-   "equity": 15.5003,
+   "equity": 16.4677,
    "bench": 23.888
   },
   {
    "date": "2025-09-30",
-   "equity": 15.4187,
+   "equity": 16.4499,
    "bench": 23.978
   },
   {
    "date": "2025-10-01",
-   "equity": 15.6971,
+   "equity": 16.6992,
    "bench": 24.0597
   },
   {
    "date": "2025-10-02",
-   "equity": 16.2295,
+   "equity": 16.7619,
    "bench": 24.0874
   },
   {
    "date": "2025-10-03",
-   "equity": 16.393,
+   "equity": 16.5154,
    "bench": 24.087
   },
   {
    "date": "2025-10-06",
-   "equity": 16.194,
+   "equity": 16.4835,
    "bench": 24.1734
   },
   {
    "date": "2025-10-07",
-   "equity": 16.3083,
+   "equity": 16.6857,
    "bench": 24.0838
   },
   {
    "date": "2025-10-08",
-   "equity": 16.5677,
+   "equity": 17.0603,
    "bench": 24.2274
   },
   {
    "date": "2025-10-09",
-   "equity": 16.8295,
+   "equity": 17.5352,
    "bench": 24.1572
   },
   {
    "date": "2025-10-10",
-   "equity": 16.1251,
+   "equity": 17.1273,
    "bench": 23.5043
   },
   {
    "date": "2025-10-13",
-   "equity": 16.5915,
+   "equity": 17.6635,
    "bench": 23.865
   },
   {
    "date": "2025-10-14",
-   "equity": 16.244,
+   "equity": 17.7968,
    "bench": 23.8358
   },
   {
    "date": "2025-10-15",
-   "equity": 16.288,
+   "equity": 17.3658,
    "bench": 23.9416
   },
   {
    "date": "2025-10-16",
-   "equity": 15.5481,
+   "equity": 16.9229,
    "bench": 23.7786
   },
   {
    "date": "2025-10-17",
-   "equity": 14.6728,
+   "equity": 16.2188,
    "bench": 23.9135
   },
   {
    "date": "2025-10-20",
-   "equity": 14.6755,
+   "equity": 16.3243,
    "bench": 24.1623
   },
   {
    "date": "2025-10-21",
-   "equity": 14.0082,
+   "equity": 15.7773,
    "bench": 24.1619
   },
   {
    "date": "2025-10-22",
-   "equity": 13.763,
+   "equity": 15.472,
    "bench": 24.0363
   },
   {
    "date": "2025-10-23",
-   "equity": 13.7137,
+   "equity": 15.6183,
    "bench": 24.1788
   },
   {
    "date": "2025-10-24",
-   "equity": 13.7628,
+   "equity": 15.6666,
    "bench": 24.3764
   },
   {
    "date": "2025-10-27",
-   "equity": 13.9676,
+   "equity": 15.7457,
    "bench": 24.664
   },
   {
    "date": "2025-10-28",
-   "equity": 13.7288,
+   "equity": 15.5259,
    "bench": 24.7295
   },
   {
    "date": "2025-10-29",
-   "equity": 13.4925,
+   "equity": 15.2645,
    "bench": 24.7414
   },
   {
    "date": "2025-10-30",
-   "equity": 13.5644,
+   "equity": 15.3142,
    "bench": 24.4693
   },
   {
    "date": "2025-10-31",
-   "equity": 13.7038,
+   "equity": 15.3999,
    "bench": 24.5495
   },
   {
    "date": "2025-11-03",
-   "equity": 13.8325,
+   "equity": 15.6287,
    "bench": 24.5956
   },
   {
    "date": "2025-11-04",
-   "equity": 13.545,
+   "equity": 15.1918,
    "bench": 24.3041
   },
   {
    "date": "2025-11-05",
-   "equity": 13.7502,
+   "equity": 15.3337,
    "bench": 24.3883
   },
   {
    "date": "2025-11-06",
-   "equity": 13.5536,
+   "equity": 15.0995,
    "bench": 24.1266
   },
   {
    "date": "2025-11-07",
-   "equity": 13.2292,
+   "equity": 14.7761,
    "bench": 24.1504
   },
   {
    "date": "2025-11-10",
-   "equity": 13.4508,
+   "equity": 15.0506,
    "bench": 24.5272
   },
   {
    "date": "2025-11-11",
-   "equity": 13.5955,
+   "equity": 15.0901,
    "bench": 24.5834
   },
   {
    "date": "2025-11-12",
-   "equity": 13.6178,
+   "equity": 15.1252,
    "bench": 24.5971
   },
   {
    "date": "2025-11-13",
-   "equity": 13.4433,
+   "equity": 14.8204,
    "bench": 24.1889
   },
   {
    "date": "2025-11-14",
-   "equity": 13.6301,
+   "equity": 14.8593,
    "bench": 24.1849
   },
   {
    "date": "2025-11-17",
-   "equity": 13.6355,
+   "equity": 14.937,
    "bench": 23.9596
   },
   {
    "date": "2025-11-18",
-   "equity": 13.5044,
+   "equity": 14.7756,
    "bench": 23.7584
   },
   {
    "date": "2025-11-19",
-   "equity": 13.5311,
+   "equity": 14.8933,
    "bench": 23.8502
   },
   {
    "date": "2025-11-20",
-   "equity": 13.641,
+   "equity": 14.8133,
    "bench": 23.4867
   },
   {
    "date": "2025-11-21",
-   "equity": 13.8539,
+   "equity": 15.2911,
    "bench": 23.7206
   },
   {
    "date": "2025-11-24",
-   "equity": 13.977,
+   "equity": 15.5653,
    "bench": 24.0698
   },
   {
    "date": "2025-11-25",
-   "equity": 14.129,
+   "equity": 15.7296,
    "bench": 24.2962
   },
   {
    "date": "2025-11-26",
-   "equity": 14.077,
+   "equity": 15.762,
    "bench": 24.4639
   },
   {
    "date": "2025-11-28",
-   "equity": 13.9504,
+   "equity": 15.7986,
    "bench": 24.5974
   },
   {
    "date": "2025-12-01",
-   "equity": 13.7937,
+   "equity": 15.563,
    "bench": 24.4851
   },
   {
    "date": "2025-12-02",
-   "equity": 13.6703,
+   "equity": 15.4385,
    "bench": 24.5305
   },
   {
    "date": "2025-12-03",
-   "equity": 13.6087,
+   "equity": 15.451,
    "bench": 24.6154
   },
   {
    "date": "2025-12-04",
-   "equity": 13.6933,
+   "equity": 15.8302,
    "bench": 24.6334
   },
   {
    "date": "2025-12-05",
-   "equity": 13.797,
+   "equity": 15.9382,
    "bench": 24.6802
   },
   {
    "date": "2025-12-08",
-   "equity": 13.6054,
+   "equity": 15.8886,
    "bench": 24.6061
   },
   {
    "date": "2025-12-09",
-   "equity": 13.69,
+   "equity": 16.2394,
    "bench": 24.5848
   },
   {
    "date": "2025-12-10",
-   "equity": 13.8309,
+   "equity": 16.4397,
    "bench": 24.7479
   },
   {
    "date": "2025-12-11",
-   "equity": 13.6938,
+   "equity": 16.3985,
    "bench": 24.8055
   },
   {
    "date": "2025-12-12",
-   "equity": 13.8149,
+   "equity": 16.3213,
    "bench": 24.5387
   },
   {
    "date": "2025-12-15",
-   "equity": 13.8113,
+   "equity": 16.4256,
    "bench": 24.5017
   },
   {
    "date": "2025-12-16",
-   "equity": 13.8598,
+   "equity": 16.2425,
    "bench": 24.4347
   },
   {
    "date": "2025-12-17",
-   "equity": 13.7434,
+   "equity": 16.1115,
    "bench": 24.1659
   },
   {
    "date": "2025-12-18",
-   "equity": 13.7145,
+   "equity": 16.107,
    "bench": 24.3483
   },
   {
    "date": "2025-12-19",
-   "equity": 13.6845,
+   "equity": 16.1017,
    "bench": 24.4966
   },
   {
    "date": "2025-12-22",
-   "equity": 13.8248,
+   "equity": 16.2792,
    "bench": 24.6492
   },
   {
    "date": "2025-12-23",
-   "equity": 13.9183,
+   "equity": 16.4345,
    "bench": 24.7619
   },
   {
    "date": "2025-12-24",
-   "equity": 13.7652,
+   "equity": 16.2372,
    "bench": 24.849
   },
   {
    "date": "2025-12-26",
-   "equity": 13.7662,
+   "equity": 16.2704,
    "bench": 24.8465
   },
   {
    "date": "2025-12-29",
-   "equity": 13.6714,
+   "equity": 16.1799,
    "bench": 24.7579
   },
   {
    "date": "2025-12-30",
-   "equity": 13.4979,
+   "equity": 15.9274,
    "bench": 24.7277
   },
   {
    "date": "2025-12-31",
-   "equity": 13.3553,
+   "equity": 15.7545,
    "bench": 24.5445
   },
   {
    "date": "2026-01-02",
-   "equity": 13.2396,
+   "equity": 15.7087,
    "bench": 24.5895
   },
   {
    "date": "2026-01-05",
-   "equity": 13.2986,
+   "equity": 15.6284,
    "bench": 24.7533
   },
   {
    "date": "2026-01-06",
-   "equity": 13.5482,
+   "equity": 15.964,
    "bench": 24.9005
   },
   {
    "date": "2026-01-07",
-   "equity": 13.5838,
+   "equity": 15.7253,
    "bench": 24.8202
   },
   {
    "date": "2026-01-08",
-   "equity": 13.8617,
+   "equity": 15.9515,
    "bench": 24.8177
   },
   {
    "date": "2026-01-09",
-   "equity": 13.6834,
+   "equity": 15.6743,
    "bench": 24.9818
   },
   {
    "date": "2026-01-12",
-   "equity": 13.2473,
+   "equity": 14.9608,
    "bench": 25.0211
   },
   {
    "date": "2026-01-13",
-   "equity": 13.0809,
+   "equity": 14.8375,
    "bench": 24.971
   },
   {
    "date": "2026-01-14",
-   "equity": 13.1983,
+   "equity": 14.9583,
    "bench": 24.8483
   },
   {
    "date": "2026-01-15",
-   "equity": 13.2861,
+   "equity": 15.0581,
    "bench": 24.916
   },
   {
    "date": "2026-01-16",
-   "equity": 13.2962,
+   "equity": 15.0776,
    "bench": 24.8951
   },
   {
    "date": "2026-01-20",
-   "equity": 13.1207,
+   "equity": 14.7759,
    "bench": 24.3883
   },
   {
    "date": "2026-01-21",
-   "equity": 13.3846,
+   "equity": 14.8913,
    "bench": 24.6698
   },
   {
    "date": "2026-01-22",
-   "equity": 13.9635,
+   "equity": 15.1293,
    "bench": 24.7986
   },
   {
    "date": "2026-01-23",
-   "equity": 13.7232,
+   "equity": 15.0326,
    "bench": 24.8076
   },
   {
    "date": "2026-01-26",
-   "equity": 13.7371,
+   "equity": 15.0123,
    "bench": 24.9336
   },
   {
    "date": "2026-01-27",
-   "equity": 13.9952,
+   "equity": 15.3688,
    "bench": 25.0329
   },
   {
    "date": "2026-01-28",
-   "equity": 14.1241,
+   "equity": 15.3233,
    "bench": 25.0304
   },
   {
    "date": "2026-01-29",
-   "equity": 14.1413,
+   "equity": 15.2491,
    "bench": 24.9807
   },
   {
    "date": "2026-01-30",
-   "equity": 14.3299,
+   "equity": 14.8816,
    "bench": 24.9062
   },
   {
    "date": "2026-02-02",
-   "equity": 14.4971,
+   "equity": 15.1195,
    "bench": 25.0301
   },
   {
    "date": "2026-02-03",
-   "equity": 14.5284,
+   "equity": 15.3178,
    "bench": 24.8184
   },
   {
    "date": "2026-02-04",
-   "equity": 14.5972,
+   "equity": 14.8631,
    "bench": 24.6982
   },
   {
    "date": "2026-02-05",
-   "equity": 14.7307,
+   "equity": 15.0293,
    "bench": 24.3897
   },
   {
    "date": "2026-02-06",
-   "equity": 14.7538,
+   "equity": 15.0974,
    "bench": 24.8576
   },
   {
    "date": "2026-02-09",
-   "equity": 14.6765,
+   "equity": 14.9375,
    "bench": 24.9775
   },
   {
    "date": "2026-02-10",
-   "equity": 14.612,
+   "equity": 14.9529,
    "bench": 24.9116
   },
   {
    "date": "2026-02-11",
-   "equity": 14.547,
+   "equity": 15.0248,
    "bench": 24.9059
   },
   {
    "date": "2026-02-12",
-   "equity": 14.5935,
+   "equity": 15.2509,
    "bench": 24.5211
   },
   {
    "date": "2026-02-13",
-   "equity": 14.6006,
+   "equity": 15.4741,
    "bench": 24.5384
   },
   {
    "date": "2026-02-17",
-   "equity": 14.6089,
+   "equity": 15.1443,
    "bench": 24.578
   },
   {
    "date": "2026-02-18",
-   "equity": 14.5855,
+   "equity": 15.1013,
    "bench": 24.7018
   },
   {
    "date": "2026-02-19",
-   "equity": 14.6404,
+   "equity": 14.9309,
    "bench": 24.6366
   },
   {
    "date": "2026-02-20",
-   "equity": 14.6355,
+   "equity": 14.7593,
    "bench": 24.8148
   },
   {
    "date": "2026-02-23",
-   "equity": 14.6652,
+   "equity": 15.0108,
    "bench": 24.5614
   },
   {
    "date": "2026-02-24",
-   "equity": 14.9485,
+   "equity": 15.172,
    "bench": 24.7399
   },
   {
    "date": "2026-02-25",
-   "equity": 14.7745,
+   "equity": 15.1595,
    "bench": 24.9487
   },
   {
    "date": "2026-02-26",
-   "equity": 14.66,
+   "equity": 15.2193,
    "bench": 24.8101
   },
   {
    "date": "2026-02-27",
-   "equity": 14.8466,
+   "equity": 15.0339,
    "bench": 24.691
   },
   {
    "date": "2026-03-02",
-   "equity": 15.176,
+   "equity": 15.0691,
    "bench": 24.705
   },
   {
    "date": "2026-03-03",
-   "equity": 14.6936,
+   "equity": 14.8345,
    "bench": 24.4873
   },
   {
    "date": "2026-03-04",
-   "equity": 14.8947,
+   "equity": 15.1137,
    "bench": 24.66
   },
   {
    "date": "2026-03-05",
-   "equity": 14.7903,
+   "equity": 14.9125,
    "bench": 24.5225
   },
   {
    "date": "2026-03-06",
-   "equity": 14.7235,
+   "equity": 14.9154,
    "bench": 24.2011
   },
   {
    "date": "2026-03-09",
-   "equity": 14.8019,
+   "equity": 14.9893,
    "bench": 24.4131
   },
   {
    "date": "2026-03-10",
-   "equity": 14.8815,
+   "equity": 15.0716,
    "bench": 24.3739
   },
   {
    "date": "2026-03-11",
-   "equity": 14.8281,
+   "equity": 15.0127,
    "bench": 24.3433
   },
   {
    "date": "2026-03-12",
-   "equity": 14.5348,
+   "equity": 14.7175,
    "bench": 23.9737
   },
   {
    "date": "2026-03-13",
-   "equity": 14.3428,
+   "equity": 14.4995,
    "bench": 23.838
   },
   {
    "date": "2026-03-16",
-   "equity": 14.2929,
+   "equity": 14.4076,
    "bench": 24.0806
   },
   {
    "date": "2026-03-17",
-   "equity": 14.4927,
+   "equity": 14.7069,
    "bench": 24.1439
   },
   {
    "date": "2026-03-18",
-   "equity": 14.3101,
+   "equity": 14.5071,
    "bench": 23.807
   },
   {
    "date": "2026-03-19",
-   "equity": 14.4481,
+   "equity": 14.5935,
    "bench": 23.7483
   },
   {
    "date": "2026-03-20",
-   "equity": 14.2896,
+   "equity": 14.5759,
    "bench": 23.3441
   },
   {
    "date": "2026-03-23",
-   "equity": 14.5791,
+   "equity": 14.329,
    "bench": 23.5892
   },
   {
    "date": "2026-03-24",
-   "equity": 14.2364,
+   "equity": 14.4474,
    "bench": 23.5101
   },
   {
    "date": "2026-03-25",
-   "equity": 14.2393,
+   "equity": 14.6084,
    "bench": 23.6411
   },
   {
    "date": "2026-03-26",
-   "equity": 14.1789,
+   "equity": 14.5433,
    "bench": 23.2189
   },
   {
    "date": "2026-03-27",
-   "equity": 13.7444,
+   "equity": 14.436,
    "bench": 22.8229
   },
   {
    "date": "2026-03-30",
-   "equity": 13.5757,
+   "equity": 14.6693,
    "bench": 22.7466
   },
   {
    "date": "2026-03-31",
-   "equity": 13.3538,
+   "equity": 14.4397,
    "bench": 23.4078
   },
   {
    "date": "2026-04-01",
-   "equity": 13.2484,
+   "equity": 14.2863,
    "bench": 23.5842
   },
   {
    "date": "2026-04-02",
-   "equity": 13.6073,
+   "equity": 14.5991,
    "bench": 23.6054
   },
   {
    "date": "2026-04-06",
-   "equity": 13.6323,
+   "equity": 14.4174,
    "bench": 23.717
   },
   {
    "date": "2026-04-07",
-   "equity": 13.6276,
+   "equity": 14.3587,
    "bench": 23.7275
   },
   {
    "date": "2026-04-08",
-   "equity": 13.7416,
+   "equity": 13.8638,
    "bench": 24.3318
   },
   {
    "date": "2026-04-09",
-   "equity": 13.9289,
+   "equity": 14.2007,
    "bench": 24.4722
   },
   {
    "date": "2026-04-10",
-   "equity": 13.6373,
+   "equity": 14.1474,
    "bench": 24.456
   },
   {
    "date": "2026-04-13",
-   "equity": 13.932,
+   "equity": 14.6494,
    "bench": 24.695
   },
   {
    "date": "2026-04-14",
-   "equity": 14.6299,
+   "equity": 14.9453,
    "bench": 24.9959
   },
   {
    "date": "2026-04-15",
-   "equity": 14.8476,
+   "equity": 15.0582,
    "bench": 25.1931
   },
   {
    "date": "2026-04-16",
-   "equity": 14.9643,
+   "equity": 14.9843,
    "bench": 25.255
   },
   {
    "date": "2026-04-17",
-   "equity": 15.1096,
+   "equity": 14.9693,
    "bench": 25.5602
   },
   {
    "date": "2026-04-20",
-   "equity": 15.0966,
+   "equity": 14.8528,
    "bench": 25.5091
   },
   {
    "date": "2026-04-21",
-   "equity": 15.2655,
+   "equity": 14.8874,
    "bench": 25.3421
   },
   {
    "date": "2026-04-22",
-   "equity": 15.1404,
+   "equity": 14.6278,
    "bench": 25.5987
   },
   {
    "date": "2026-04-23",
-   "equity": 14.8837,
+   "equity": 14.4943,
    "bench": 25.4994
   },
   {
    "date": "2026-04-24",
-   "equity": 16.4304,
+   "equity": 14.4638,
    "bench": 25.697
   },
   {
    "date": "2026-04-27",
-   "equity": 16.8565,
+   "equity": 13.9545,
    "bench": 25.7413
   },
   {
    "date": "2026-04-28",
-   "equity": 16.4937,
+   "equity": 13.8252,
    "bench": 25.616
   },
   {
    "date": "2026-04-29",
-   "equity": 17.3057,
+   "equity": 14.5853,
    "bench": 25.6121
   },
   {
    "date": "2026-04-30",
-   "equity": 17.5593,
+   "equity": 14.7992,
    "bench": 25.8669
   },
   {
    "date": "2026-05-01",
-   "equity": 17.8985,
+   "equity": 15.0286,
    "bench": 25.9385
   },
   {
    "date": "2026-05-04",
-   "equity": 17.8967,
+   "equity": 15.0113,
    "bench": 25.8435
   },
   {
    "date": "2026-05-05",
-   "equity": 18.2682,
+   "equity": 15.3771,
    "bench": 26.0508
   },
   {
    "date": "2026-05-06",
-   "equity": 18.6388,
+   "equity": 15.1357,
    "bench": 26.4129
   },
   {
    "date": "2026-05-07",
-   "equity": 18.2468,
+   "equity": 14.8494,
    "bench": 26.3319
   },
   {
    "date": "2026-05-08",
-   "equity": 18.57,
+   "equity": 15.1227,
    "bench": 26.5493
   },
   {
    "date": "2026-05-11",
-   "equity": 18.821,
+   "equity": 15.3419,
    "bench": 26.6098
   },
   {
    "date": "2026-05-12",
-   "equity": 18.5978,
+   "equity": 15.1438,
    "bench": 26.5695
   },
   {
    "date": "2026-05-13",
-   "equity": 19.0416,
+   "equity": 15.5625,
    "bench": 26.7181
   },
   {
    "date": "2026-05-14",
-   "equity": 19.35,
+   "equity": 15.8065,
    "bench": 26.9291
   },
   {
    "date": "2026-05-15",
-   "equity": 19.259,
+   "equity": 15.7541,
    "bench": 26.6051
   },
   {
    "date": "2026-05-18",
-   "equity": 19.0402,
+   "equity": 15.5862,
    "bench": 26.5864
   },
   {
    "date": "2026-05-19",
-   "equity": 18.7277,
+   "equity": 15.3305,
    "bench": 26.4093
   },
   {
    "date": "2026-05-20",
-   "equity": 19.1054,
+   "equity": 15.6433,
    "bench": 26.68
   },
   {
    "date": "2026-05-21",
-   "equity": 19.2289,
+   "equity": 15.7403,
    "bench": 26.7329
   },
   {
    "date": "2026-05-22",
-   "equity": 19.551,
+   "equity": 16.0044,
    "bench": 26.838
   },
   {
    "date": "2026-05-26",
-   "equity": 19.8935,
+   "equity": 16.2825,
    "bench": 27.0162
   },
   {
    "date": "2026-05-27",
-   "equity": 19.9345,
+   "equity": 16.3132,
    "bench": 27.0115
   },
   {
    "date": "2026-05-28",
-   "equity": 19.9498,
+   "equity": 16.3233,
    "bench": 27.1605
   },
   {
    "date": "2026-05-29",
-   "equity": 19.7002,
+   "equity": 16.1162,
    "bench": 27.2282
   },
   {
    "date": "2026-06-01",
-   "equity": 19.6207,
+   "equity": 16.0573,
    "bench": 27.3023
   },
   {
    "date": "2026-06-02",
-   "equity": 19.6298,
+   "equity": 16.3956,
    "bench": 27.3394
   },
   {
    "date": "2026-06-03",
-   "equity": 19.6227,
+   "equity": 16.4578,
    "bench": 27.1475
   },
   {
    "date": "2026-06-04",
-   "equity": 19.8842,
+   "equity": 16.5692,
    "bench": 27.2501
   },
   {
    "date": "2026-06-05",
-   "equity": 18.9845,
+   "equity": 15.8536,
    "bench": 26.5468
   },
   {
    "date": "2026-06-08",
-   "equity": 19.0571,
+   "equity": 16.0206,
    "bench": 26.6069
   },
   {
    "date": "2026-06-09",
-   "equity": 18.512,
+   "equity": 15.5327,
    "bench": 26.5288
   },
   {
    "date": "2026-06-10",
-   "equity": 18.9638,
+   "equity": 15.9074,
    "bench": 26.1106
   },
   {
    "date": "2026-06-11",
-   "equity": 19.5209,
+   "equity": 16.3754,
    "bench": 26.5544
   },
   {
    "date": "2026-06-12",
-   "equity": 19.5286,
+   "equity": 16.3795,
    "bench": 26.698
   },
   {
    "date": "2026-06-15",
-   "equity": 19.3282,
+   "equity": 16.2089,
    "bench": 27.1688
   },
   {
    "date": "2026-06-16",
-   "equity": 19.155,
+   "equity": 16.0624,
    "bench": 27.0068
   },
   {
    "date": "2026-06-17",
-   "equity": 18.7154,
+   "equity": 15.6933,
    "bench": 26.6695
   },
   {
    "date": "2026-06-18",
-   "equity": 18.3697,
+   "equity": 15.4034,
    "bench": 26.8776
   },
   {
    "date": "2026-06-22",
-   "equity": 17.7337,
+   "equity": 14.8701,
    "bench": 26.793
   },
   {
    "date": "2026-06-23",
-   "equity": 18.0961,
+   "equity": 15.174,
    "bench": 26.4039
   },
   {
    "date": "2026-06-24",
-   "equity": 18.2711,
+   "equity": 15.3209,
    "bench": 26.3917
   },
   {
    "date": "2026-06-25",
-   "equity": 18.7469,
+   "equity": 15.72,
    "bench": 26.4298
   },
   {
    "date": "2026-06-26",
-   "equity": 18.6118,
+   "equity": 15.6067,
    "bench": 26.2387
   },
   {
    "date": "2026-06-29",
-   "equity": 18.8556,
+   "equity": 15.8112,
    "bench": 26.671
   },
   {
    "date": "2026-06-30",
-   "equity": 19.0331,
+   "equity": 15.9601,
    "bench": 26.8787
   },
   {
    "date": "2026-07-01",
-   "equity": 18.8273,
+   "equity": 15.7874,
    "bench": 26.8423
   },
   {
    "date": "2026-07-02",
-   "equity": 18.1058,
+   "equity": 15.1822,
    "bench": 26.807
   },
   {
    "date": "2026-07-06",
-   "equity": 18.3509,
+   "equity": 15.3876,
    "bench": 27.041
   },
   {
    "date": "2026-07-07",
-   "equity": 18.0693,
+   "equity": 15.1514,
    "bench": 26.9125
   },
   {
    "date": "2026-07-08",
-   "equity": 17.5984,
+   "equity": 14.7567,
    "bench": 26.8294
   },
   {
    "date": "2026-07-09",
-   "equity": 17.4883,
+   "equity": 14.6642,
    "bench": 27.0565
   },
   {
    "date": "2026-07-10",
-   "equity": 16.7489,
+   "equity": 14.0446,
    "bench": 27.1731
   },
   {
    "date": "2026-07-13",
-   "equity": 16.3547,
+   "equity": 13.7143,
    "bench": 26.9651
   },
   {
    "date": "2026-07-14",
-   "equity": 16.3935,
+   "equity": 13.7471,
    "bench": 27.0608
   },
   {
    "date": "2026-07-15",
-   "equity": 16.3837,
+   "equity": 13.7388,
    "bench": 27.1681
   },
   {
    "date": "2026-07-16",
-   "equity": 16.3784,
+   "equity": 13.7344,
    "bench": 27.0208
   },
   {
    "date": "2026-07-17",
-   "equity": 16.3631,
+   "equity": 13.7216,
    "bench": 26.7534
   },
   {
    "date": "2026-07-20",
-   "equity": 16.1989,
+   "equity": 13.5839,
    "bench": 26.7102
   },
   {
    "date": "2026-07-21",
-   "equity": 16.3178,
+   "equity": 13.6836,
    "bench": 26.933
   },
   {
    "date": "2026-07-22",
-   "equity": 16.1835,
+   "equity": 13.5708,
    "bench": 26.9017
   },
   {
    "date": "2026-07-23",
-   "equity": 16.0206,
+   "equity": 13.4342,
    "bench": 26.5695
   },
   {
    "date": "2026-07-24",
-   "equity": 15.933,
+   "equity": 13.3607,
    "bench": 26.5965
   },
   {
    "date": "2026-07-27",
-   "equity": 16.317,
+   "equity": 13.6826,
    "bench": 26.6022
   },
   {
    "date": "2026-07-28",
-   "equity": 16.3014,
+   "equity": 13.6695,
    "bench": 26.6659
   },
   {
    "date": "2026-07-29",
-   "equity": 16.1097,
+   "equity": 13.5087,
    "bench": 26.2556
   },
   {
    "date": "2026-07-30",
-   "equity": 16.4221,
+   "equity": 13.7708,
    "bench": 26.6958
   },
   {
    "date": "2026-07-31",
-   "equity": 16.2485,
+   "equity": 13.626,
    "bench": 26.888
   },
   {
    "date": "2026-08-03",
-   "equity": 16.1222,
+   "equity": 13.5206,
    "bench": 27.271
   },
   {
    "date": "2026-08-04",
-   "equity": 16.0834,
+   "equity": 13.4885,
    "bench": 27.7627
   },
   {
    "date": "2026-08-05",
-   "equity": 16.0618,
+   "equity": 13.4705,
    "bench": 27.7072
   },
   {
    "date": "2026-08-06",
-   "equity": 15.8627,
+   "equity": 13.3034,
    "bench": 27.663
   },
   {
    "date": "2026-08-07",
-   "equity": 16.2359,
+   "equity": 13.6165,
    "bench": 27.8321
   },
   {
    "date": "2026-08-10",
-   "equity": 16.652,
+   "equity": 13.9655,
    "bench": 27.8238
   },
   {
    "date": "2026-08-11",
-   "equity": 16.763,
+   "equity": 14.0585,
    "bench": 27.7349
   },
   {
    "date": "2026-08-12",
-   "equity": 16.9427,
+   "equity": 14.2092,
    "bench": 27.8044
   },
   {
    "date": "2026-08-13",
-   "equity": 16.7789,
+   "equity": 14.072,
    "bench": 27.9984
   },
   {
    "date": "2026-08-14",
-   "equity": 16.7241,
+   "equity": 14.026,
    "bench": 27.943
   },
   {
    "date": "2026-08-17",
-   "equity": 16.5602,
+   "equity": 13.8885,
    "bench": 27.8109
   },
   {
    "date": "2026-08-18",
-   "equity": 16.4588,
+   "equity": 13.8034,
    "bench": 27.623
   },
   {
    "date": "2026-08-19",
-   "equity": 16.7152,
+   "equity": 14.0185,
    "bench": 27.681
   },
   {
    "date": "2026-08-20",
-   "equity": 16.7028,
+   "equity": 14.0081,
    "bench": 27.4484
   },
   {
    "date": "2026-08-21",
-   "equity": 16.7195,
+   "equity": 14.0221,
    "bench": 27.5607
   },
   {
    "date": "2026-08-24",
-   "equity": 16.6775,
+   "equity": 13.9868,
    "bench": 27.4798
   },
   {
    "date": "2026-08-25",
-   "equity": 16.4967,
+   "equity": 13.8352,
    "bench": 27.5676
   },
   {
    "date": "2026-08-26",
-   "equity": 16.4047,
+   "equity": 13.7579,
    "bench": 27.5737
   },
   {
    "date": "2026-08-27",
-   "equity": 16.6987,
+   "equity": 14.0045,
    "bench": 27.7544
   },
   {
    "date": "2026-08-28",
-   "equity": 16.573,
+   "equity": 13.899,
    "bench": 27.6914
   },
   {
    "date": "2026-08-31",
-   "equity": 16.6466,
+   "equity": 13.9607,
    "bench": 27.6086
   },
   {
    "date": "2026-09-01",
-   "equity": 16.4419,
+   "equity": 13.7889,
    "bench": 27.4189
   },
   {
    "date": "2026-09-02",
-   "equity": 16.5195,
+   "equity": 13.854,
    "bench": 27.5406
   },
   {
    "date": "2026-09-03",
-   "equity": 16.9296,
+   "equity": 14.1977,
    "bench": 27.8289
   },
   {
    "date": "2026-09-04",
-   "equity": 16.8924,
+   "equity": 14.1665,
    "bench": 27.7216
   },
   {
    "date": "2026-09-08",
-   "equity": 16.5987,
+   "equity": 13.9202,
    "bench": 27.5694
   },
   {
    "date": "2026-09-09",
-   "equity": 16.6091,
+   "equity": 13.8912,
    "bench": 27.4412
   },
   {
    "date": "2026-09-10",
-   "equity": 16.6568,
+   "equity": 13.872,
    "bench": 27.2768
   },
   {
    "date": "2026-09-11",
-   "equity": 16.6406,
+   "equity": 13.9606,
    "bench": 27.5093
   },
   {
    "date": "2026-09-14",
-   "equity": 16.972,
+   "equity": 14.2506,
    "bench": 27.3865
   },
   {
    "date": "2026-09-15",
-   "equity": 16.8921,
+   "equity": 14.2162,
    "bench": 27.2609
   },
   {
    "date": "2026-09-16",
-   "equity": 16.8311,
+   "equity": 14.2416,
    "bench": 27.1407
   },
   {
    "date": "2026-09-17",
-   "equity": 16.9172,
+   "equity": 14.406,
    "bench": 27.4484
   },
   {
    "date": "2026-09-18",
-   "equity": 17.0565,
+   "equity": 14.5389,
    "bench": 27.4157
   },
   {
    "date": "2026-09-21",
-   "equity": 17.2731,
+   "equity": 14.5347,
    "bench": 27.8408
   },
   {
    "date": "2026-09-22",
-   "equity": 16.8343,
+   "equity": 14.4707,
    "bench": 27.8364
   },
   {
    "date": "2026-09-23",
-   "equity": 17.0185,
+   "equity": 14.6244,
    "bench": 27.636
   },
   {
    "date": "2026-09-24",
-   "equity": 17.605,
+   "equity": 15.1185,
    "bench": 27.6133
   },
   {
    "date": "2026-09-25",
-   "equity": 17.3066,
+   "equity": 14.8662,
    "bench": 27.7634
   },
   {
    "date": "2026-09-28",
-   "equity": 17.336,
+   "equity": 14.892,
    "bench": 27.5568
   },
   {
    "date": "2026-09-29",
-   "equity": 17.3655,
+   "equity": 15.0724,
    "bench": 27.506
   },
   {
    "date": "2026-09-30",
-   "equity": 17.3397,
+   "equity": 15.0504,
    "bench": 27.4495
   },
   {
    "date": "2026-10-01",
-   "equity": 17.2818,
+   "equity": 15.1589,
    "bench": 27.4985
   },
   {
    "date": "2026-10-02",
-   "equity": 17.1963,
+   "equity": 15.1598,
    "bench": 27.7018
   },
   {
    "date": "2026-10-05",
-   "equity": 17.4877,
+   "equity": 15.4079,
    "bench": 27.8886
   },
   {
    "date": "2026-10-06",
-   "equity": 17.0441,
+   "equity": 15.023,
    "bench": 28.042
   },
   {
    "date": "2026-10-07",
-   "equity": 16.5833,
+   "equity": 14.618,
    "bench": 27.9747
   },
   {
    "date": "2026-10-08",
-   "equity": 16.3159,
+   "equity": 14.3116,
    "bench": 27.8562
   },
   {
    "date": "2026-10-09",
-   "equity": 16.3946,
+   "equity": 14.3812,
    "bench": 28.0233
   },
   {
    "date": "2026-10-12",
-   "equity": 16.4584,
+   "equity": 14.432,
    "bench": 28.0063
   },
   {
    "date": "2026-10-13",
-   "equity": 16.566,
+   "equity": 14.5225,
    "bench": 28.0031
   },
   {
    "date": "2026-10-14",
-   "equity": 15.9628,
+   "equity": 13.9979,
    "bench": 27.7004
   },
   {
    "date": "2026-10-15",
-   "equity": 15.7415,
+   "equity": 13.8037,
    "bench": 27.7792
   },
   {
    "date": "2026-10-16",
-   "equity": 15.2914,
+   "equity": 13.4146,
    "bench": 27.4718
   },
   {
    "date": "2026-10-19",
-   "equity": 15.2875,
+   "equity": 13.4111,
    "bench": 27.5881
   },
   {
    "date": "2026-10-20",
-   "equity": 15.3564,
+   "equity": 13.4714,
    "bench": 27.6806
   },
   {
    "date": "2026-10-21",
-   "equity": 15.1579,
+   "equity": 13.2973,
    "bench": 27.826
   },
   {
    "date": "2026-10-22",
-   "equity": 15.1922,
+   "equity": 13.3275,
    "bench": 27.4974
   },
   {
    "date": "2026-10-23",
-   "equity": 15.2737,
+   "equity": 13.3989,
    "bench": 27.3538
   },
   {
    "date": "2026-10-26",
-   "equity": 13.5555,
+   "equity": 11.8928,
    "bench": 27.5481
   },
   {
    "date": "2026-10-27",
-   "equity": 13.5305,
+   "equity": 11.8707,
    "bench": 27.7026
   },
   {
    "date": "2026-10-28",
-   "equity": 13.7421,
+   "equity": 12.0565,
    "bench": 27.7979
   },
   {
    "date": "2026-10-29",
-   "equity": 14.093,
+   "equity": 12.3645,
    "bench": 27.6918
   },
   {
    "date": "2026-10-30",
-   "equity": 13.9753,
+   "equity": 12.2611,
    "bench": 27.2008
   },
   {
    "date": "2026-11-02",
-   "equity": 14.1644,
+   "equity": 12.4271,
    "bench": 27.0705
   },
   {
    "date": "2026-11-03",
-   "equity": 14.1337,
+   "equity": 12.4001,
    "bench": 27.1515
   },
   {
    "date": "2026-11-04",
-   "equity": 14.1295,
+   "equity": 12.3996,
    "bench": 27.6
   },
   {
    "date": "2026-11-05",
-   "equity": 13.9369,
+   "equity": 12.231,
    "bench": 26.383
   },
   {
    "date": "2026-11-06",
-   "equity": 13.7147,
+   "equity": 12.0355,
    "bench": 26.4655
   },
   {
    "date": "2026-11-09",
-   "equity": 13.9371,
+   "equity": 12.2305,
    "bench": 27.0917
   },
   {
    "date": "2026-11-10",
-   "equity": 13.8648,
+   "equity": 12.1671,
    "bench": 26.992
   },
   {
    "date": "2026-11-11",
-   "equity": 14.0132,
+   "equity": 12.2973,
    "bench": 27.348
   },
   {
    "date": "2026-11-12",
-   "equity": 13.6565,
+   "equity": 11.9843,
    "bench": 27.2512
   },
   {
    "date": "2026-11-13",
-   "equity": 14.0115,
+   "equity": 12.2958,
    "bench": 27.1522
   },
   {
    "date": "2026-11-16",
-   "equity": 13.9339,
+   "equity": 12.2277,
    "bench": 26.6332
   },
   {
    "date": "2026-11-17",
-   "equity": 13.8348,
+   "equity": 12.1407,
    "bench": 26.3629
   },
   {
    "date": "2026-11-18",
-   "equity": 14.0166,
+   "equity": 12.3002,
    "bench": 26.2823
   },
   {
    "date": "2026-11-19",
-   "equity": 13.6598,
+   "equity": 11.9871,
    "bench": 25.7665
   },
   {
    "date": "2026-11-20",
-   "equity": 13.7444,
+   "equity": 11.9389,
    "bench": 24.8285
   },
   {
    "date": "2026-11-23",
-   "equity": 13.8181,
+   "equity": 12.1559,
    "bench": 25.9976
   },
   {
    "date": "2026-11-24",
-   "equity": 13.9618,
+   "equity": 12.2873,
    "bench": 25.8712
   },
   {
    "date": "2026-11-25",
-   "equity": 13.9328,
+   "equity": 12.4466,
    "bench": 25.7964
   },
   {
    "date": "2026-11-27",
-   "equity": 13.632,
+   "equity": 12.7061,
    "bench": 26.2146
   },
   {
    "date": "2026-11-30",
-   "equity": 13.5646,
+   "equity": 12.6383,
    "bench": 26.3802
   },
   {
    "date": "2026-12-01",
-   "equity": 13.7238,
+   "equity": 12.8815,
    "bench": 26.6008
   },
   {
    "date": "2026-12-02",
-   "equity": 13.7086,
+   "equity": 12.8292,
    "bench": 26.594
   },
   {
    "date": "2026-12-03",
-   "equity": 13.6331,
+   "equity": 12.908,
    "bench": 26.6055
   },
   {
    "date": "2026-12-04",
-   "equity": 13.7579,
+   "equity": 12.9422,
    "bench": 26.206
   },
   {
    "date": "2026-12-07",
-   "equity": 13.6992,
+   "equity": 12.9913,
    "bench": 25.9562
   },
   {
    "date": "2026-12-08",
-   "equity": 13.5986,
+   "equity": 12.9063,
    "bench": 26.0721
   },
   {
    "date": "2026-12-09",
-   "equity": 13.5179,
+   "equity": 12.932,
    "bench": 26.0861
   },
   {
    "date": "2026-12-10",
-   "equity": 13.1562,
+   "equity": 12.5427,
    "bench": 25.3212
   },
   {
    "date": "2026-12-11",
-   "equity": 13.3878,
+   "equity": 12.6787,
    "bench": 25.3857
   },
   {
    "date": "2026-12-14",
-   "equity": 13.6652,
+   "equity": 12.9465,
    "bench": 25.1028
   },
   {
    "date": "2026-12-15",
-   "equity": 13.9357,
+   "equity": 13.1974,
    "bench": 24.7839
   },
   {
    "date": "2026-12-16",
-   "equity": 14.0144,
+   "equity": 13.2957,
    "bench": 25.0567
   },
   {
    "date": "2026-12-17",
-   "equity": 14.0904,
+   "equity": 13.3526,
    "bench": 25.8842
   }
  ],
  "last_date": "2026-12-17",
  "started": "2025-03-28",
  "bench_start": 555.66,
- "updated": "2026-12-18 01:55 UTC",
+ "updated": "2026-12-18 07:45 UTC",
  "data_through": "2026-12-17",
  "kind": "backtest",
  "config": {
@@ -6446,7 +6207,7 @@
   "currency": "USD",
   "benchmark": "SPY",
   "allow_longs": true,
-  "allow_shorts": true,
+  "allow_shorts": false,
   "max_positions": 4,
   "risk_per_trade_pct": 2.0,
   "max_position_pct": 25.0,
@@ -6467,21 +6228,21 @@
   "history_days": 720
  },
  "stats": {
-  "return_pct": -29.55,
+  "return_pct": -33.24,
   "bench_pct": 29.42,
-  "trades": 181,
-  "wins": 59,
-  "avg_win": 0.4682,
-  "avg_loss": -0.2796,
-  "profit_factor": 0.81,
-  "max_drawdown_pct": -36.65,
+  "trades": 171,
+  "wins": 55,
+  "avg_win": 0.407,
+  "avg_loss": -0.254,
+  "profit_factor": 0.76,
+  "max_drawdown_pct": -46.35,
   "pnl_by_side": {
-   "long": -4.08,
-   "short": -2.41
+   "long": -7.08,
+   "short": 0.0
   },
   "trades_by_side": {
    "long": 171,
-   "short": 10
+   "short": 0
   },
   "days": 434
  },
@@ -6628,24 +6389,6 @@
     "score": 6.68
    },
    {
-    "symbol": "FBP",
-    "side": "short",
-    "price": 21.07,
-    "ret20": -15.25,
-    "atrp": 2.29,
-    "adv_m": 33.2,
-    "score": 6.66
-   },
-   {
-    "symbol": "FFIN",
-    "side": "short",
-    "price": 25.05,
-    "ret20": -15.97,
-    "atrp": 2.44,
-    "adv_m": 36.3,
-    "score": 6.55
-   },
-   {
     "symbol": "RDWR",
     "side": "long",
     "price": 44.8,
@@ -6707,6 +6450,24 @@
     "atrp": 5.16,
     "adv_m": 21.6,
     "score": 5.76
+   },
+   {
+    "symbol": "MGNI",
+    "side": "long",
+    "price": 32.97,
+    "ret20": 18.98,
+    "atrp": 3.56,
+    "adv_m": 86.4,
+    "score": 5.34
+   },
+   {
+    "symbol": "PI",
+    "side": "long",
+    "price": 207.92,
+    "ret20": 27.57,
+    "atrp": 5.39,
+    "adv_m": 78.3,
+    "score": 5.12
    }
   ]
  }

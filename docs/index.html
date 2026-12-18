@@ -193,7 +193,7 @@ function render(){
 
   const sc=d.scan;
   $('scansub').textContent=`Closing prices from ${fmtD(sc.date)}.`;
-  const f=[['Stocks that traded',sc.stocks,'var(--ink)'],['Liquid, $'+c.min_price+'+',sc.liquid,'var(--brown)'],['Long setups',sc.long_setups,'var(--up)'],['Short setups',sc.short_setups,'var(--down)']];
+  const f=[['Stocks that traded',sc.stocks,'var(--ink)'],['Liquid, $'+c.min_price+'+',sc.liquid,'var(--brown)'],['Long setups',sc.long_setups,'var(--up)']].concat(c.allow_shorts?[['Short setups',sc.short_setups,'var(--down)']]:[]);
   $('funnel').innerHTML=f.map(([k,n,col])=>`<div><span>${esc(k)}</span><span class="bar"><span style="width:${Math.max(n?1:0,n/sc.stocks*100)}%;background:${col}"></span></span><span class="num">${esc(n.toLocaleString())}</span></div>`).join('');
   const mx=Math.max(5,...sc.top.map(x=>Math.abs(x.ret20)));
   $('cand').innerHTML=sc.top.length?sc.top.slice(0,12).map(x=>`<div><b>${esc(x.symbol)}</b>${sideChip(x.side)}<span class="bar"><span style="width:${Math.abs(x.ret20)/mx*100}%;background:var(--${x.ret20>=0?'up':'down'})"></span></span><span class="num ${cls(x.ret20)}">${esc(pct(x.ret20))}</span></div>`).join('')
@@ -203,7 +203,7 @@ function render(){
   const winp=st.trades?Math.round(st.wins/st.trades*100):null;
   $('stats').innerHTML=[['Closed trades',st.trades,''],['Won',winp==null?'—':winp+'%',''],['Average win',money(st.avg_win),'up'],['Average loss',money(st.avg_loss),'down'],
     ['Profit factor',st.profit_factor??'—',st.profit_factor>1?'up':st.profit_factor!=null?'down':''],
-    ['Longs: '+st.trades_by_side.long+' trades',money(st.pnl_by_side.long),cls(st.pnl_by_side.long)],['Shorts: '+st.trades_by_side.short+' trades',money(st.pnl_by_side.short),cls(st.pnl_by_side.short)]]
+    ['Longs: '+st.trades_by_side.long+' trades',money(st.pnl_by_side.long),cls(st.pnl_by_side.long)]].concat(st.trades_by_side.short?[['Shorts: '+st.trades_by_side.short+' trades',money(st.pnl_by_side.short),cls(st.pnl_by_side.short)]]:[])
     .map(([k,v,cl])=>`<div>${esc(k)}<strong class="${cl}">${esc(v)}</strong></div>`).join('');
 
   const verb={buy:'Bought',sell:'Sold',short:'Shorted',cover:'Covered'};
@@ -211,10 +211,10 @@ function render(){
     :`<tr><td colspan="4" class="empty">No trades yet.</td></tr>`;
 
   $('rules').innerHTML=`<p><b>How the bot trades.</b> Each weekday morning it scans every stock listed on a US exchange, using the previous day's closing prices. It keeps stocks priced $${c.min_price}+ that trade at least $${(c.min_dollar_volume/1e6).toFixed(0)}M a day.</p>
-    <p><b>Buys</b> stocks at a new 20-day high in an uptrend. <b>Shorts</b> stocks at a new 20-day low in a downtrend. It holds up to ${c.max_positions} at once.</p>
+    <p><b>Buys</b> stocks at a new 20-day high in an uptrend. ${c.allow_shorts?'<b>Shorts</b> stocks at a new 20-day low in a downtrend. ':'Shorting is off. '}It holds up to ${c.max_positions} at once.</p>
     <p><b>Entry</b> is a limit order within ${c.entry_limit_atr}× the stock's average daily range (ATR) of its last close. <b>Stop loss</b> is ${c.stop_atr}× ATR away, sized so a stop costs about ${c.risk_per_trade_pct}% of the account. <b>Target</b> is ${c.target_atr}× ATR. The stop then trails ${c.trail_atr}× ATR behind the best close, and any trade still open after ${c.max_hold_days} days is closed.</p>
     <p>No one can reliably pick a peak, so the trailing stop locks in gains as a stock rises and gets out once it turns.</p>`;
-  $('foot').innerHTML=`<p>Simulated money only: no brokerage account is connected and no real orders are placed.</p><p>Real shorting needs a margin account, usually with a $2,000 minimum, and a broker that can borrow the shares. Fills assume ${c.slippage_pct}% slippage and ${usd(c.commission_per_trade)} commission. ${c.fractional_shares?'Partial shares are allowed.':''}</p><p>The past test only includes companies listed today: ones that went bankrupt or were bought out are missing, which flatters the results a little.</p><p>Market data: Massive (formerly Polygon.io). Updated ${esc(d.updated)}.</p>`;
+  $('foot').innerHTML=`<p>Simulated money only: no brokerage account is connected and no real orders are placed.</p>${c.allow_shorts?`<p>Real shorting needs a margin account, usually with a $2,000 minimum, and a broker that can borrow the shares. `:'<p>'}Fills assume ${c.slippage_pct}% slippage and ${usd(c.commission_per_trade)} commission. ${c.fractional_shares?'Partial shares are allowed.':''}</p><p>The past test only includes companies listed today: ones that went bankrupt or were bought out are missing, which flatters the results a little.</p><p>Market data: Massive (formerly Polygon.io). Updated ${esc(d.updated)}.</p>`;
   draw();
 }
 

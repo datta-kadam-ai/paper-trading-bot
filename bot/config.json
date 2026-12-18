@@ -3,7 +3,7 @@
   "currency": "USD",
   "benchmark": "SPY",
   "allow_longs": true,
-  "allow_shorts": true,
+  "allow_shorts": false,
   "max_positions": 4,
   "risk_per_trade_pct": 2.0,
   "max_position_pct": 25.0,
