@@ -12,7 +12,7 @@ on:
 permissions:
   contents: write
 
-concurrency: paper-trade
+concurrency: paper-trade-${{ github.event.inputs.mode == 'notify-test' && 'notify' || 'trade' }}
 
 jobs:
   trade:
