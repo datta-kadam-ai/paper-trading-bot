@@ -14,13 +14,18 @@
    "date": "2026-12-18",
    "equity": 20.0,
    "bench": 20.2294
+  },
+  {
+   "date": "2026-12-21",
+   "equity": 20.0,
+   "bench": 20.3432
   }
  ],
- "last_date": "2026-12-18",
+ "last_date": "2026-12-21",
  "started": "2026-12-17",
  "bench_start": 719.14,
- "updated": "2026-12-21 14:10 UTC",
- "data_through": "2026-12-18",
+ "updated": "2026-12-22 14:08 UTC",
+ "data_through": "2026-12-21",
  "kind": "live",
  "config": {
   "starting_cash": 20.0,
@@ -55,7 +60,7 @@
  },
  "stats": {
   "return_pct": 0.0,
-  "bench_pct": 1.15,
+  "bench_pct": 1.72,
   "trades": 0,
   "wins": 0,
   "avg_win": null,
@@ -70,14 +75,14 @@
    "long": 0,
    "short": 0
   },
-  "days": 2
+  "days": 3
  },
  "scan": {
-  "date": "2026-12-18",
-  "stocks": 5509,
-  "liquid": 1907,
+  "date": "2026-12-21",
+  "stocks": 5583,
+  "liquid": 1903,
   "long_setups": 0,
-  "short_setups": 3,
+  "short_setups": 8,
   "top": []
  }
 }
