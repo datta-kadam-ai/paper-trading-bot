@@ -1,18 +1,19 @@
 {
- "cash": 6.523141310200003,
+ "cash": 1.6521630382000039,
  "positions": {
   "FTNT": {
    "side": "long",
    "qty": 0.0204,
    "entry": 202.3611,
    "fee": 0.0,
-   "stop": 182.8161,
+   "stop": 183.5787,
    "target": 241.4511,
    "atr": 9.7725,
-   "peak": 202.79,
+   "peak": 208.01,
    "since": "2026-12-28",
-   "days": 0,
-   "last": 202.79
+   "days": 1,
+   "last": 208.01,
+   "trailed": true
   },
   "ANET": {
    "side": "long",
@@ -24,24 +25,39 @@
    "atr": 10.097,
    "peak": 234.69,
    "since": "2026-12-28",
-   "days": 0,
-   "last": 234.69
+   "days": 1,
+   "last": 232.72
   },
   "S": {
    "side": "long",
    "qty": 0.1261,
    "entry": 34.4172,
    "fee": 0.0,
-   "stop": 31.2454,
+   "stop": 32.6152,
    "target": 40.7608,
    "atr": 1.5859,
-   "peak": 34.83,
+   "peak": 36.58,
    "since": "2026-12-28",
+   "days": 1,
+   "last": 36.58,
+   "trailed": true
+  },
+  "MOD": {
+   "side": "long",
+   "qty": 0.0192,
+   "entry": 253.6968,
+   "fee": 0.0,
+   "stop": 241.1726,
+   "target": 278.7452,
+   "atr": 6.2621,
+   "peak": 253.77,
+   "since": "2026-12-29",
    "days": 0,
-   "last": 34.83
+   "last": 253.77
   }
  },
- "orders": [
+ "orders": [],
+ "last_orders": [
   {
    "symbol": "MOD",
    "side": "long",
@@ -52,65 +68,9 @@
    "made": "2026-12-28",
    "stop": 242.7913,
    "target": 280.3641,
-   "reason": "new 20-day high, +80.2% in 20 days"
-  }
- ],
- "last_orders": [
-  {
-   "symbol": "QFIN",
-   "side": "long",
-   "qty": 0.538,
-   "limit": 7.3029,
-   "close": 7.21,
-   "atr": 0.3717,
-   "made": "2026-12-24",
-   "stop": 6.5595,
-   "target": 8.7897,
-   "reason": "new 20-day high, +69.2% in 20 days",
+   "reason": "new 20-day high, +80.2% in 20 days",
    "status": "filled",
-   "fill": 7.2136
-  },
-  {
-   "symbol": "FTNT",
-   "side": "long",
-   "qty": 0.0204,
-   "limit": 204.5831,
-   "close": 202.14,
-   "atr": 9.7725,
-   "made": "2026-12-24",
-   "stop": 185.0382,
-   "target": 243.673,
-   "reason": "new 20-day high, +49.8% in 20 days",
-   "status": "filled",
-   "fill": 202.3611
-  },
-  {
-   "symbol": "ANET",
-   "side": "long",
-   "qty": 0.0198,
-   "limit": 237.0642,
-   "close": 234.54,
-   "atr": 10.097,
-   "made": "2026-12-24",
-   "stop": 216.8703,
-   "target": 277.4522,
-   "reason": "new 20-day high, +43.0% in 20 days",
-   "status": "filled",
-   "fill": 232.6763
-  },
-  {
-   "symbol": "S",
-   "side": "long",
-   "qty": 0.1261,
-   "limit": 34.9665,
-   "close": 34.57,
-   "atr": 1.5859,
-   "made": "2026-12-24",
-   "stop": 31.7946,
-   "target": 41.3101,
-   "reason": "new 20-day high, +43.5% in 20 days",
-   "status": "filled",
-   "fill": 34.4172
+   "fill": 253.6968
   }
  ],
  "trades": [
@@ -166,6 +126,16 @@
    "price": 34.4172,
    "pnl": null,
    "reason": "new 20-day high, +43.5% in 20 days"
+  },
+  {
+   "date": "2026-12-29",
+   "action": "buy",
+   "symbol": "MOD",
+   "side": "long",
+   "qty": 0.0192,
+   "price": 253.6968,
+   "pnl": null,
+   "reason": "new 20-day high, +80.2% in 20 days"
   }
  ],
  "history": [
@@ -203,13 +173,18 @@
    "date": "2026-12-28",
    "equity": 19.699,
    "bench": 20.5406
+  },
+  {
+   "date": "2026-12-29",
+   "equity": 19.9885,
+   "bench": 20.4764
   }
  ],
- "last_date": "2026-12-28",
+ "last_date": "2026-12-29",
  "started": "2026-12-17",
  "bench_start": 719.14,
- "updated": "2026-12-29 14:05 UTC",
- "data_through": "2026-12-28",
+ "updated": "2026-12-30 14:05 UTC",
+ "data_through": "2026-12-29",
  "kind": "live",
  "config": {
   "starting_cash": 20.0,
@@ -243,8 +218,8 @@
   "history_days": 720
  },
  "stats": {
-  "return_pct": -1.5,
-  "bench_pct": 2.7,
+  "return_pct": -0.06,
+  "bench_pct": 2.38,
   "trades": 1,
   "wins": 0,
   "avg_win": null,
@@ -259,141 +234,14 @@
    "long": 1,
    "short": 0
   },
-  "days": 7
+  "days": 8
  },
  "scan": {
-  "date": "2026-12-28",
-  "stocks": 5489,
-  "liquid": 1871,
-  "long_setups": 14,
-  "short_setups": 0,
-  "top": [
-   {
-    "symbol": "MOD",
-    "side": "long",
-    "price": 253.75,
-    "ret20": 80.16,
-    "atrp": 2.47,
-    "adv_m": 1086.5,
-    "score": 32.48
-   },
-   {
-    "symbol": "FTNT",
-    "side": "long",
-    "price": 202.79,
-    "ret20": 45.39,
-    "atrp": 4.43,
-    "adv_m": 1153.4,
-    "score": 10.24
-   },
-   {
-    "symbol": "S",
-    "side": "long",
-    "price": 34.83,
-    "ret20": 37.72,
-    "atrp": 4.45,
-    "adv_m": 436.9,
-    "score": 8.47
-   },
-   {
-    "symbol": "ANET",
-    "side": "long",
-    "price": 234.69,
-    "ret20": 34.32,
-    "atrp": 4.1,
-    "adv_m": 1556.2,
-    "score": 8.38
-   },
-   {
-    "symbol": "CARS",
-    "side": "long",
-    "price": 17.07,
-    "ret20": 32.12,
-    "atrp": 4.12,
-    "adv_m": 22.1,
-    "score": 7.79
-   },
-   {
-    "symbol": "NTSK",
-    "side": "long",
-    "price": 40.38,
-    "ret20": 41.68,
-    "atrp": 6.0,
-    "adv_m": 463.3,
-    "score": 6.94
-   },
-   {
-    "symbol": "RBRK",
-    "side": "long",
-    "price": 143.73,
-    "ret20": 27.32,
-    "atrp": 5.36,
-    "adv_m": 578.5,
-    "score": 5.1
-   },
-   {
-    "symbol": "GMED",
-    "side": "long",
-    "price": 80.54,
-    "ret20": 10.56,
-    "atrp": 2.39,
-    "adv_m": 106.5,
-    "score": 4.41
-   },
-   {
-    "symbol": "KMX",
-    "side": "long",
-    "price": 61.01,
-    "ret20": 16.36,
-    "atrp": 4.39,
-    "adv_m": 151.3,
-    "score": 3.73
-   },
-   {
-    "symbol": "PLMR",
-    "side": "long",
-    "price": 177.35,
-    "ret20": 5.84,
-    "atrp": 2.26,
-    "adv_m": 42.0,
-    "score": 2.58
-   },
-   {
-    "symbol": "UFPT",
-    "side": "long",
-    "price": 329.88,
-    "ret20": 5.58,
-    "atrp": 3.48,
-    "adv_m": 28.1,
-    "score": 1.6
-   },
-   {
-    "symbol": "ANF",
-    "side": "long",
-    "price": 193.04,
-    "ret20": 4.67,
-    "atrp": 3.94,
-    "adv_m": 228.0,
-    "score": 1.18
-   },
-   {
-    "symbol": "DRI",
-    "side": "long",
-    "price": 245.98,
-    "ret20": 1.12,
-    "atrp": 2.61,
-    "adv_m": 287.5,
-    "score": 0.43
-   },
-   {
-    "symbol": "COLD",
-    "side": "long",
-    "price": 16.15,
-    "ret20": 0.69,
-    "atrp": 3.19,
-    "adv_m": 115.7,
-    "score": 0.21
-   }
-  ]
+  "date": "2026-12-29",
+  "stocks": 5482,
+  "liquid": 1850,
+  "long_setups": 0,
+  "short_setups": 12,
+  "top": []
  }
 }
