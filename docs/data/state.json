@@ -1,18 +1,18 @@
 {
- "cash": 1.6521630382000039,
+ "cash": 6.789529949760004,
  "positions": {
   "FTNT": {
    "side": "long",
    "qty": 0.0204,
    "entry": 202.3611,
    "fee": 0.0,
-   "stop": 183.5787,
+   "stop": 190.3887,
    "target": 241.4511,
    "atr": 9.7725,
-   "peak": 208.01,
+   "peak": 214.82,
    "since": "2026-12-28",
-   "days": 1,
-   "last": 208.01,
+   "days": 2,
+   "last": 214.82,
    "trailed": true
   },
   "ANET": {
@@ -25,22 +25,8 @@
    "atr": 10.097,
    "peak": 234.69,
    "since": "2026-12-28",
-   "days": 1,
-   "last": 232.72
-  },
-  "S": {
-   "side": "long",
-   "qty": 0.1261,
-   "entry": 34.4172,
-   "fee": 0.0,
-   "stop": 32.6152,
-   "target": 40.7608,
-   "atr": 1.5859,
-   "peak": 36.58,
-   "since": "2026-12-28",
-   "days": 1,
-   "last": 36.58,
-   "trailed": true
+   "days": 2,
+   "last": 233.24
   },
   "MOD": {
    "side": "long",
@@ -52,27 +38,12 @@
    "atr": 6.2621,
    "peak": 253.77,
    "since": "2026-12-29",
-   "days": 0,
-   "last": 253.77
+   "days": 1,
+   "last": 253.54
   }
  },
  "orders": [],
- "last_orders": [
-  {
-   "symbol": "MOD",
-   "side": "long",
-   "qty": 0.0192,
-   "limit": 255.3155,
-   "close": 253.75,
-   "atr": 6.2621,
-   "made": "2026-12-28",
-   "stop": 242.7913,
-   "target": 280.3641,
-   "reason": "new 20-day high, +80.2% in 20 days",
-   "status": "filled",
-   "fill": 253.6968
-  }
- ],
+ "last_orders": [],
  "trades": [
   {
    "date": "2026-12-28",
@@ -136,6 +107,19 @@
    "price": 253.6968,
    "pnl": null,
    "reason": "new 20-day high, +80.2% in 20 days"
+  },
+  {
+   "date": "2026-12-30",
+   "action": "sell",
+   "symbol": "S",
+   "side": "long",
+   "qty": 0.1261,
+   "price": 40.7404,
+   "entry": 34.4172,
+   "since": "2026-12-28",
+   "pnl": 0.7974,
+   "pnl_pct": 18.37,
+   "reason": "profit target"
   }
  ],
  "history": [
@@ -178,13 +162,18 @@
    "date": "2026-12-29",
    "equity": 19.9885,
    "bench": 20.4764
+  },
+  {
+   "date": "2026-12-30",
+   "equity": 20.658,
+   "bench": 20.2912
   }
  ],
- "last_date": "2026-12-29",
+ "last_date": "2026-12-30",
  "started": "2026-12-17",
  "bench_start": 719.14,
- "updated": "2026-12-30 14:05 UTC",
- "data_through": "2026-12-29",
+ "updated": "2026-12-31 14:04 UTC",
+ "data_through": "2026-12-30",
  "kind": "live",
  "config": {
   "starting_cash": 20.0,
@@ -218,30 +207,30 @@
   "history_days": 720
  },
  "stats": {
-  "return_pct": -0.06,
-  "bench_pct": 2.38,
-  "trades": 1,
-  "wins": 0,
-  "avg_win": null,
+  "return_pct": 3.29,
+  "bench_pct": 1.46,
+  "trades": 2,
+  "wins": 1,
+  "avg_win": 0.7974,
   "avg_loss": -0.4017,
-  "profit_factor": 0.0,
+  "profit_factor": 1.99,
   "max_drawdown_pct": -1.5,
   "pnl_by_side": {
-   "long": -0.4,
+   "long": 0.4,
    "short": 0.0
   },
   "trades_by_side": {
-   "long": 1,
+   "long": 2,
    "short": 0
   },
-  "days": 8
+  "days": 9
  },
  "scan": {
-  "date": "2026-12-29",
-  "stocks": 5482,
-  "liquid": 1850,
+  "date": "2026-12-30",
+  "stocks": 5473,
+  "liquid": 1820,
   "long_setups": 0,
-  "short_setups": 12,
+  "short_setups": 33,
   "top": []
  }
 }
