@@ -11,8 +11,8 @@
    "atr": 9.7725,
    "peak": 214.82,
    "since": "2026-12-28",
-   "days": 2,
-   "last": 214.82,
+   "days": 3,
+   "last": 213.67,
    "trailed": true
   },
   "ANET": {
@@ -25,8 +25,8 @@
    "atr": 10.097,
    "peak": 234.69,
    "since": "2026-12-28",
-   "days": 2,
-   "last": 233.24
+   "days": 3,
+   "last": 228.02
   },
   "MOD": {
    "side": "long",
@@ -38,8 +38,8 @@
    "atr": 6.2621,
    "peak": 253.77,
    "since": "2026-12-29",
-   "days": 1,
-   "last": 253.54
+   "days": 2,
+   "last": 253.42
   }
  },
  "orders": [],
@@ -167,13 +167,18 @@
    "date": "2026-12-30",
    "equity": 20.658,
    "bench": 20.2912
+  },
+  {
+   "date": "2026-12-31",
+   "equity": 20.5289,
+   "bench": 20.1188
   }
  ],
- "last_date": "2026-12-30",
+ "last_date": "2026-12-31",
  "started": "2026-12-17",
  "bench_start": 719.14,
- "updated": "2026-12-31 14:04 UTC",
- "data_through": "2026-12-30",
+ "updated": "2027-01-01 14:01 UTC",
+ "data_through": "2026-12-31",
  "kind": "live",
  "config": {
   "starting_cash": 20.0,
@@ -207,8 +212,8 @@
   "history_days": 720
  },
  "stats": {
-  "return_pct": 3.29,
-  "bench_pct": 1.46,
+  "return_pct": 2.64,
+  "bench_pct": 0.59,
   "trades": 2,
   "wins": 1,
   "avg_win": 0.7974,
@@ -223,14 +228,14 @@
    "long": 2,
    "short": 0
   },
-  "days": 9
+  "days": 10
  },
  "scan": {
-  "date": "2026-12-30",
-  "stocks": 5473,
-  "liquid": 1820,
+  "date": "2026-12-31",
+  "stocks": 5493,
+  "liquid": 1790,
   "long_setups": 0,
-  "short_setups": 33,
+  "short_setups": 32,
   "top": []
  }
 }
